@@ -4,13 +4,16 @@ A benchmark for comparing the **writing style of LLMs** with quantitative style
 metrics.
 
 Each metric turns a single text into one or more numbers. stylebench runs a
-metric over every model's generated stories (and their human-written
-originals as a baseline) and reports per-group statistics.
+metric over every model's generated stories and their human-written
+originals, and reports per-group statistics. All models draw on the same
+human-written stories, so the originals are reported once, as a single
+pooled human baseline.
 
 The corpus is split so nothing is duplicated: `stories/<story_id>.json`
 holds the prompt and the human-written story once; each model's rewrite
 lives in `generations/<model>/<story_id>.json` and joins back by
-`story_id`. A model's human baseline is the set of stories it generated.
+`story_id`. A model's human baseline is the set of stories it generated;
+the metrics pool all of these into one human group.
 
 ## Layout
 
@@ -68,7 +71,9 @@ Currently: `lexical-richness` (mean-word-frequency, mean-word-length, mattr),
 `readability` (readability), and `syntactic-complexity`
 (mean-sentence-length, passive-voice, clause-relations).
 
-The table reports every value the metrics produce, aggregated over documents
+The report has one row for the pooled human baseline and one row per
+model's generated stories. The table reports every value the metrics
+produce, aggregated over documents
 (mean ± stdev). Bookkeeping values shared by several metrics (e.g.
 `n_tokens`) are shown once. The JSON output additionally contains the
 per-document values.
@@ -225,8 +230,8 @@ distribution histogram; the Keywords tab has the interactive pair picker.
 ```
 
 The site reuses the data merging and chart code from
-`scripts/generate_report.py`; the human rows of all models are pooled
-into one human reference group (unique story ids).
+`scripts/generate_report.py`; the human baseline is one pooled group of
+unique story ids (already pooled in the results files).
 
 ### Publishing (GitHub Pages)
 

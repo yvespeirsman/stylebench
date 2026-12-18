@@ -1,9 +1,10 @@
 """Command-line runner for stylebench.
 
 Runs one metric -- or a whole metric suite (e.g. `--metric lexical-richness`)
--- over every model's generated stories (and optionally their human
-originals), aggregates the metrics' values per group, prints a table, and
-can dump the full per-document results as JSON.
+-- over every model's generated stories and the human originals, aggregates
+the metrics' values per group, prints a table, and can dump the full
+per-document results as JSON. All models draw on the same human-written
+stories, so the human originals are pooled into ONE baseline group.
 """
 
 import argparse
@@ -14,7 +15,7 @@ import statistics
 from pathlib import Path
 
 from stylebench import __version__, keywords
-from stylebench.corpus import load_corpora
+from stylebench.corpus import Story, load_corpora
 from stylebench.metrics import METRICS, SUITES, get_metric, list_metrics, list_suites
 from stylebench.metrics.base import Metric
 
@@ -278,10 +279,17 @@ def run(args: argparse.Namespace) -> dict:
         raise SystemExit(f"No model directories with stories found under {args.data_root}")
 
     groups = []
-    for corpus in corpora:
-        if args.texts in ("both", "human"):
-            groups.append(score_group(metrics, corpus.model, corpus.stories, "human_text"))
-        if args.texts in ("both", "generated"):
+    if args.texts in ("both", "human"):
+        # One pooled human baseline: all models draw on the same shared
+        # stories/ files, so their human texts are deduplicated by story_id
+        # and scored once, instead of once per model.
+        pooled: dict[str, Story] = {}
+        for corpus in corpora:
+            for story in corpus.stories:
+                pooled.setdefault(story.story_id, story)
+        groups.append(score_group(metrics, "human", list(pooled.values()), "human_text"))
+    if args.texts in ("both", "generated"):
+        for corpus in corpora:
             groups.append(score_group(metrics, corpus.model, corpus.stories, "model_text"))
 
     return {
