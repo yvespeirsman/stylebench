@@ -1,0 +1,3332 @@
+{
+  "config": {
+    "models": [
+      "claude-haiku-5.5",
+      "gpt-6-luna",
+      "mistral-5-flash"
+    ],
+    "against": "human",
+    "pooled": false,
+    "top_k": 30,
+    "min_count": 5,
+    "smoothing": 0.1,
+    "case_insensitive": true,
+    "lemmatize": false,
+    "strip_stopwords": false,
+    "include_prompt": false
+  },
+  "contrasts": [
+    {
+      "group_a": "claude-haiku-5.5",
+      "group_b": "human",
+      "n_texts_a": 600,
+      "n_texts_b": 600,
+      "n_tokens_a": 283384,
+      "n_tokens_b": 266210,
+      "characteristic_a": [
+        {
+          "word": "marcus",
+          "count_a": 230,
+          "count_b": 0,
+          "freq_a": 0.0008116195692064478,
+          "freq_b": 0.0,
+          "log_odds": 7.679126141576107,
+          "relative_freq": null
+        },
+        {
+          "word": "mara",
+          "count_a": 154,
+          "count_b": 0,
+          "freq_a": 0.000543432233294752,
+          "freq_b": 0.0,
+          "log_odds": 7.278213886860858,
+          "relative_freq": null
+        },
+        {
+          "word": "dana",
+          "count_a": 117,
+          "count_b": 0,
+          "freq_a": 0.00041286734607458433,
+          "freq_b": 0.0,
+          "log_odds": 7.0036404151384595,
+          "relative_freq": null
+        },
+        {
+          "word": "maya",
+          "count_a": 101,
+          "count_b": 0,
+          "freq_a": 0.000356406854303701,
+          "freq_b": 0.0,
+          "log_odds": 6.856722270561213,
+          "relative_freq": null
+        },
+        {
+          "word": "tomas",
+          "count_a": 99,
+          "count_b": 0,
+          "freq_a": 0.00034934929283234056,
+          "freq_b": 0.0,
+          "log_odds": 6.83674158587073,
+          "relative_freq": null
+        },
+        {
+          "word": "priya",
+          "count_a": 83,
+          "count_b": 0,
+          "freq_a": 0.00029288880106145723,
+          "freq_b": 0.0,
+          "log_odds": 6.66065684639619,
+          "relative_freq": null
+        },
+        {
+          "word": "ledger",
+          "count_a": 80,
+          "count_b": 0,
+          "freq_a": 0.0002823024588544166,
+          "freq_b": 0.0,
+          "log_odds": 6.623887998609101,
+          "relative_freq": null
+        },
+        {
+          "word": "mira",
+          "count_a": 72,
+          "count_b": 0,
+          "freq_a": 0.00025407221296897496,
+          "freq_b": 0.0,
+          "log_odds": 6.518666188825691,
+          "relative_freq": null
+        },
+        {
+          "word": "okafor",
+          "count_a": 71,
+          "count_b": 0,
+          "freq_a": 0.00025054343223329477,
+          "freq_b": 0.0,
+          "log_odds": 6.504699481343983,
+          "relative_freq": null
+        },
+        {
+          "word": "daniel",
+          "count_a": 70,
+          "count_b": 0,
+          "freq_a": 0.00024701465149761453,
+          "freq_b": 0.0,
+          "log_odds": 6.490534938575332,
+          "relative_freq": null
+        },
+        {
+          "word": "marisol",
+          "count_a": 58,
+          "count_b": 0,
+          "freq_a": 0.00020466928266945204,
+          "freq_b": 0.0,
+          "log_odds": 6.302777808392653,
+          "relative_freq": null
+        },
+        {
+          "word": "theo",
+          "count_a": 56,
+          "count_b": 0,
+          "freq_a": 0.00019761172119809163,
+          "freq_b": 0.0,
+          "log_odds": 6.267747957063438,
+          "relative_freq": null
+        },
+        {
+          "word": "clerk",
+          "count_a": 55,
+          "count_b": 0,
+          "freq_a": 0.00019408294046241141,
+          "freq_b": 0.0,
+          "log_odds": 6.249761860693656,
+          "relative_freq": null
+        },
+        {
+          "word": "bakery",
+          "count_a": 52,
+          "count_b": 0,
+          "freq_a": 0.0001834965982553708,
+          "freq_b": 0.0,
+          "log_odds": 6.193777093294109,
+          "relative_freq": null
+        },
+        {
+          "word": "nineteen",
+          "count_a": 51,
+          "count_b": 0,
+          "freq_a": 0.0001799678175196906,
+          "freq_b": 0.0,
+          "log_odds": 6.174396641744447,
+          "relative_freq": null
+        },
+        {
+          "word": "elena",
+          "count_a": 49,
+          "count_b": 0,
+          "freq_a": 0.00017291025604833019,
+          "freq_b": 0.0,
+          "log_odds": 6.134471179335263,
+          "relative_freq": null
+        },
+        {
+          "word": "marta",
+          "count_a": 46,
+          "count_b": 0,
+          "freq_a": 0.00016232391384128956,
+          "freq_b": 0.0,
+          "log_odds": 6.071425094537391,
+          "relative_freq": null
+        },
+        {
+          "word": "maren",
+          "count_a": 44,
+          "count_b": 0,
+          "freq_a": 0.00015526635236992915,
+          "freq_b": 0.0,
+          "log_odds": 6.027071926987587,
+          "relative_freq": null
+        },
+        {
+          "word": "marguerite",
+          "count_a": 40,
+          "count_b": 0,
+          "freq_a": 0.0001411512294272083,
+          "freq_b": 0.0,
+          "log_odds": 5.931988478847311,
+          "relative_freq": null
+        },
+        {
+          "word": "teo",
+          "count_a": 40,
+          "count_b": 0,
+          "freq_a": 0.0001411512294272083,
+          "freq_b": 0.0,
+          "log_odds": 5.931988478847311,
+          "relative_freq": null
+        },
+        {
+          "word": "ines",
+          "count_a": 37,
+          "count_b": 0,
+          "freq_a": 0.0001305648872201677,
+          "freq_b": 0.0,
+          "log_odds": 5.854229114148177,
+          "relative_freq": null
+        },
+        {
+          "word": "gerald",
+          "count_a": 37,
+          "count_b": 0,
+          "freq_a": 0.0001305648872201677,
+          "freq_b": 0.0,
+          "log_odds": 5.854229114148177,
+          "relative_freq": null
+        },
+        {
+          "word": "dennis",
+          "count_a": 34,
+          "count_b": 0,
+          "freq_a": 0.00011997854501312706,
+          "freq_b": 0.0,
+          "log_odds": 5.769909528824258,
+          "relative_freq": null
+        },
+        {
+          "word": "walter",
+          "count_a": 32,
+          "count_b": 0,
+          "freq_a": 0.00011292098354176665,
+          "freq_b": 0.0,
+          "log_odds": 5.709468174670758,
+          "relative_freq": null
+        },
+        {
+          "word": "violet",
+          "count_a": 32,
+          "count_b": 0,
+          "freq_a": 0.00011292098354176665,
+          "freq_b": 0.0,
+          "log_odds": 5.709468174670758,
+          "relative_freq": null
+        },
+        {
+          "word": "teodor",
+          "count_a": 31,
+          "count_b": 0,
+          "freq_a": 0.00010939220280608644,
+          "freq_b": 0.0,
+          "log_odds": 5.677819963719976,
+          "relative_freq": null
+        },
+        {
+          "word": "ilse",
+          "count_a": 31,
+          "count_b": 0,
+          "freq_a": 0.00010939220280608644,
+          "freq_b": 0.0,
+          "log_odds": 5.677819963719976,
+          "relative_freq": null
+        },
+        {
+          "word": "cannot",
+          "count_a": 30,
+          "count_b": 0,
+          "freq_a": 0.00010586342207040624,
+          "freq_b": 0.0,
+          "log_odds": 5.645137316289618,
+          "relative_freq": null
+        },
+        {
+          "word": "afterward",
+          "count_a": 29,
+          "count_b": 0,
+          "freq_a": 0.00010233464133472602,
+          "freq_b": 0.0,
+          "log_odds": 5.611350318712234,
+          "relative_freq": null
+        },
+        {
+          "word": "elias",
+          "count_a": 27,
+          "count_b": 0,
+          "freq_a": 9.527707986336561e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.540145872420442,
+          "relative_freq": null
+        }
+      ],
+      "characteristic_b": [
+        {
+          "word": "towards",
+          "count_a": 0,
+          "count_b": 152,
+          "freq_a": 0.0,
+          "freq_b": 0.0005709777994816123,
+          "log_odds": -7.38909624071855,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "shit",
+          "count_a": 0,
+          "count_b": 113,
+          "freq_a": 0.0,
+          "freq_b": 0.0004244769167198828,
+          "log_odds": -7.092830424575379,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "fuck",
+          "count_a": 0,
+          "count_b": 85,
+          "freq_a": 0.0,
+          "freq_b": 0.0003192967957627437,
+          "log_odds": -6.808385077032632,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "fun",
+          "count_a": 0,
+          "count_b": 44,
+          "freq_a": 0.0,
+          "freq_b": 0.00016528304721836145,
+          "log_odds": -6.151017823906104,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "although",
+          "count_a": 0,
+          "count_b": 33,
+          "freq_a": 0.0,
+          "freq_b": 0.00012396228541377107,
+          "log_odds": -5.864091323836321,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "barry",
+          "count_a": 0,
+          "count_b": 31,
+          "freq_a": 0.0,
+          "freq_b": 0.00011644941963111829,
+          "log_odds": -5.8017658606384925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "similar",
+          "count_a": 0,
+          "count_b": 30,
+          "freq_a": 0.0,
+          "freq_b": 0.0001126929867397919,
+          "log_odds": -5.769083213208134,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "user'admin",
+          "count_a": 0,
+          "count_b": 30,
+          "freq_a": 0.0,
+          "freq_b": 0.0001126929867397919,
+          "log_odds": -5.769083213208134,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jerry",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.00010893655384846549,
+          "log_odds": -5.7352962156307505,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "massive",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.00010893655384846549,
+          "log_odds": -5.7352962156307505,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ya",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.00010893655384846549,
+          "log_odds": -5.7352962156307505,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ass",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.00010893655384846549,
+          "log_odds": -5.7352962156307505,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "giant",
+          "count_a": 0,
+          "count_b": 28,
+          "freq_a": 0.0,
+          "freq_b": 0.0001051801209571391,
+          "log_odds": -5.700327617793004,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "com",
+          "count_a": 0,
+          "count_b": 27,
+          "freq_a": 0.0,
+          "freq_b": 0.00010142368806581271,
+          "log_odds": -5.664091769338959,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "throughout",
+          "count_a": 0,
+          "count_b": 27,
+          "freq_a": 0.0,
+          "freq_b": 0.00010142368806581271,
+          "log_odds": -5.664091769338959,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "major",
+          "count_a": 0,
+          "count_b": 27,
+          "freq_a": 0.0,
+          "freq_b": 0.00010142368806581271,
+          "log_odds": -5.664091769338959,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "john",
+          "count_a": 0,
+          "count_b": 26,
+          "freq_a": 0.0,
+          "freq_b": 9.76672551744863e-05,
+          "log_odds": -5.626493355781951,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "princess",
+          "count_a": 0,
+          "count_b": 26,
+          "freq_a": 0.0,
+          "freq_b": 9.76672551744863e-05,
+          "log_odds": -5.626493355781951,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "paul",
+          "count_a": 0,
+          "count_b": 25,
+          "freq_a": 0.0,
+          "freq_b": 9.391082228315991e-05,
+          "log_odds": -5.587425887591042,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "computer",
+          "count_a": 0,
+          "count_b": 23,
+          "freq_a": 0.0,
+          "freq_b": 8.639795650050711e-05,
+          "log_odds": -5.504390658981052,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "droid",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 7.888509071785433e-05,
+          "log_odds": -5.413831081935324,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "various",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 7.888509071785433e-05,
+          "log_odds": -5.413831081935324,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bobby",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 7.512865782652793e-05,
+          "log_odds": -5.365277856518333,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "likely",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 7.512865782652793e-05,
+          "log_odds": -5.365277856518333,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "technology",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 7.512865782652793e-05,
+          "log_odds": -5.365277856518333,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jaxson",
+          "count_a": 0,
+          "count_b": 19,
+          "freq_a": 0.0,
+          "freq_b": 7.137222493520153e-05,
+          "log_odds": -5.314246376505888,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "monica",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 6.761579204387513e-05,
+          "log_odds": -5.260469979725084,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "dave",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 6.761579204387513e-05,
+          "log_odds": -5.260469979725084,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "wow",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 6.761579204387513e-05,
+          "log_odds": -5.260469979725084,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "excitement",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 6.761579204387513e-05,
+          "log_odds": -5.260469979725084,
+          "relative_freq": 0.0
+        }
+      ]
+    },
+    {
+      "group_a": "gpt-6-luna",
+      "group_b": "human",
+      "n_texts_a": 500,
+      "n_texts_b": 500,
+      "n_tokens_a": 216887,
+      "n_tokens_b": 219240,
+      "characteristic_a": [
+        {
+          "word": "mara",
+          "count_a": 973,
+          "count_b": 0,
+          "freq_a": 0.0044862071032380916,
+          "freq_b": 0.0,
+          "log_odds": 9.19375862150003,
+          "relative_freq": null
+        },
+        {
+          "word": "elias",
+          "count_a": 88,
+          "count_b": 0,
+          "freq_a": 0.00040574123852513057,
+          "freq_b": 0.0,
+          "log_odds": 6.791744302614221,
+          "relative_freq": null
+        },
+        {
+          "word": "mara's",
+          "count_a": 88,
+          "count_b": 0,
+          "freq_a": 0.00040574123852513057,
+          "freq_b": 0.0,
+          "log_odds": 6.791744302614221,
+          "relative_freq": null
+        },
+        {
+          "word": "daniel",
+          "count_a": 59,
+          "count_b": 0,
+          "freq_a": 0.00027203105764753074,
+          "freq_b": 0.0,
+          "log_odds": 6.39250269408414,
+          "relative_freq": null
+        },
+        {
+          "word": "venn",
+          "count_a": 50,
+          "count_b": 0,
+          "freq_a": 0.00023053479461655147,
+          "freq_b": 0.0,
+          "log_odds": 6.227292777762907,
+          "relative_freq": null
+        },
+        {
+          "word": "milo",
+          "count_a": 49,
+          "count_b": 0,
+          "freq_a": 0.00022592409872422044,
+          "freq_b": 0.0,
+          "log_odds": 6.207130804472563,
+          "relative_freq": null
+        },
+        {
+          "word": "nia",
+          "count_a": 48,
+          "count_b": 0,
+          "freq_a": 0.00022131340283188943,
+          "freq_b": 0.0,
+          "log_odds": 6.186553946783802,
+          "relative_freq": null
+        },
+        {
+          "word": "tomas",
+          "count_a": 47,
+          "count_b": 0,
+          "freq_a": 0.0002167027069395584,
+          "freq_b": 0.0,
+          "log_odds": 6.165544770694459,
+          "relative_freq": null
+        },
+        {
+          "word": "rook",
+          "count_a": 41,
+          "count_b": 0,
+          "freq_a": 0.0001890385315855722,
+          "freq_b": 0.0,
+          "log_odds": 6.029279891174276,
+          "relative_freq": null
+        },
+        {
+          "word": "lena",
+          "count_a": 41,
+          "count_b": 0,
+          "freq_a": 0.0001890385315855722,
+          "freq_b": 0.0,
+          "log_odds": 6.029279891174276,
+          "relative_freq": null
+        },
+        {
+          "word": "afterward",
+          "count_a": 38,
+          "count_b": 0,
+          "freq_a": 0.00017520644390857913,
+          "freq_b": 0.0,
+          "log_odds": 5.9534860518047426,
+          "relative_freq": null
+        },
+        {
+          "word": "alvarez",
+          "count_a": 37,
+          "count_b": 0,
+          "freq_a": 0.0001705957480162481,
+          "freq_b": 0.0,
+          "log_odds": 5.926888739285476,
+          "relative_freq": null
+        },
+        {
+          "word": "clerk",
+          "count_a": 37,
+          "count_b": 0,
+          "freq_a": 0.0001705957480162481,
+          "freq_b": 0.0,
+          "log_odds": 5.926888739285476,
+          "relative_freq": null
+        },
+        {
+          "word": "mina",
+          "count_a": 36,
+          "count_b": 0,
+          "freq_a": 0.00016598505212391706,
+          "freq_b": 0.0,
+          "log_odds": 5.899564635010923,
+          "relative_freq": null
+        },
+        {
+          "word": "bakery",
+          "count_a": 34,
+          "count_b": 0,
+          "freq_a": 0.00015676366033925501,
+          "freq_b": 0.0,
+          "log_odds": 5.842569153961558,
+          "relative_freq": null
+        },
+        {
+          "word": "crackled",
+          "count_a": 32,
+          "count_b": 0,
+          "freq_a": 0.00014754226855459294,
+          "freq_b": 0.0,
+          "log_odds": 5.782127799808058,
+          "relative_freq": null
+        },
+        {
+          "word": "jo",
+          "count_a": 31,
+          "count_b": 0,
+          "freq_a": 0.0001429315726622619,
+          "freq_b": 0.0,
+          "log_odds": 5.750479588857276,
+          "relative_freq": null
+        },
+        {
+          "word": "ledger",
+          "count_a": 25,
+          "count_b": 0,
+          "freq_a": 0.00011526739730827574,
+          "freq_b": 0.0,
+          "log_odds": 5.536139615809826,
+          "relative_freq": null
+        },
+        {
+          "word": "notebook",
+          "count_a": 24,
+          "count_b": 0,
+          "freq_a": 0.00011065670141594471,
+          "freq_b": 0.0,
+          "log_odds": 5.495483610168697,
+          "relative_freq": null
+        },
+        {
+          "word": "marty",
+          "count_a": 24,
+          "count_b": 0,
+          "freq_a": 0.00011065670141594471,
+          "freq_b": 0.0,
+          "log_odds": 5.495483610168697,
+          "relative_freq": null
+        },
+        {
+          "word": "vey",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00010604600552361368,
+          "freq_b": 0.0,
+          "log_odds": 5.4531043871998355,
+          "relative_freq": null
+        },
+        {
+          "word": "bells",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00010604600552361368,
+          "freq_b": 0.0,
+          "log_odds": 5.4531043871998355,
+          "relative_freq": null
+        },
+        {
+          "word": "observatory",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00010604600552361368,
+          "freq_b": 0.0,
+          "log_odds": 5.4531043871998355,
+          "relative_freq": null
+        },
+        {
+          "word": "rafe",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00010604600552361368,
+          "freq_b": 0.0,
+          "log_odds": 5.4531043871998355,
+          "relative_freq": null
+        },
+        {
+          "word": "sato",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00010604600552361368,
+          "freq_b": 0.0,
+          "log_odds": 5.4531043871998355,
+          "relative_freq": null
+        },
+        {
+          "word": "sunrise",
+          "count_a": 22,
+          "count_b": 0,
+          "freq_a": 0.00010143530963128264,
+          "freq_b": 0.0,
+          "log_odds": 5.408849378195795,
+          "relative_freq": null
+        },
+        {
+          "word": "cannot",
+          "count_a": 21,
+          "count_b": 0,
+          "freq_a": 9.682461373895162e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.362544810154108,
+          "relative_freq": null
+        },
+        {
+          "word": "borrowed",
+          "count_a": 21,
+          "count_b": 0,
+          "freq_a": 9.682461373895162e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.362544810154108,
+          "relative_freq": null
+        },
+        {
+          "word": "lucien",
+          "count_a": 21,
+          "count_b": 0,
+          "freq_a": 9.682461373895162e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.362544810154108,
+          "relative_freq": null
+        },
+        {
+          "word": "mira",
+          "count_a": 21,
+          "count_b": 0,
+          "freq_a": 9.682461373895162e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.362544810154108,
+          "relative_freq": null
+        }
+      ],
+      "characteristic_b": [
+        {
+          "word": "towards",
+          "count_a": 0,
+          "count_b": 132,
+          "freq_a": 0.0,
+          "freq_b": 0.00060207991242474,
+          "log_odds": -7.175457627844284,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "shit",
+          "count_a": 0,
+          "count_b": 94,
+          "freq_a": 0.0,
+          "freq_b": 0.0004287538770297391,
+          "log_odds": -6.836256462907338,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "fuck",
+          "count_a": 0,
+          "count_b": 61,
+          "freq_a": 0.0,
+          "freq_b": 0.0002782338989235541,
+          "log_odds": -6.404410282493553,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "alright",
+          "count_a": 0,
+          "count_b": 35,
+          "freq_a": 0.0,
+          "freq_b": 0.00015964240102171138,
+          "log_odds": -5.850099546787824,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jerry",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.00013227513227513228,
+          "log_odds": -5.662636590493451,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ok",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.00013227513227513228,
+          "log_odds": -5.662636590493451,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "stuff",
+          "count_a": 0,
+          "count_b": 28,
+          "freq_a": 0.0,
+          "freq_b": 0.0001277139208173691,
+          "log_odds": -5.627667992655704,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ya",
+          "count_a": 0,
+          "count_b": 27,
+          "freq_a": 0.0,
+          "freq_b": 0.0001231527093596059,
+          "log_odds": -5.59143214420166,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "princess",
+          "count_a": 0,
+          "count_b": 26,
+          "freq_a": 0.0,
+          "freq_b": 0.00011859149790184272,
+          "log_odds": -5.5538337306446515,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "walks",
+          "count_a": 0,
+          "count_b": 25,
+          "freq_a": 0.0,
+          "freq_b": 0.00011403028644407955,
+          "log_odds": -5.514766262453742,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "paul",
+          "count_a": 0,
+          "count_b": 24,
+          "freq_a": 0.0,
+          "freq_b": 0.00010946907498631637,
+          "log_odds": -5.474110256812613,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "although",
+          "count_a": 0,
+          "count_b": 24,
+          "freq_a": 0.0,
+          "freq_b": 0.00010946907498631637,
+          "log_odds": -5.474110256812613,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bruce",
+          "count_a": 0,
+          "count_b": 23,
+          "freq_a": 0.0,
+          "freq_b": 0.00010490786352855318,
+          "log_odds": -5.431731033843752,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "throughout",
+          "count_a": 0,
+          "count_b": 23,
+          "freq_a": 0.0,
+          "freq_b": 0.00010490786352855318,
+          "log_odds": -5.431731033843752,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ass",
+          "count_a": 0,
+          "count_b": 22,
+          "freq_a": 0.0,
+          "freq_b": 0.00010034665207079,
+          "log_odds": -5.387476024839711,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "droid",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 9.578544061302682e-05,
+          "log_odds": -5.341171456798024,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "race",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 9.578544061302682e-05,
+          "log_odds": -5.341171456798024,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "youth",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 9.578544061302682e-05,
+          "log_odds": -5.341171456798024,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bobby",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 9.122422915526363e-05,
+          "log_odds": -5.292618231381034,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "massive",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 9.122422915526363e-05,
+          "log_odds": -5.292618231381034,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "15",
+          "count_a": 0,
+          "count_b": 19,
+          "freq_a": 0.0,
+          "freq_b": 8.666301769750045e-05,
+          "log_odds": -5.2415867513685885,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "akron",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 8.210180623973728e-05,
+          "log_odds": -5.187810354587784,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "odd",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 8.210180623973728e-05,
+          "log_odds": -5.187810354587784,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "amazing",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 8.210180623973728e-05,
+          "log_odds": -5.187810354587784,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "20",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 7.754059478197409e-05,
+          "log_odds": -5.130976879824618,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "dave",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 7.754059478197409e-05,
+          "log_odds": -5.130976879824618,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "swear",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 7.754059478197409e-05,
+          "log_odds": -5.130976879824618,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "kevin",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 7.754059478197409e-05,
+          "log_odds": -5.130976879824618,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "edit",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 7.754059478197409e-05,
+          "log_odds": -5.130976879824618,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "com",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 7.754059478197409e-05,
+          "log_odds": -5.130976879824618,
+          "relative_freq": 0.0
+        }
+      ]
+    },
+    {
+      "group_a": "mistral-5-flash",
+      "group_b": "human",
+      "n_texts_a": 383,
+      "n_texts_b": 383,
+      "n_tokens_a": 171057,
+      "n_tokens_b": 167620,
+      "characteristic_a": [
+        {
+          "word": "mara",
+          "count_a": 735,
+          "count_b": 0,
+          "freq_a": 0.004296813342920781,
+          "freq_b": 0.0,
+          "log_odds": 8.882518428944726,
+          "relative_freq": null
+        },
+        {
+          "word": "mara's",
+          "count_a": 103,
+          "count_b": 0,
+          "freq_a": 0.0006021384684637284,
+          "freq_b": 0.0,
+          "log_odds": 6.9182112755875975,
+          "relative_freq": null
+        },
+        {
+          "word": "daniel",
+          "count_a": 93,
+          "count_b": 0,
+          "freq_a": 0.0005436784229818131,
+          "freq_b": 0.0,
+          "log_odds": 6.8161860688477045,
+          "relative_freq": null
+        },
+        {
+          "word": "elias",
+          "count_a": 93,
+          "count_b": 0,
+          "freq_a": 0.0005436784229818131,
+          "freq_b": 0.0,
+          "log_odds": 6.8161860688477045,
+          "relative_freq": null
+        },
+        {
+          "word": "lena",
+          "count_a": 76,
+          "count_b": 0,
+          "freq_a": 0.0004442963456625569,
+          "freq_b": 0.0,
+          "log_odds": 6.614560149432323,
+          "relative_freq": null
+        },
+        {
+          "word": "photograph",
+          "count_a": 74,
+          "count_b": 0,
+          "freq_a": 0.00043260433656617386,
+          "freq_b": 0.0,
+          "log_odds": 6.587927416866725,
+          "relative_freq": null
+        },
+        {
+          "word": "eli",
+          "count_a": 67,
+          "count_b": 0,
+          "freq_a": 0.00039168230472883306,
+          "freq_b": 0.0,
+          "log_odds": 6.488695928542319,
+          "relative_freq": null
+        },
+        {
+          "word": "milo",
+          "count_a": 55,
+          "count_b": 0,
+          "freq_a": 0.0003215302501505346,
+          "freq_b": 0.0,
+          "log_odds": 6.291661600723552,
+          "relative_freq": null
+        },
+        {
+          "word": "ledger",
+          "count_a": 53,
+          "count_b": 0,
+          "freq_a": 0.0003098382410541515,
+          "freq_b": 0.0,
+          "log_odds": 6.254688812812576,
+          "relative_freq": null
+        },
+        {
+          "word": "voss",
+          "count_a": 52,
+          "count_b": 0,
+          "freq_a": 0.00030399223650596,
+          "freq_b": 0.0,
+          "log_odds": 6.235676833324004,
+          "relative_freq": null
+        },
+        {
+          "word": "tomas",
+          "count_a": 52,
+          "count_b": 0,
+          "freq_a": 0.00030399223650596,
+          "freq_b": 0.0,
+          "log_odds": 6.235676833324004,
+          "relative_freq": null
+        },
+        {
+          "word": "theo",
+          "count_a": 50,
+          "count_b": 0,
+          "freq_a": 0.0002923002274095769,
+          "freq_b": 0.0,
+          "log_odds": 6.196532892655503,
+          "relative_freq": null
+        },
+        {
+          "word": "afterward",
+          "count_a": 47,
+          "count_b": 0,
+          "freq_a": 0.0002747622137650023,
+          "freq_b": 0.0,
+          "log_odds": 6.134784885587055,
+          "relative_freq": null
+        },
+        {
+          "word": "venn",
+          "count_a": 46,
+          "count_b": 0,
+          "freq_a": 0.00026891620921681077,
+          "freq_b": 0.0,
+          "log_odds": 6.113324834567286,
+          "relative_freq": null
+        },
+        {
+          "word": "elena",
+          "count_a": 41,
+          "count_b": 0,
+          "freq_a": 0.00023968618647585306,
+          "freq_b": 0.0,
+          "log_odds": 5.998520006066872,
+          "relative_freq": null
+        },
+        {
+          "word": "mrs",
+          "count_a": 39,
+          "count_b": 0,
+          "freq_a": 0.00022799417737947,
+          "freq_b": 0.0,
+          "log_odds": 5.948634351556003,
+          "relative_freq": null
+        },
+        {
+          "word": "notebook",
+          "count_a": 38,
+          "count_b": 0,
+          "freq_a": 0.00022214817283127845,
+          "freq_b": 0.0,
+          "log_odds": 5.9227261666973385,
+          "relative_freq": null
+        },
+        {
+          "word": "kettle",
+          "count_a": 37,
+          "count_b": 0,
+          "freq_a": 0.00021630216828308693,
+          "freq_b": 0.0,
+          "log_odds": 5.896128854178073,
+          "relative_freq": null
+        },
+        {
+          "word": "seventeen",
+          "count_a": 36,
+          "count_b": 0,
+          "freq_a": 0.00021045616373489539,
+          "freq_b": 0.0,
+          "log_odds": 5.868804749903519,
+          "relative_freq": null
+        },
+        {
+          "word": "mira",
+          "count_a": 34,
+          "count_b": 0,
+          "freq_a": 0.00019876415463851232,
+          "freq_b": 0.0,
+          "log_odds": 5.811809268854154,
+          "relative_freq": null
+        },
+        {
+          "word": "sen",
+          "count_a": 30,
+          "count_b": 0,
+          "freq_a": 0.00017538013644574616,
+          "freq_b": 0.0,
+          "log_odds": 5.687037056319514,
+          "relative_freq": null
+        },
+        {
+          "word": "clara",
+          "count_a": 29,
+          "count_b": 0,
+          "freq_a": 0.0001695341318975546,
+          "freq_b": 0.0,
+          "log_odds": 5.65325005874213,
+          "relative_freq": null
+        },
+        {
+          "word": "cannot",
+          "count_a": 28,
+          "count_b": 0,
+          "freq_a": 0.00016368812734936307,
+          "freq_b": 0.0,
+          "log_odds": 5.618281460904384,
+          "relative_freq": null
+        },
+        {
+          "word": "refrigerator",
+          "count_a": 28,
+          "count_b": 0,
+          "freq_a": 0.00016368812734936307,
+          "freq_b": 0.0,
+          "log_odds": 5.618281460904384,
+          "relative_freq": null
+        },
+        {
+          "word": "elian",
+          "count_a": 27,
+          "count_b": 0,
+          "freq_a": 0.00015784212280117155,
+          "freq_b": 0.0,
+          "log_odds": 5.582045612450338,
+          "relative_freq": null
+        },
+        {
+          "word": "wren",
+          "count_a": 26,
+          "count_b": 0,
+          "freq_a": 0.00015199611825298,
+          "freq_b": 0.0,
+          "log_odds": 5.544447198893331,
+          "relative_freq": null
+        },
+        {
+          "word": "nico",
+          "count_a": 25,
+          "count_b": 0,
+          "freq_a": 0.00014615011370478845,
+          "freq_b": 0.0,
+          "log_odds": 5.505379730702422,
+          "relative_freq": null
+        },
+        {
+          "word": "sera",
+          "count_a": 24,
+          "count_b": 0,
+          "freq_a": 0.00014030410915659693,
+          "freq_b": 0.0,
+          "log_odds": 5.464723725061293,
+          "relative_freq": null
+        },
+        {
+          "word": "cheered",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00013445810460840539,
+          "freq_b": 0.0,
+          "log_odds": 5.4223445020924315,
+          "relative_freq": null
+        },
+        {
+          "word": "bakery",
+          "count_a": 22,
+          "count_b": 0,
+          "freq_a": 0.00012861210006021384,
+          "freq_b": 0.0,
+          "log_odds": 5.378089493088391,
+          "relative_freq": null
+        }
+      ],
+      "characteristic_b": [
+        {
+          "word": "towards",
+          "count_a": 0,
+          "count_b": 107,
+          "freq_a": 0.0,
+          "freq_b": 0.000638348645746331,
+          "log_odds": -6.9964212788771105,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "shit",
+          "count_a": 0,
+          "count_b": 69,
+          "freq_a": 0.0,
+          "freq_b": 0.00041164538837847514,
+          "log_odds": -6.558213032197032,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "guy",
+          "count_a": 0,
+          "count_b": 52,
+          "freq_a": 0.0,
+          "freq_b": 0.0003102255100823291,
+          "log_odds": -6.275823250182729,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "fuck",
+          "count_a": 0,
+          "count_b": 48,
+          "freq_a": 0.0,
+          "freq_b": 0.0002863620093067653,
+          "log_odds": -6.195940478535124,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "gonna",
+          "count_a": 0,
+          "count_b": 33,
+          "freq_a": 0.0,
+          "freq_b": 0.00019687388139840115,
+          "log_odds": -5.8221915838064255,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "sam",
+          "count_a": 0,
+          "count_b": 33,
+          "freq_a": 0.0,
+          "freq_b": 0.00019687388139840115,
+          "log_odds": -5.8221915838064255,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "thanks",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.00017301038062283736,
+          "log_odds": -5.693396475600855,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "fun",
+          "count_a": 0,
+          "count_b": 27,
+          "freq_a": 0.0,
+          "freq_b": 0.0001610786302350555,
+          "log_odds": -5.622192029309063,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ya",
+          "count_a": 0,
+          "count_b": 26,
+          "freq_a": 0.0,
+          "freq_b": 0.00015511275504116455,
+          "log_odds": -5.5845936157520555,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "alright",
+          "count_a": 0,
+          "count_b": 26,
+          "freq_a": 0.0,
+          "freq_b": 0.00015511275504116455,
+          "log_odds": -5.5845936157520555,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "stuff",
+          "count_a": 0,
+          "count_b": 24,
+          "freq_a": 0.0,
+          "freq_b": 0.00014318100465338264,
+          "log_odds": -5.5048701419200174,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "john",
+          "count_a": 0,
+          "count_b": 22,
+          "freq_a": 0.0,
+          "freq_b": 0.00013124925426560076,
+          "log_odds": -5.418235909947115,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ok",
+          "count_a": 0,
+          "count_b": 22,
+          "freq_a": 0.0,
+          "freq_b": 0.00013124925426560076,
+          "log_odds": -5.418235909947115,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jerry",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 0.00012528337907170983,
+          "log_odds": -5.371931341905428,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "droid",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 0.00012528337907170983,
+          "log_odds": -5.371931341905428,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bobby",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 0.00011931750387781887,
+          "log_odds": -5.323378116488438,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "literally",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 0.00011931750387781887,
+          "log_odds": -5.323378116488438,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "pitch",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 0.00011931750387781887,
+          "log_odds": -5.323378116488438,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "uh",
+          "count_a": 0,
+          "count_b": 19,
+          "freq_a": 0.0,
+          "freq_b": 0.00011335162868392793,
+          "log_odds": -5.272346636475992,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "massive",
+          "count_a": 0,
+          "count_b": 19,
+          "freq_a": 0.0,
+          "freq_b": 0.00011335162868392793,
+          "log_odds": -5.272346636475992,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "paul",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 0.00010738575349003698,
+          "log_odds": -5.218570239695188,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "girls",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 0.00010738575349003698,
+          "log_odds": -5.218570239695188,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "akron",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 0.00010738575349003698,
+          "log_odds": -5.218570239695188,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "huge",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 0.00010738575349003698,
+          "log_odds": -5.218570239695188,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "dave",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 0.00010141987829614604,
+          "log_odds": -5.161736764932022,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "similar",
+          "count_a": 0,
+          "count_b": 16,
+          "freq_a": 0.0,
+          "freq_b": 9.54540031022551e-05,
+          "log_odds": -5.101477573413825,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ass",
+          "count_a": 0,
+          "count_b": 16,
+          "freq_a": 0.0,
+          "freq_b": 9.54540031022551e-05,
+          "log_odds": -5.101477573413825,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "major",
+          "count_a": 0,
+          "count_b": 16,
+          "freq_a": 0.0,
+          "freq_b": 9.54540031022551e-05,
+          "log_odds": -5.101477573413825,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "excited",
+          "count_a": 0,
+          "count_b": 15,
+          "freq_a": 0.0,
+          "freq_b": 8.948812790836415e-05,
+          "log_odds": -5.037353045244286,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "todd",
+          "count_a": 0,
+          "count_b": 15,
+          "freq_a": 0.0,
+          "freq_b": 8.948812790836415e-05,
+          "log_odds": -5.037353045244286,
+          "relative_freq": 0.0
+        }
+      ]
+    },
+    {
+      "group_a": "claude-haiku-5.5",
+      "group_b": "gpt-6-luna",
+      "n_texts_a": 500,
+      "n_texts_b": 500,
+      "n_tokens_a": 233584,
+      "n_tokens_b": 216887,
+      "characteristic_a": [
+        {
+          "word": "maya",
+          "count_a": 80,
+          "count_b": 0,
+          "freq_a": 0.0003424892115898349,
+          "freq_b": 0.0,
+          "log_odds": 6.6122454577299425,
+          "relative_freq": null
+        },
+        {
+          "word": "marisol",
+          "count_a": 43,
+          "count_b": 0,
+          "freq_a": 0.00018408795122953626,
+          "freq_b": 0.0,
+          "log_odds": 5.992492600765331,
+          "relative_freq": null
+        },
+        {
+          "word": "maren",
+          "count_a": 42,
+          "count_b": 0,
+          "freq_a": 0.00017980683608466333,
+          "freq_b": 0.0,
+          "log_odds": 5.969017344343965,
+          "relative_freq": null
+        },
+        {
+          "word": "marguerite",
+          "count_a": 40,
+          "count_b": 0,
+          "freq_a": 0.00017124460579491746,
+          "freq_b": 0.0,
+          "log_odds": 5.920345937968153,
+          "relative_freq": null
+        },
+        {
+          "word": "marta",
+          "count_a": 39,
+          "count_b": 0,
+          "freq_a": 0.00016696349065004453,
+          "freq_b": 0.0,
+          "log_odds": 5.89509207064695,
+          "relative_freq": null
+        },
+        {
+          "word": "dennis",
+          "count_a": 34,
+          "count_b": 0,
+          "freq_a": 0.00014555791492567983,
+          "freq_b": 0.0,
+          "log_odds": 5.7582669879451,
+          "relative_freq": null
+        },
+        {
+          "word": "gerald",
+          "count_a": 32,
+          "count_b": 0,
+          "freq_a": 0.00013699568463593396,
+          "freq_b": 0.0,
+          "log_odds": 5.6978256337916,
+          "relative_freq": null
+        },
+        {
+          "word": "dale",
+          "count_a": 28,
+          "count_b": 0,
+          "freq_a": 0.00011987122405644223,
+          "freq_b": 0.0,
+          "log_odds": 5.564739179995329,
+          "relative_freq": null
+        },
+        {
+          "word": "dorian",
+          "count_a": 26,
+          "count_b": 0,
+          "freq_a": 0.00011130899376669635,
+          "freq_b": 0.0,
+          "log_odds": 5.490904917984277,
+          "relative_freq": null
+        },
+        {
+          "word": "teo",
+          "count_a": 26,
+          "count_b": 0,
+          "freq_a": 0.00011130899376669635,
+          "freq_b": 0.0,
+          "log_odds": 5.490904917984277,
+          "relative_freq": null
+        },
+        {
+          "word": "teodor",
+          "count_a": 25,
+          "count_b": 0,
+          "freq_a": 0.00010702787862182341,
+          "freq_b": 0.0,
+          "log_odds": 5.451837449793367,
+          "relative_freq": null
+        },
+        {
+          "word": "hale",
+          "count_a": 24,
+          "count_b": 0,
+          "freq_a": 0.00010274676347695048,
+          "freq_b": 0.0,
+          "log_odds": 5.411181444152239,
+          "relative_freq": null
+        },
+        {
+          "word": "wren",
+          "count_a": 22,
+          "count_b": 0,
+          "freq_a": 9.41845331872046e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.324547212179336,
+          "relative_freq": null
+        },
+        {
+          "word": "ines",
+          "count_a": 20,
+          "count_b": 0,
+          "freq_a": 8.562230289745873e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.2296894187206595,
+          "relative_freq": null
+        },
+        {
+          "word": "okonkwo",
+          "count_a": 20,
+          "count_b": 0,
+          "freq_a": 8.562230289745873e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.2296894187206595,
+          "relative_freq": null
+        },
+        {
+          "word": "margaret",
+          "count_a": 19,
+          "count_b": 0,
+          "freq_a": 8.13411877525858e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.178657938708214,
+          "relative_freq": null
+        },
+        {
+          "word": "harold",
+          "count_a": 18,
+          "count_b": 0,
+          "freq_a": 7.706007260771286e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.124881541927409,
+          "relative_freq": null
+        },
+        {
+          "word": "ray",
+          "count_a": 18,
+          "count_b": 0,
+          "freq_a": 7.706007260771286e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.124881541927409,
+          "relative_freq": null
+        },
+        {
+          "word": "dolores",
+          "count_a": 18,
+          "count_b": 0,
+          "freq_a": 7.706007260771286e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.124881541927409,
+          "relative_freq": null
+        },
+        {
+          "word": "marcus",
+          "count_a": 193,
+          "count_b": 1,
+          "freq_a": 0.0008262552229604767,
+          "freq_b": 4.6106958923310295e-06,
+          "log_odds": 5.094282520291728,
+          "relative_freq": 179.2040165422289
+        },
+        {
+          "word": "eastern",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 7.277895746283992e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.068048067164243,
+          "relative_freq": null
+        },
+        {
+          "word": "dan",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 7.277895746283992e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.068048067164243,
+          "relative_freq": null
+        },
+        {
+          "word": "hollis",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 7.277895746283992e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.068048067164243,
+          "relative_freq": null
+        },
+        {
+          "word": "frank",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 7.277895746283992e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.068048067164243,
+          "relative_freq": null
+        },
+        {
+          "word": "halvorsen",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 7.277895746283992e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.068048067164243,
+          "relative_freq": null
+        },
+        {
+          "word": "ilse",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 7.277895746283992e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.068048067164243,
+          "relative_freq": null
+        },
+        {
+          "word": "gordon",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 6.849784231796698e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.007788875646047,
+          "relative_freq": null
+        },
+        {
+          "word": "k-40",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 6.849784231796698e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.007788875646047,
+          "relative_freq": null
+        },
+        {
+          "word": "reyes",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 6.849784231796698e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.007788875646047,
+          "relative_freq": null
+        },
+        {
+          "word": "vance",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 6.849784231796698e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.007788875646047,
+          "relative_freq": null
+        }
+      ],
+      "characteristic_b": [
+        {
+          "word": "milo",
+          "count_a": 0,
+          "count_b": 49,
+          "freq_a": 0.0,
+          "freq_b": 0.00022592409872422044,
+          "log_odds": -6.2700596171329375,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nia",
+          "count_a": 0,
+          "count_b": 48,
+          "freq_a": 0.0,
+          "freq_b": 0.00022131340283188943,
+          "log_odds": -6.249482759444177,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "rook",
+          "count_a": 0,
+          "count_b": 41,
+          "freq_a": 0.0,
+          "freq_b": 0.0001890385315855722,
+          "log_odds": -6.092208703834651,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "mina",
+          "count_a": 0,
+          "count_b": 36,
+          "freq_a": 0.0,
+          "freq_b": 0.00016598505212391706,
+          "log_odds": -5.962493447671298,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jo",
+          "count_a": 0,
+          "count_b": 31,
+          "freq_a": 0.0,
+          "freq_b": 0.0001429315726622619,
+          "log_odds": -5.81340840151765,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "marty",
+          "count_a": 0,
+          "count_b": 24,
+          "freq_a": 0.0,
+          "freq_b": 0.00011065670141594471,
+          "log_odds": -5.558412422829071,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "sato",
+          "count_a": 0,
+          "count_b": 23,
+          "freq_a": 0.0,
+          "freq_b": 0.00010604600552361368,
+          "log_odds": -5.51603319986021,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "rafe",
+          "count_a": 0,
+          "count_b": 23,
+          "freq_a": 0.0,
+          "freq_b": 0.00010604600552361368,
+          "log_odds": -5.51603319986021,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "lucien",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 9.682461373895162e-05,
+          "log_odds": -5.425473622814483,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bellwether",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 9.221391784662059e-05,
+          "log_odds": -5.376920397397492,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "doc",
+          "count_a": 0,
+          "count_b": 19,
+          "freq_a": 0.0,
+          "freq_b": 8.760322195428956e-05,
+          "log_odds": -5.325888917385046,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "rusk",
+          "count_a": 0,
+          "count_b": 19,
+          "freq_a": 0.0,
+          "freq_b": 8.760322195428956e-05,
+          "log_odds": -5.325888917385046,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "june's",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 8.299252606195853e-05,
+          "log_odds": -5.272112520604242,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "lila",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 8.299252606195853e-05,
+          "log_odds": -5.272112520604242,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "elian",
+          "count_a": 0,
+          "count_b": 16,
+          "freq_a": 0.0,
+          "freq_b": 7.377113427729647e-05,
+          "log_odds": -5.155019854322879,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "leo",
+          "count_a": 0,
+          "count_b": 15,
+          "freq_a": 0.0,
+          "freq_b": 6.916043838496545e-05,
+          "log_odds": -5.0908953261533405,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "finch",
+          "count_a": 0,
+          "count_b": 15,
+          "freq_a": 0.0,
+          "freq_b": 6.916043838496545e-05,
+          "log_odds": -5.0908953261533405,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "neris",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 6.454974249263441e-05,
+          "log_odds": -5.022375379716585,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "martin's",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 6.454974249263441e-05,
+          "log_odds": -5.022375379716585,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ben",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 6.454974249263441e-05,
+          "log_odds": -5.022375379716585,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "vale's",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 5.9939046600303386e-05,
+          "log_odds": -4.948812812539568,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "swallowing",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 5.532835070797236e-05,
+          "log_odds": -4.869406034935158,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "khelt",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 5.532835070797236e-05,
+          "log_odds": -4.869406034935158,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "eddie",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 5.532835070797236e-05,
+          "log_odds": -4.869406034935158,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "neri",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 5.071765481564132e-05,
+          "log_odds": -4.783145690650751,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bowls",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 5.071765481564132e-05,
+          "log_odds": -4.783145690650751,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "safely",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 5.071765481564132e-05,
+          "log_odds": -4.783145690650751,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "annie's",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 5.071765481564132e-05,
+          "log_odds": -4.783145690650751,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "berto",
+          "count_a": 0,
+          "count_b": 10,
+          "freq_a": 0.0,
+          "freq_b": 4.610695892331029e-05,
+          "log_odds": -4.688736006179676,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "roofs",
+          "count_a": 0,
+          "count_b": 10,
+          "freq_a": 0.0,
+          "freq_b": 4.610695892331029e-05,
+          "log_odds": -4.688736006179676,
+          "relative_freq": 0.0
+        }
+      ]
+    },
+    {
+      "group_a": "claude-haiku-5.5",
+      "group_b": "mistral-5-flash",
+      "n_texts_a": 383,
+      "n_texts_b": 383,
+      "n_tokens_a": 178653,
+      "n_tokens_b": 171057,
+      "characteristic_a": [
+        {
+          "word": "marcus",
+          "count_a": 128,
+          "count_b": 0,
+          "freq_a": 0.0007164727152636675,
+          "freq_b": 0.0,
+          "log_odds": 7.112325637292014,
+          "relative_freq": null
+        },
+        {
+          "word": "marta",
+          "count_a": 36,
+          "count_b": 0,
+          "freq_a": 0.0002015079511679065,
+          "freq_b": 0.0,
+          "log_odds": 5.845807293728161,
+          "relative_freq": null
+        },
+        {
+          "word": "dorian",
+          "count_a": 26,
+          "count_b": 0,
+          "freq_a": 0.00014553352028793247,
+          "freq_b": 0.0,
+          "log_odds": 5.521449742717973,
+          "relative_freq": null
+        },
+        {
+          "word": "teo",
+          "count_a": 26,
+          "count_b": 0,
+          "freq_a": 0.00014553352028793247,
+          "freq_b": 0.0,
+          "log_odds": 5.521449742717973,
+          "relative_freq": null
+        },
+        {
+          "word": "marguerite",
+          "count_a": 24,
+          "count_b": 0,
+          "freq_a": 0.00013433863411193767,
+          "freq_b": 0.0,
+          "log_odds": 5.441726268885935,
+          "relative_freq": null
+        },
+        {
+          "word": "dale",
+          "count_a": 24,
+          "count_b": 0,
+          "freq_a": 0.00013433863411193767,
+          "freq_b": 0.0,
+          "log_odds": 5.441726268885935,
+          "relative_freq": null
+        },
+        {
+          "word": "ines",
+          "count_a": 20,
+          "count_b": 0,
+          "freq_a": 0.00011194886175994806,
+          "freq_b": 0.0,
+          "log_odds": 5.260234243454355,
+          "relative_freq": null
+        },
+        {
+          "word": "grinning",
+          "count_a": 18,
+          "count_b": 0,
+          "freq_a": 0.00010075397558395325,
+          "freq_b": 0.0,
+          "log_odds": 5.155426366661105,
+          "relative_freq": null
+        },
+        {
+          "word": "teodor",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 9.515653249595585e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.0985928918979395,
+          "relative_freq": null
+        },
+        {
+          "word": "frank",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 9.515653249595585e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.0985928918979395,
+          "relative_freq": null
+        },
+        {
+          "word": "dolores",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 9.515653249595585e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.0985928918979395,
+          "relative_freq": null
+        },
+        {
+          "word": "harold",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 8.955908940795844e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.038333700379742,
+          "relative_freq": null
+        },
+        {
+          "word": "photo",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 8.955908940795844e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.038333700379742,
+          "relative_freq": null
+        },
+        {
+          "word": "gordon",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 8.955908940795844e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.038333700379742,
+          "relative_freq": null
+        },
+        {
+          "word": "k-40",
+          "count_a": 16,
+          "count_b": 0,
+          "freq_a": 8.955908940795844e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.038333700379742,
+          "relative_freq": null
+        },
+        {
+          "word": "hollis",
+          "count_a": 15,
+          "count_b": 0,
+          "freq_a": 8.396164631996104e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.9742091722102035,
+          "relative_freq": null
+        },
+        {
+          "word": "abaddon",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "bay",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "denise",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "ondine",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "reyes",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "hal",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "unhurried",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "okonkwo",
+          "count_a": 14,
+          "count_b": 0,
+          "freq_a": 7.836420323196364e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.905689225773448,
+          "relative_freq": null
+        },
+        {
+          "word": "marrow",
+          "count_a": 13,
+          "count_b": 0,
+          "freq_a": 7.276676014396623e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.832126658596431,
+          "relative_freq": null
+        },
+        {
+          "word": "dan",
+          "count_a": 13,
+          "count_b": 0,
+          "freq_a": 7.276676014396623e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.832126658596431,
+          "relative_freq": null
+        },
+        {
+          "word": "maple",
+          "count_a": 13,
+          "count_b": 0,
+          "freq_a": 7.276676014396623e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.832126658596431,
+          "relative_freq": null
+        },
+        {
+          "word": "amber",
+          "count_a": 13,
+          "count_b": 0,
+          "freq_a": 7.276676014396623e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.832126658596431,
+          "relative_freq": null
+        },
+        {
+          "word": "vance",
+          "count_a": 13,
+          "count_b": 0,
+          "freq_a": 7.276676014396623e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.832126658596431,
+          "relative_freq": null
+        },
+        {
+          "word": "halvorsen",
+          "count_a": 13,
+          "count_b": 0,
+          "freq_a": 7.276676014396623e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.832126658596431,
+          "relative_freq": null
+        }
+      ],
+      "characteristic_b": [
+        {
+          "word": "milo",
+          "count_a": 0,
+          "count_b": 55,
+          "freq_a": 0.0,
+          "freq_b": 0.0003215302501505346,
+          "log_odds": -6.354805473757635,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "sen",
+          "count_a": 0,
+          "count_b": 30,
+          "freq_a": 0.0,
+          "freq_b": 0.00017538013644574616,
+          "log_odds": -5.750180929353596,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "clara",
+          "count_a": 0,
+          "count_b": 29,
+          "freq_a": 0.0,
+          "freq_b": 0.0001695341318975546,
+          "log_odds": -5.716393931776213,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "scarf",
+          "count_a": 0,
+          "count_b": 28,
+          "freq_a": 0.0,
+          "freq_b": 0.00016368812734936307,
+          "log_odds": -5.681425333938466,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "elian",
+          "count_a": 0,
+          "count_b": 27,
+          "freq_a": 0.0,
+          "freq_b": 0.00015784212280117155,
+          "log_odds": -5.645189485484422,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nico",
+          "count_a": 0,
+          "count_b": 25,
+          "freq_a": 0.0,
+          "freq_b": 0.00014615011370478845,
+          "log_odds": -5.568523603736504,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "sera",
+          "count_a": 0,
+          "count_b": 24,
+          "freq_a": 0.0,
+          "freq_b": 0.00014030410915659693,
+          "log_odds": -5.5278675980953755,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "june's",
+          "count_a": 0,
+          "count_b": 20,
+          "freq_a": 0.0,
+          "freq_b": 0.00011692009096383077,
+          "log_odds": -5.3463755726637965,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "boggle",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 0.00010522808186744769,
+          "log_odds": -5.241567695870546,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "justiciar",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 9.938207731925616e-05,
+          "log_odds": -5.18473422110738,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "imani",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 9.938207731925616e-05,
+          "log_odds": -5.18473422110738,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bellwether",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 8.184406367468153e-05,
+          "log_odds": -4.991830554982888,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "tamsin",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 8.184406367468153e-05,
+          "log_odds": -4.991830554982888,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jun",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 8.184406367468153e-05,
+          "log_odds": -4.991830554982888,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "lio",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 8.184406367468153e-05,
+          "log_odds": -4.991830554982888,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "malik",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.918267987805872,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "seized",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.918267987805872,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nerissa",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.918267987805872,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "rook",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.918267987805872,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "elowen",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.918267987805872,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jon",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.918267987805872,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nox",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.838861210201461,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "serah",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.838861210201461,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nessa",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.838861210201461,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "thomas's",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.838861210201461,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "host",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.752600865917055,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "bellweather",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.752600865917055,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "alys",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.752600865917055,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "vess",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.752600865917055,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "silvered",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.752600865917055,
+          "relative_freq": 0.0
+        }
+      ]
+    },
+    {
+      "group_a": "gpt-6-luna",
+      "group_b": "mistral-5-flash",
+      "n_texts_a": 383,
+      "n_texts_b": 383,
+      "n_tokens_a": 166267,
+      "n_tokens_b": 171057,
+      "characteristic_a": [
+        {
+          "word": "marty",
+          "count_a": 24,
+          "count_b": 0,
+          "freq_a": 0.00014434614204863263,
+          "freq_b": 0.0,
+          "log_odds": 5.512956067997065,
+          "relative_freq": null
+        },
+        {
+          "word": "rafe",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00013833171946327292,
+          "freq_b": 0.0,
+          "log_odds": 5.470576845028203,
+          "relative_freq": null
+        },
+        {
+          "word": "sato",
+          "count_a": 23,
+          "count_b": 0,
+          "freq_a": 0.00013833171946327292,
+          "freq_b": 0.0,
+          "log_odds": 5.470576845028203,
+          "relative_freq": null
+        },
+        {
+          "word": "shoved",
+          "count_a": 20,
+          "count_b": 0,
+          "freq_a": 0.00012028845170719385,
+          "freq_b": 0.0,
+          "log_odds": 5.331464042565485,
+          "relative_freq": null
+        },
+        {
+          "word": "jo",
+          "count_a": 19,
+          "count_b": 0,
+          "freq_a": 0.00011427402912183416,
+          "freq_b": 0.0,
+          "log_odds": 5.280432562553039,
+          "relative_freq": null
+        },
+        {
+          "word": "doc",
+          "count_a": 19,
+          "count_b": 0,
+          "freq_a": 0.00011427402912183416,
+          "freq_b": 0.0,
+          "log_odds": 5.280432562553039,
+          "relative_freq": null
+        },
+        {
+          "word": "who'd",
+          "count_a": 18,
+          "count_b": 0,
+          "freq_a": 0.00010825960653647447,
+          "freq_b": 0.0,
+          "log_odds": 5.226656165772235,
+          "relative_freq": null
+        },
+        {
+          "word": "harlan",
+          "count_a": 18,
+          "count_b": 0,
+          "freq_a": 0.00010825960653647447,
+          "freq_b": 0.0,
+          "log_odds": 5.226656165772235,
+          "relative_freq": null
+        },
+        {
+          "word": "ivo",
+          "count_a": 17,
+          "count_b": 0,
+          "freq_a": 0.00010224518395111478,
+          "freq_b": 0.0,
+          "log_odds": 5.169822691009069,
+          "relative_freq": null
+        },
+        {
+          "word": "leo",
+          "count_a": 15,
+          "count_b": 0,
+          "freq_a": 9.021633878039538e-05,
+          "freq_b": 0.0,
+          "log_odds": 5.0454389713213335,
+          "relative_freq": null
+        },
+        {
+          "word": "lila",
+          "count_a": 12,
+          "count_b": 0,
+          "freq_a": 7.217307102431631e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.8239496801031505,
+          "relative_freq": null
+        },
+        {
+          "word": "eddie",
+          "count_a": 12,
+          "count_b": 0,
+          "freq_a": 7.217307102431631e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.8239496801031505,
+          "relative_freq": null
+        },
+        {
+          "word": "khelt",
+          "count_a": 12,
+          "count_b": 0,
+          "freq_a": 7.217307102431631e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.8239496801031505,
+          "relative_freq": null
+        },
+        {
+          "word": "varr",
+          "count_a": 12,
+          "count_b": 0,
+          "freq_a": 7.217307102431631e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.8239496801031505,
+          "relative_freq": null
+        },
+        {
+          "word": "juniper",
+          "count_a": 12,
+          "count_b": 0,
+          "freq_a": 7.217307102431631e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.8239496801031505,
+          "relative_freq": null
+        },
+        {
+          "word": "grate",
+          "count_a": 12,
+          "count_b": 0,
+          "freq_a": 7.217307102431631e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.8239496801031505,
+          "relative_freq": null
+        },
+        {
+          "word": "annie's",
+          "count_a": 11,
+          "count_b": 0,
+          "freq_a": 6.615864843895662e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.737689335818743,
+          "relative_freq": null
+        },
+        {
+          "word": "lab",
+          "count_a": 11,
+          "count_b": 0,
+          "freq_a": 6.615864843895662e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.737689335818743,
+          "relative_freq": null
+        },
+        {
+          "word": "julian",
+          "count_a": 11,
+          "count_b": 0,
+          "freq_a": 6.615864843895662e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.737689335818743,
+          "relative_freq": null
+        },
+        {
+          "word": "professor",
+          "count_a": 11,
+          "count_b": 0,
+          "freq_a": 6.615864843895662e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.737689335818743,
+          "relative_freq": null
+        },
+        {
+          "word": "surged",
+          "count_a": 11,
+          "count_b": 0,
+          "freq_a": 6.615864843895662e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.737689335818743,
+          "relative_freq": null
+        },
+        {
+          "word": "rosa",
+          "count_a": 11,
+          "count_b": 0,
+          "freq_a": 6.615864843895662e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.737689335818743,
+          "relative_freq": null
+        },
+        {
+          "word": "luis",
+          "count_a": 10,
+          "count_b": 0,
+          "freq_a": 6.0144225853596925e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.643279651347669,
+          "relative_freq": null
+        },
+        {
+          "word": "twitched",
+          "count_a": 10,
+          "count_b": 0,
+          "freq_a": 6.0144225853596925e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.643279651347669,
+          "relative_freq": null
+        },
+        {
+          "word": "lucy",
+          "count_a": 10,
+          "count_b": 0,
+          "freq_a": 6.0144225853596925e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.643279651347669,
+          "relative_freq": null
+        },
+        {
+          "word": "berto",
+          "count_a": 10,
+          "count_b": 0,
+          "freq_a": 6.0144225853596925e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.643279651347669,
+          "relative_freq": null
+        },
+        {
+          "word": "brindle",
+          "count_a": 9,
+          "count_b": 0,
+          "freq_a": 5.4129803268237235e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.53901864102326,
+          "relative_freq": null
+        },
+        {
+          "word": "eased",
+          "count_a": 9,
+          "count_b": 0,
+          "freq_a": 5.4129803268237235e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.53901864102326,
+          "relative_freq": null
+        },
+        {
+          "word": "noah",
+          "count_a": 9,
+          "count_b": 0,
+          "freq_a": 5.4129803268237235e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.53901864102326,
+          "relative_freq": null
+        },
+        {
+          "word": "tugged",
+          "count_a": 9,
+          "count_b": 0,
+          "freq_a": 5.4129803268237235e-05,
+          "freq_b": 0.0,
+          "log_odds": 4.53901864102326,
+          "relative_freq": null
+        }
+      ],
+      "characteristic_b": [
+        {
+          "word": "sen",
+          "count_a": 0,
+          "count_b": 30,
+          "freq_a": 0.0,
+          "freq_b": 0.00017538013644574616,
+          "log_odds": -5.678951130242466,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "wren",
+          "count_a": 0,
+          "count_b": 26,
+          "freq_a": 0.0,
+          "freq_b": 0.00015199611825298,
+          "log_odds": -5.536361272816284,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nico",
+          "count_a": 0,
+          "count_b": 25,
+          "freq_a": 0.0,
+          "freq_b": 0.00014615011370478845,
+          "log_odds": -5.497293804625374,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "sera",
+          "count_a": 0,
+          "count_b": 24,
+          "freq_a": 0.0,
+          "freq_b": 0.00014030410915659693,
+          "log_odds": -5.456637798984246,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "wanting",
+          "count_a": 0,
+          "count_b": 21,
+          "freq_a": 0.0,
+          "freq_b": 0.00012276609551202232,
+          "log_odds": -5.3236989989696575,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "vell",
+          "count_a": 0,
+          "count_b": 19,
+          "freq_a": 0.0,
+          "freq_b": 0.00011107408641563923,
+          "log_odds": -5.224114293540221,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "boggle",
+          "count_a": 0,
+          "count_b": 18,
+          "freq_a": 0.0,
+          "freq_b": 0.00010522808186744769,
+          "log_odds": -5.170337896759416,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "justiciar",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 9.938207731925616e-05,
+          "log_odds": -5.11350442199625,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "vex",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 9.938207731925616e-05,
+          "log_odds": -5.11350442199625,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "imani",
+          "count_a": 0,
+          "count_b": 17,
+          "freq_a": 0.0,
+          "freq_b": 9.938207731925616e-05,
+          "log_odds": -5.11350442199625,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "intended",
+          "count_a": 0,
+          "count_b": 15,
+          "freq_a": 0.0,
+          "freq_b": 8.769006822287308e-05,
+          "log_odds": -4.989120702308515,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "jun",
+          "count_a": 0,
+          "count_b": 14,
+          "freq_a": 0.0,
+          "freq_b": 8.184406367468153e-05,
+          "log_odds": -4.920600755871758,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "malik",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.847038188694742,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "elowen",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.847038188694742,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "eastern",
+          "count_a": 0,
+          "count_b": 13,
+          "freq_a": 0.0,
+          "freq_b": 7.599805912649e-05,
+          "log_odds": -4.847038188694742,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nox",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.767631411090331,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "serah",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.767631411090331,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "fountain",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.767631411090331,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "thomas's",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.767631411090331,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "pell",
+          "count_a": 0,
+          "count_b": 12,
+          "freq_a": 0.0,
+          "freq_b": 7.015205457829847e-05,
+          "log_odds": -4.767631411090331,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "alys",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "vess",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "linda",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "vael",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "essa",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "nell",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "copying",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "ray",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "sere",
+          "count_a": 0,
+          "count_b": 11,
+          "freq_a": 0.0,
+          "freq_b": 6.430605003010692e-05,
+          "log_odds": -4.681371066805925,
+          "relative_freq": 0.0
+        },
+        {
+          "word": "offended",
+          "count_a": 0,
+          "count_b": 10,
+          "freq_a": 0.0,
+          "freq_b": 5.8460045481915386e-05,
+          "log_odds": -4.58696138233485,
+          "relative_freq": 0.0
+        }
+      ]
+    }
+  ]
+}

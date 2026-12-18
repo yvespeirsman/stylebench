@@ -1,0 +1,234 @@
+# stylebench
+
+A benchmark for comparing the **writing style of LLMs** with quantitative style
+metrics.
+
+Each metric turns a single text into one or more numbers. stylebench runs a
+metric over every model's generated stories (and their human-written
+originals as a baseline) and reports per-group statistics.
+
+The corpus is split so nothing is duplicated: `stories/<story_id>.json`
+holds the prompt and the human-written story once; each model's rewrite
+lives in `generations/<model>/<story_id>.json` and joins back by
+`story_id`. A model's human baseline is the set of stories it generated.
+
+## Layout
+
+```
+scripts/fetch_writingprompts.py   Fetches prompts/stories and generates per model.
+scripts/migrate_corpus.py         Converts the old per-model layout to the split one.
+scripts/compare_word_frequencies.py  One-off word-frequency analysis (pre-stylebench).
+writingprompts/stories/<id>.json  The prompt and human original_story, stored once.
+writingprompts/generations/<model>/<id>.json  One model's generated story.
+stylebench/                       The benchmark package.
+stylebench/metrics/<category>/    Metric categories; each category directory is
+                                  a suite (see below) and registers its metrics
+                                  in its METRICS.
+tests/                            Unit tests for the metrics.
+```
+
+## Usage
+
+```
+.venv/bin/python -m stylebench                     # run the default metric on all models
+.venv/bin/python -m stylebench --list-metrics      # see metrics and suites
+.venv/bin/python -m stylebench --metric mean-word-frequency --texts both
+.venv/bin/python -m stylebench --metric lexical-richness   # run a suite of metrics
+.venv/bin/python -m stylebench --models gpt-6-luna --texts generated
+.venv/bin/python -m stylebench --unique            # average over word types, not tokens
+.venv/bin/python -m stylebench --output results.json   # full per-document values
+```
+
+### Keyword contrasts
+
+`keywords` computes pairwise keywords between writing groups, ranked by
+log-odds with add-k smoothing (the analysis from
+`scripts/compare_word_frequencies.py`, now on the split corpus):
+
+```
+.venv/bin/python -m stylebench keywords --models mistral-5-flash
+    # each selected model vs. its own human baseline
+.venv/bin/python -m stylebench keywords --models gpt-6-luna,mistral-5-flash \
+    --against gpt-6-luna --output results_keywords.json
+    # other models vs. gpt-6-luna, restricted to the prompts both generated
+.venv/bin/python -m stylebench keywords --pooled
+    # one contrast: all generated stories vs. all unique human stories
+```
+
+Options: `--top-k`, `--min-count`, `--smoothing`, `--lemmatize` (nltk),
+`--strip-stopwords`, `--case-sensitive`, `--include-prompt` (prompts are
+excluded by default). Prompts are shared between the groups, so they are
+excluded unless asked for.
+
+`--metric` accepts a single metric name or a **suite** name. Suites are the
+metric category directories; running one combines all of its metrics into a
+single report and JSON file (per-document values nested per metric).
+Currently: `lexical-richness` (mean-word-frequency, mean-word-length, mattr),
+`readability` (readability), and `syntactic-complexity`
+(mean-sentence-length, passive-voice, clause-relations).
+
+The table reports every value the metrics produce, aggregated over documents
+(mean ± stdev). Bookkeeping values shared by several metrics (e.g.
+`n_tokens`) are shown once. The JSON output additionally contains the
+per-document values.
+
+## Metrics
+
+### mean-word-frequency
+
+Mean frequency of the words used in a text, looked up in the
+[wordfreq](https://github.com/rspeer/wordfreq) frequency lists (default: English).
+
+Per document it reports:
+
+| value                 | meaning |
+|-----------------------|---------|
+| `mean_frequency`      | Mean raw frequency of the words (probability scale). |
+| `mean_zipf_frequency` | Mean frequency on the Zipf scale (log10 of occurrences per billion words); each +1 = 10× more frequent. The readable, comparable value. |
+| `oov_rate`            | Share of scored words missing from the frequency list (counted as frequency zero). |
+| `n_words_scored`      | Number of words averaged over (tokens, or types with `--unique`). |
+| `n_tokens`            | Total word tokens in the text. |
+
+By default every word occurrence counts (token level); `--unique` averages
+over the distinct words used (type level) instead.
+
+### mean-word-length
+
+Average number of characters per word, over the same tokenization as
+mean-word-frequency: contractions and hyphenated compounds count as one
+word, punctuation is excluded.
+
+| value              | meaning |
+|--------------------|---------|
+| `mean_word_length` | Average characters per word; higher usually signals rarer, more formal vocabulary. |
+
+`--unique` averages over the distinct words used instead of every
+occurrence.
+
+### mattr
+
+Moving-average type-token ratio (Covington & McFall 2010), a lexical
+richness measure: a window of words slides over the text one word at a
+time, the type-token ratio is computed inside each window, and the window
+values are averaged. Unlike plain TTR, MATTR is stable across text lengths.
+
+| value      | meaning |
+|------------|---------|
+| `mattr`    | MATTR between 0 and 1; higher = lexically richer. |
+| `n_tokens` | Number of word tokens. |
+
+`--window-size` sets the window (default 100). Words are tokenized with
+spaCy's tokenizer (tokenizer-only pipeline, no model download needed),
+lower-cased; punctuation and whitespace tokens are excluded, so
+hyphenated compounds count as their parts and clitics like `n't` and
+`'s` count as separate items. Texts shorter than the window are scored
+with the plain type-token ratio.
+
+### readability
+
+Readability statistics from the [textstat](https://github.com/textstat/textstat)
+package.
+
+| value                 | meaning |
+|-----------------------|---------|
+| `flesch_reading_ease` | Flesch Reading Ease score. Higher is easier to read: ~90-100 very easy prose, ~60-70 plain English, ~30 or below academic writing. Values below 0 and above 100 occur in practice. |
+
+The `--language` option maps bench language codes to textstat locales
+(`en` → `en_US`). Texts with no words get a NaN score, which is excluded
+from the aggregate statistics. Token counts in the table come from the
+shared stylebench tokenizer, so they are comparable across metrics;
+the Flesch formula itself uses textstat's internal counting.
+
+### mean-sentence-length
+
+Mean number of words per sentence, with sentences segmented by spaCy's
+statistical parser (`en_core_web_sm`), which handles abbreviations and
+dialogue attribution better than rule-based splitters.
+
+| value                 | meaning |
+|-----------------------|---------|
+| `mean_sentence_length` | Word tokens divided by sentences containing at least one word. |
+| `n_sentences`          | Number of counted sentences. |
+
+Requires the spaCy model wheel (see `scripts/requirements.txt`);
+`--language` selects the model (`en` → `en_core_web_sm`).
+
+### passive-voice
+
+Proportion of clauses written in the passive voice, from spaCy's
+dependency parse: a clause is one verbal predicate (main verbs,
+participles, and standalone copulas; auxiliary verbs excluded), and a
+predicate is passive when it has an `auxpass`/`nsubjpass` child ("The
+cookies were eaten", "It got broken").
+
+| value                 | meaning |
+|-----------------------|---------|
+| `passive_clause_rate` | Passive predicates / all predicates. |
+| `n_clauses`           | Number of predicates counted. |
+| `n_passive_clauses`   | Number of passive predicates. |
+
+Approximations, applied consistently to all texts: verb chains
+("has been eaten") count once; reduced relatives ("the vase, broken by
+the cat") count as clauses; ambiguous bare participles ("the broken
+vase") count as non-passive.
+
+### clause-relations
+
+Subordination and coordination ratios over the same clause inventory as
+passive-voice (one clause per verbal predicate), sharing its
+denominator:
+
+| value                  | meaning |
+|------------------------|---------|
+| `subordination_ratio`  | Subordinate clauses / all clauses (advcl, ccomp, xcomp, relcl, acl, csubj). |
+| `coordination_ratio`   | Clausally coordinated clauses / all clauses ("She sang and danced"). Noun/phrase coordination ("bread and butter") is not a clause and does not count. |
+| `n_clauses`, `n_subordinate_clauses`, `n_coordinated_clauses` | Counts. |
+
+Conjoined subordinate clauses count as coordinated (their own label is
+`conj`); connective-less juxtaposition (`parataxis`) falls in neither
+ratio.
+
+## Adding a metric
+
+1. Subclass `stylebench.metrics.base.Metric` in a module inside the right
+   category directory under `stylebench/metrics/` (create the directory if
+   the category is new). Set `name` and `description`, implement
+   `score(text) -> dict[str, float]`, and accept options as keyword
+   parameters on `__init__` (the CLI forwards `--language`/`--unique`/
+   `--window-size` automatically when the metric declares them).
+2. Register the class in that category's `METRICS` dict. A new category
+   directory automatically becomes a suite named after it (underscores
+   become hyphens).
+
+## Tests
+
+```
+.venv/bin/python -m pytest tests/
+```
+
+## Website
+
+`scripts/build_site.py` builds the full leaderboard site (`site/index.html`,
+self-contained single page): a sidebar with the genre (currently
+"stories") and tabs for **Vocabulary**, **Syntax**, **Readability**, and
+**Keywords**. Each metric gets an eqbench-style leaderboard (ranked bars,
+mean ± stdev, delta vs the human reference) plus a per-document
+distribution histogram; the Keywords tab has the interactive pair picker.
+
+```
+.venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json
+.venv/bin/python -m stylebench --metric readability --output results_readability.json
+.venv/bin/python -m stylebench --metric syntactic-complexity --output results_syntactic_complexity.json
+.venv/bin/python -m stylebench keywords --all-pairs --output results_keywords.json
+.venv/bin/python scripts/build_site.py    # writes site/index.html
+```
+
+The site reuses the data merging and chart code from
+`scripts/generate_report.py`; the human rows of all models are pooled
+into one human reference group (unique story ids).
+
+## Compact HTML report
+
+`scripts/generate_report.py` renders the older one-page dashboard
+(`stylebench_report.html`, same charts without the site layout) from the
+same result files.

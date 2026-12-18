@@ -1,0 +1,452 @@
+#!/usr/bin/env python3
+"""Build the stylebench website (eqbench/arena-style leaderboard).
+
+Reads the per-document results files plus the all-pairs keyword contrasts
+and writes a self-contained single-page app to `site/index.html`: a sidebar
+with the genre (currently "stories") and tabs for vocabulary, syntax,
+readability, and keywords. Charts are inline SVG; the only JavaScript is
+tab switching and the interactive keyword pair picker.
+
+Reuses the data merging and chart code from scripts/generate_report.py.
+"""
+
+import html
+import json
+import math
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import generate_report as report  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+OUTPUT = ROOT / "site" / "index.html"
+
+esc = html.escape
+fmt_metric = report.fmt_metric
+fmt_with_sd = report.fmt_with_sd
+
+# Site metric configs: how each value is presented in a leaderboard.
+# sort: "asc" ranks the lowest scores first (e.g. rarest words), "desc" the highest.
+SITE_METRICS = {
+    "zipf": {
+        "key": "zipf",
+        "json_metric": "mean-word-frequency", "value": "mean_zipf_frequency",
+        "label": "Mean word frequency",
+        "desc": "Mean Zipf frequency of the words used — lower = rarer, more sophisticated vocabulary.",
+        "fmt": "{:.2f}", "sort": "asc",
+    },
+    "wlen": {
+        "key": "wlen",
+        "json_metric": "mean-word-length", "value": "mean_word_length",
+        "label": "Mean word length",
+        "desc": "Average characters per word — higher = longer, often more formal words.",
+        "fmt": "{:.2f}", "sort": "desc",
+    },
+    "mattr": {
+        "key": "mattr",
+        "json_metric": "mattr", "value": "mattr",
+        "label": "Lexical diversity (MATTR)",
+        "desc": "Moving-average type-token ratio (window 100) — higher = more varied vocabulary.",
+        "fmt": "{:.3f}", "sort": "desc",
+    },
+    "sentlen": {
+        "key": "sentlen",
+        "json_metric": "mean-sentence-length", "value": "mean_sentence_length",
+        "label": "Mean sentence length",
+        "desc": "Words per sentence — higher = longer, more complex sentences.",
+        "fmt": "{:.1f}", "sort": "desc",
+    },
+    "passive": {
+        "key": "passive",
+        "json_metric": "passive-voice", "value": "passive_clause_rate",
+        "label": "Passive voice",
+        "desc": "Share of clauses in the passive voice.",
+        "fmt": "{:.1%}", "sort": "desc",
+    },
+    "subord": {
+        "key": "subord",
+        "json_metric": "clause-relations", "value": "subordination_ratio",
+        "label": "Subordination ratio",
+        "desc": "Subordinate clauses as a share of all clauses.",
+        "fmt": "{:.1%}", "sort": "desc",
+    },
+    "coord": {
+        "key": "coord",
+        "json_metric": "clause-relations", "value": "coordination_ratio",
+        "label": "Coordination ratio",
+        "desc": "Clausally coordinated clauses as a share of all clauses.",
+        "fmt": "{:.1%}", "sort": "desc",
+    },
+    "flesch": {
+        "key": "flesch",
+        "json_metric": "readability", "value": "flesch_reading_ease",
+        "label": "Flesch Reading Ease",
+        "desc": "Higher = easier to read (plain English is roughly 60–70).",
+        "fmt": "{:.1f}", "sort": "desc",
+    },
+}
+
+TABS = [
+    ("vocabulary", "Vocabulary", ["zipf", "wlen", "mattr"]),
+    ("syntax", "Syntax", ["sentlen", "passive", "subord", "coord"]),
+    ("readability", "Readability", ["flesch"]),
+]
+
+
+def bar_width(values, value: float) -> float:
+    lo, hi = min(values), max(values)
+    if hi - lo < 1e-12:
+        return 100.0
+    return max(2.0, (value - lo) / (hi - lo) * 100)
+
+
+def leaderboard_html(groups, m) -> str:
+    entries = []
+    for group in groups:
+        agg = group["aggregate"][m["json_metric"]][m["value"]]
+        if not math.isfinite(agg["mean"]):
+            continue
+        entries.append((group, agg))
+    entries.sort(key=lambda e: e[1]["mean"], reverse=m["sort"] == "desc")
+
+    shown = [agg["mean"] for _, agg in entries]
+    rows = []
+    for i, (group, agg) in enumerate(entries, 1):
+        rank_class = f" r{i}" if i <= 3 else ""
+        color = group["color"]
+        row_class = " lb-human" if group["text_source"] == "human" else ""
+        rows.append(
+            f'<div class="lb-row{row_class}" title="median {fmt_metric(m, agg["median"])}">'
+            f'<span class="lb-rank"><span class="rank-chip{rank_class}">{i}</span></span>'
+            f'<span class="lb-name"><i class="dot" style="background:{color}"></i>'
+            f'{esc(group["label"])}</span>'
+            f'<span class="lb-barwrap"><span class="lb-bar" '
+            f'style="width:{bar_width(shown, agg["mean"]):.0f}%;background:{color}"></span></span>'
+            f'<span class="lb-value">{fmt_with_sd(m, agg)}</span>'
+            f"</div>"
+        )
+    return f'<div class="lb">{lb_head()}<div class="lb-rows">{"".join(rows)}</div></div>'
+
+
+def lb_head():
+    return (
+        '<div class="lb-head"><span></span><span>model</span>'
+        "<span></span><span>mean ± stdev</span></div>"
+    )
+
+
+def hist_toggles(groups, m) -> str:
+    """Checkboxes selecting whose per-document values the histogram shows.
+
+    The human reference is ticked by default; models can be ticked to
+    overlay their distributions.
+    """
+    items = []
+    for group in groups:
+        agg = group["aggregate"][m["json_metric"]][m["value"]]
+        if not math.isfinite(agg["mean"]):
+            continue
+        checked = " checked" if group["text_source"] == "human" else ""
+        items.append(
+            f'<label><input type="checkbox"{checked} '
+            f'data-hist="{esc(group["label"])}">'
+            f'<i class="dot" style="background:{group["color"]}"></i>'
+            f'{esc(group["label"])}</label>'
+        )
+    return f'<div class="hist-toggles">{"".join(items)}</div>'
+
+
+def metric_card(groups, m) -> str:
+    histogram = report.histogram_chart(groups, m)
+    return (
+        '<div class="card metric-card">'
+        f"<h3>{esc(m['label'])}</h3>"
+        f'<p class="desc">{esc(m["desc"])}</p>'
+        '<div class="metric-grid">'
+        f"<div>{leaderboard_html(groups, m)}</div>"
+        "<div>"
+        '<p class="fig-title">Distribution of per-document values — tick groups to overlay</p>'
+        f"{hist_toggles(groups, m)}"
+        f'<div class="hist-wrap">{histogram}</div>'
+        "</div>"
+        "</div>"
+        "</div>"
+    )
+
+
+def extras_table(groups) -> str:
+    """Small table for the values that do not get their own leaderboard."""
+    extras = [
+        ("mean_frequency (raw)", "mean-word-frequency", "mean_frequency", lambda v: f"{v:.2e}"),
+        ("oov rate", "mean-word-frequency", "oov_rate", lambda v: f"{v * 100:.1f}%"),
+    ]
+    head = "".join(
+        f"<th>{esc(label)}</th>" for label, _, _, _ in extras
+    )
+    rows = []
+    for group in groups:
+        cells = f"<td>{esc(group['label'])}</td>"
+        for _, json_metric, value, fmt in extras:
+            agg = group["aggregate"][json_metric][value]
+            if math.isfinite(agg["mean"]):
+                sd = agg["stdev"]
+                text = fmt(agg["mean"]) + (f" ± {fmt(sd)}" if sd is not None else "")
+            else:
+                text = "—"
+            cells += f"<td>{text}</td>"
+        klass = ' class="lb-ref"' if group["text_source"] == "human" else ""
+        rows.append(f"<tr{klass}>{cells}</tr>")
+    return (
+        '<div class="card"><h3>Other vocabulary measures</h3>'
+        '<p class="desc">Raw mean word frequency (probability scale) and the share of '
+        "words missing from the frequency list (counted as frequency zero).</p>"
+        f'<table><thead><tr><th>group</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
+        "</div>"
+    )
+
+
+def keywords_panel(kw_results, groups) -> str:
+    """The interactive pair picker (same data format as the report card)."""
+    payload = {
+        "groups": [{"name": g["label"], "color": g["color"]} for g in groups],
+        "contrasts": [
+            {
+                "a": c["group_a"],
+                "b": c["group_b"],
+                "n_a": c["n_texts_a"],
+                "n_b": c["n_texts_b"],
+                "rows_a": [report._compact_row(r) for r in c["characteristic_a"]],
+                "rows_b": [report._compact_row(r) for r in c["characteristic_b"]],
+            }
+            for c in kw_results["contrasts"]
+        ],
+    }
+    embedded = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    return (
+        '<div class="card">'
+        "<h3>Keywords</h3>"
+        '<p class="note">Words most characteristic of each side of a pairwise '
+        "contrast, ranked by log-odds (add-0.1 smoothing, at least 5 combined "
+        "occurrences, prompts excluded). Pick a pair — \u201chuman\u201d is the "
+        "model's own baseline (same prompts).</p>"
+        '<div class="kw-picker">'
+        '<label>A <select id="kw-a"></select></label>'
+        "<span>vs</span>"
+        '<label>B <select id="kw-b"></select></label>'
+        '<span class="kw-meta" id="kw-meta"></span>'
+        "</div>"
+        '<div class="kw-cols">'
+        '<div><p class="fig-title" id="kw-title-a"></p><ol class="kw-list" id="kw-list-a"></ol></div>'
+        '<div><p class="fig-title" id="kw-title-b"></p><ol class="kw-list" id="kw-list-b"></ol></div>'
+        "</div>"
+        f'<script type="application/json" id="kw-data">{embedded}</script>'
+        "<script>" + report._KW_JS + "</script>"
+        "</div>"
+    )
+
+
+_CSS = """
+:root { --bg:#f1f5f9; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0;
+        --accent:#d97706; --side:#0f172a; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+       background:var(--bg); color:var(--ink); line-height:1.5; }
+.app { display:flex; min-height:100vh; }
+.sidebar { width:232px; flex:0 0 232px; background:var(--side); color:#e2e8f0;
+           padding:24px 16px; display:flex; flex-direction:column; gap:22px;
+           position:sticky; top:0; height:100vh; }
+.brand { font-size:21px; font-weight:700; letter-spacing:-0.02em; }
+.brand .accent { color:#f59e0b; }
+.brand-sub { font-size:11.5px; color:#94a3b8; margin-top:2px; }
+.side-label { font-size:10.5px; text-transform:uppercase; letter-spacing:0.09em;
+              color:#64748b; margin-bottom:8px; }
+.genre { display:flex; align-items:center; gap:9px; width:100%; text-align:left;
+         padding:9px 12px; border-radius:8px; color:#e2e8f0; font:inherit;
+         background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.10);
+         cursor:default; }
+.genre .dot { background:#f59e0b; }
+.side-facts { font-size:12px; color:#94a3b8; padding:0 2px 6px; }
+.side-note { margin-top:auto; }
+.content { flex:1; padding:30px 38px 60px; }
+.content-inner { max-width:1080px; margin:0 auto; }
+.page-head h1 { margin:0; font-size:30px; letter-spacing:-0.02em; }
+.page-head .sub { color:var(--muted); margin:4px 0 0; font-size:14.5px; }
+.tabs { display:flex; gap:6px; border-bottom:1px solid var(--line); margin:22px 0 24px; }
+.tab { padding:10px 16px; border:none; background:none; font:inherit;
+       color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+.tab:hover { color:var(--ink); }
+.tab.active { color:var(--ink); font-weight:600; border-bottom-color:var(--accent); }
+.tab-panel { display:none; }
+.tab-panel.show { display:block; }
+.card { background:#fff; border:1px solid var(--line); border-radius:12px;
+        padding:18px 20px 14px; margin-bottom:20px;
+        box-shadow:0 1px 2px rgba(15,23,42,.05); }
+.card h3 { margin:0 0 2px; font-size:16px; }
+.desc, .note { color:var(--muted); font-size:13px; margin:0 0 12px; }
+.metric-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:26px; align-items:start; }
+@media (max-width:1000px) { .metric-grid { grid-template-columns:1fr; } }
+.lb-head { display:grid; grid-template-columns:34px minmax(200px, max-content) 1fr 150px;
+           gap:12px; font-size:11px; color:var(--muted); padding:0 0 4px; }
+.lb-rows { display:flex; flex-direction:column; }
+.lb-row { display:grid; grid-template-columns:34px minmax(200px, max-content) 1fr 150px;
+          gap:12px; align-items:center; padding:6px 0; }
+.lb-row.lb-human { background:#e7ecf3; border-radius:8px; padding:6px 6px;
+                    margin:0 -6px; }
+.lb-name { display:flex; align-items:center; min-width:0; white-space:nowrap; }
+.lb-name .label-text { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.dot { width:10px; height:10px; border-radius:50%; display:inline-block;
+       margin-right:8px; flex:0 0 10px; }
+.lb-barwrap { background:#f1f5f9; border-radius:999px; height:14px; overflow:hidden; }
+.lb-bar { display:block; height:100%; border-radius:999px; }
+.lb-value { font-variant-numeric:tabular-nums; font-size:13.5px; }
+.hist-toggles { display:flex; flex-wrap:wrap; gap:4px 16px; margin:0 0 8px;
+                font-size:12.5px; }
+.hist-toggles label { display:inline-flex; align-items:center; cursor:pointer; }
+.hist-toggles input { accent-color:#d97706; margin:0 5px 0 0; }
+.rank-chip { display:inline-flex; align-items:center; justify-content:center;
+             width:22px; height:22px; border-radius:6px; background:#f1f5f9;
+             font-size:12px; font-weight:600; color:var(--muted); }
+.rank-chip.r1 { background:#fef3c7; color:#92400e; }
+.rank-chip.r2 { background:#e2e8f0; color:#334155; }
+.rank-chip.r3 { background:#fde8d7; color:#9a3412; }
+table { border-collapse:collapse; width:100%; font-size:13.5px; }
+th, td { padding:7px 10px; text-align:right; border-bottom:1px solid var(--line);
+         white-space:nowrap; }
+th:first-child, td:first-child { text-align:left; }
+thead th { color:var(--muted); font-weight:600; font-size:12.5px;
+           border-bottom:2px solid var(--line); }
+tr.lb-ref td { background:#e7ecf3; }
+tr.lb-ref td:first-child { font-weight:600; }
+svg { display:block; max-width:100%; height:auto; }
+svg text { font-family:system-ui, sans-serif; }
+.fig-title { font-size:12px; color:var(--muted); margin:0 0 6px; }
+.kw-picker { display:flex; flex-wrap:wrap; align-items:center; gap:10px;
+             margin:4px 0 6px; font-size:13.5px; }
+.kw-picker select { font:inherit; padding:4px 8px; border:1px solid var(--line);
+                    border-radius:6px; background:#fff; color:var(--ink); }
+.kw-meta { color:var(--muted); font-size:12.5px; }
+.kw-cols { display:flex; flex-wrap:wrap; gap:26px; align-items:flex-start; }
+.kw-cols > div { flex:1 1 380px; min-width:330px; }
+.kw-list { list-style:none; margin:0; padding:0; font-size:13px; }
+.kw-list li { position:relative; padding:3px 8px; display:flex;
+              justify-content:space-between; align-items:baseline; }
+.kw-list li:hover { background:#f1f5f9; }
+.kw-bar { position:absolute; left:0; top:2px; bottom:2px; border-radius:4px;
+          opacity:0.18; }
+.kw-word { position:relative;
+           font-family:ui-monospace,SFMono-Regular,Menlo,monospace; }
+.kw-count { position:relative; color:var(--muted); font-size:12px; }
+@media (max-width:860px) {
+  .app { flex-direction:column; }
+  .sidebar { width:auto; height:auto; position:static; flex:none;
+             flex-direction:row; flex-wrap:wrap; align-items:center; }
+  .side-note { margin-top:0; }
+  .content { padding:20px 16px 40px; }
+  .lb-head, .lb-row { grid-template-columns:28px minmax(150px, max-content) 1fr 120px; }
+}
+"""
+
+_TAB_JS = """
+(function () {
+  var tabs = document.querySelectorAll(".tab");
+  tabs.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      tabs.forEach(function (b) { b.classList.toggle("active", b === btn); });
+      document.querySelectorAll(".tab-panel").forEach(function (p) {
+        p.classList.toggle("show", p.id === "panel-" + btn.dataset.tab);
+      });
+    });
+  });
+
+  document.querySelectorAll(".metric-card").forEach(function (card) {
+    var svg = card.querySelector(".hist-wrap svg");
+    var boxes = card.querySelectorAll("input[data-hist]");
+    if (!svg || !boxes.length) return;
+    function apply() {
+      var active = {};
+      boxes.forEach(function (b) { active[b.dataset.hist] = b.checked; });
+      svg.querySelectorAll("path[data-group]").forEach(function (p) {
+        p.style.display = active[p.dataset.group] ? "" : "none";
+      });
+    }
+    boxes.forEach(function (b) { b.addEventListener("change", apply); });
+    apply();
+  });
+})();
+"""
+
+
+def sidebar() -> str:
+    return (
+        f'<aside class="sidebar">'
+        f'<div><div class="brand">style<span class="accent">bench</span></div>'
+        f'<div class="brand-sub">LLM writing-style leaderboard</div></div>'
+        f'<div><div class="side-label">Genre</div>'
+        f'<button class="genre" type="button">'
+        f'<i class="dot"></i><span class="label-text">Stories</span></button></div>'
+        f"</aside>"
+    )
+
+
+def build_page(groups, kw_results) -> str:
+    tab_buttons = "".join(
+        f'<button class="tab{" active" if i == 0 else ""}" data-tab="{tid}">{esc(label)}</button>'
+        for i, (tid, label, _) in enumerate(TABS)
+    )
+    tab_buttons += '<button class="tab" data-tab="keywords">Keywords</button>'
+
+    panels = []
+    for tid, label, metric_keys in TABS:
+        cards = "".join(metric_card(groups, SITE_METRICS[key]) for key in metric_keys)
+        panels.append(
+            f'<section class="tab-panel{" show" if tid == "vocabulary" else ""}" '
+            f'id="panel-{tid}">{cards}</section>'
+        )
+    if kw_results:
+        kw_panel = keywords_panel(kw_results, groups)
+    else:
+        kw_panel = (
+            '<div class="card"><p class="note">No keyword contrasts found — '
+            "run <code>.venv/bin/python -m stylebench keywords --all-pairs "
+            '--output results_keywords.json</code> and rebuild.</p></div>'
+        )
+    panels.append(
+        f'<section class="tab-panel" id="panel-keywords">{kw_panel}</section>'
+    )
+
+    head_metrics = ", ".join(m["label"] for m in SITE_METRICS.values())
+    head = (
+        '<header class="page-head">'
+        "<h1>Stories</h1>"
+        f'<p class="sub">How each model\u2019s writing style compares with a human '
+        f"reference on the same story prompts — {esc(head_metrics)}.</p>"
+        f'<nav class="tabs">{tab_buttons}</nav>'
+        "</header>"
+    )
+
+    return (
+        "<!doctype html>\n"
+        "<html lang='en'>\n<head>\n<meta charset='utf-8'>\n"
+        "<meta name='viewport' content='width=device-width, initial-scale=1'>\n"
+        "<title>stylebench — Stories</title>\n"
+        f"<style>{_CSS}</style>\n</head>\n<body>\n"
+        f"<div class='app'>{sidebar()}"
+        f"<main class='content'><div class='content-inner'>{head}"
+        f"{''.join(panels)}</div></main></div>\n"
+        f"<script>{_TAB_JS}</script>\n"
+        "</body>\n</html>\n"
+    )
+
+
+def main():
+    groups = report.load_groups()
+    kw_results = report.load_keywords()
+    OUTPUT.parent.mkdir(exist_ok=True)
+    page = build_page(groups, kw_results)
+    OUTPUT.write_text(page, encoding="utf-8")
+    print(f"Wrote {OUTPUT} ({OUTPUT.stat().st_size / 1024:.0f} KB)")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,12 @@
+# Corpus (scraped r/WritingPrompts stories — not republished) and environment
+writingprompts/
+scripts/writingprompts_first_stories.json
+scripts/writingprompts_generated_stories.json
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Old runs superseded by the current metric suites
+results_mean_word_frequency.json
+results_mattr.json
