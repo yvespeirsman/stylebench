@@ -4,7 +4,7 @@ import math
 from statistics import fmean
 
 from stylebench.metrics.base import Metric
-from stylebench.tokenize import words
+from stylebench.tokenization import words
 
 
 class MeanWordLengthMetric(Metric):

@@ -5,7 +5,7 @@ import math
 import textstat
 
 from stylebench.metrics.base import Metric
-from stylebench.tokenize import words
+from stylebench.tokenization import words
 
 # Bench language codes use the two-letter form; textstat/pyphen use locale
 # codes. Anything else is passed through unchanged.

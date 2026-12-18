@@ -1,6 +1,6 @@
 """Tests for the shared word tokenizer."""
 
-from stylebench.tokenize import normalize_unicode, words
+from stylebench.tokenization import normalize_unicode, words
 
 
 def test_keeps_internal_apostrophes_and_hyphens():

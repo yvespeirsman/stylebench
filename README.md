@@ -31,6 +31,7 @@ tests/                            Unit tests for the metrics.
 
 ```
 .venv/bin/python -m stylebench                     # run the default metric on all models
+python stylebench                                  # same, with the venv activated
 .venv/bin/python -m stylebench --list-metrics      # see metrics and suites
 .venv/bin/python -m stylebench --metric mean-word-frequency --texts both
 .venv/bin/python -m stylebench --metric lexical-richness   # run a suite of metrics

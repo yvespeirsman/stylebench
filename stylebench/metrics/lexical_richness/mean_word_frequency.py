@@ -5,7 +5,7 @@ from statistics import fmean
 from wordfreq import word_frequency, zipf_frequency
 
 from stylebench.metrics.base import Metric
-from stylebench.tokenize import words
+from stylebench.tokenization import words
 
 
 class MeanWordFrequencyMetric(Metric):

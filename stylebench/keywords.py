@@ -18,7 +18,7 @@ from collections import Counter
 from pathlib import Path
 
 from stylebench.corpus import load_corpora
-from stylebench.tokenize import words as tokenize_words
+from stylebench.tokenization import words as tokenize_words
 
 _STOPWORDS = {
     "the", "a", "an", "is", "are", "was", "were", "be", "been", "being",
