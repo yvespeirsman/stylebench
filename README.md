@@ -227,6 +227,24 @@ The site reuses the data merging and chart code from
 `scripts/generate_report.py`; the human rows of all models are pooled
 into one human reference group (unique story ids).
 
+### Publishing (GitHub Pages)
+
+The site is live at <https://yvespeirsman.github.io/stylebench/>. A GitHub
+Actions workflow (`.github/workflows/deploy.yml`) publishes the committed
+`site/` folder on every push to `main`. To publish updates, rebuild the
+results and site, then commit and push:
+
+```
+.venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json
+.venv/bin/python -m stylebench --metric readability --output results_readability.json
+.venv/bin/python -m stylebench --metric syntactic-complexity --output results_syntactic_complexity.json
+.venv/bin/python -m stylebench keywords --all-pairs --output results_keywords.json
+.venv/bin/python scripts/build_site.py
+git add -A && git commit -m "Update results" && git push
+```
+
+The push redeploys automatically; the site is live about a minute later.
+
 ## Compact HTML report
 
 `scripts/generate_report.py` renders the older one-page dashboard
