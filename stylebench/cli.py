@@ -27,6 +27,9 @@ _COLUMN_NAMES = {
     "oov_rate": "oov%",
     "mean_word_length": "word_len",
     "flesch_reading_ease": "flesch",
+    "gunning_fog": "fog",
+    "smog_index": "smog",
+    "automated_readability_index": "ari",
     "mattr": "mattr",
     "mean_sentence_length": "sent_len",
     "passive_clause_rate": "passive%",
@@ -48,6 +51,9 @@ _COLUMN_ORDER = [
     "mean_zipf_frequency",
     "oov_rate",
     "flesch_reading_ease",
+    "gunning_fog",
+    "smog_index",
+    "automated_readability_index",
     "mattr",
     "mean_sentence_length",
     "passive_clause_rate",
@@ -312,7 +318,11 @@ def format_value(key: str, value: float) -> str:
         return f"{value:.3f}"
     if key == "mean_sentence_length":
         return f"{value:.1f}"
-    if key.endswith("_ease"):
+    if key.endswith("_ease") or key in (
+        "gunning_fog",
+        "smog_index",
+        "automated_readability_index",
+    ):
         return f"{value:.1f}"
     if key.endswith(("_rate", "_ratio")):
         return f"{value * 100:.1f}%"

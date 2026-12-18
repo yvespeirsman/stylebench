@@ -31,6 +31,26 @@ def test_easy_text_beats_hard_text():
     assert values["flesch_reading_ease"] > score(HARD)["flesch_reading_ease"]
 
 
+def test_grade_indices_distinguish_easy_from_hard():
+    # The three grade-level indices all rise with difficulty.
+    easy = score(EASY)
+    hard = score(HARD)
+    for key in ("gunning_fog", "smog_index", "automated_readability_index"):
+        assert easy[key] < hard[key], key
+
+
+def test_wordless_text_yields_nan_for_all_scores():
+    for text in ("", "...", "!!! ???"):
+        values = score(text)
+        for key in (
+            "flesch_reading_ease",
+            "gunning_fog",
+            "smog_index",
+            "automated_readability_index",
+        ):
+            assert math.isnan(values[key])
+
+
 def test_wordless_text_yields_nan_and_zero_tokens():
     for text in ("", "...", "!!! ???"):
         values = score(text)

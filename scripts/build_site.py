@@ -85,12 +85,33 @@ SITE_METRICS = {
         "desc": "Higher = easier to read (plain English is roughly 60–70).",
         "fmt": "{:.1f}", "sort": "desc",
     },
+    "fog": {
+        "key": "fog",
+        "json_metric": "readability", "value": "gunning_fog",
+        "label": "Gunning Fog index",
+        "desc": "U.S. school grade level needed to read the text — higher = harder.",
+        "fmt": "{:.1f}", "sort": "desc",
+    },
+    "smog": {
+        "key": "smog",
+        "json_metric": "readability", "value": "smog_index",
+        "label": "SMOG index",
+        "desc": "U.S. school grade level estimated from polysyllable counts — higher = harder.",
+        "fmt": "{:.1f}", "sort": "desc",
+    },
+    "ari": {
+        "key": "ari",
+        "json_metric": "readability", "value": "automated_readability_index",
+        "label": "Automated Readability Index",
+        "desc": "U.S. school grade level from characters per word and words per sentence — higher = harder.",
+        "fmt": "{:.1f}", "sort": "desc",
+    },
 }
 
 TABS = [
     ("vocabulary", "Vocabulary", ["zipf", "wlen", "mattr"]),
     ("syntax", "Syntax", ["sentlen", "passive", "subord", "coord"]),
-    ("readability", "Readability", ["flesch"]),
+    ("readability", "Readability", ["flesch", "fog", "smog", "ari"]),
 ]
 
 

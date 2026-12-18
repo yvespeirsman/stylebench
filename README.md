@@ -138,6 +138,9 @@ package.
 | value                 | meaning |
 |-----------------------|---------|
 | `flesch_reading_ease` | Flesch Reading Ease score. Higher is easier to read: ~90-100 very easy prose, ~60-70 plain English, ~30 or below academic writing. Values below 0 and above 100 occur in practice. |
+| `gunning_fog`         | Gunning Fog index: the U.S. school grade level needed to read the text. Higher is harder; ~12 is mainstream prose. |
+| `smog_index`          | SMOG index: the U.S. school grade level needed to read the text, estimated from polysyllable counts. Higher is harder. |
+| `automated_readability_index` | Automated Readability Index: the U.S. school grade level estimated from characters per word and words per sentence. Higher is harder; very easy texts score below 1. |
 
 The `--language` option maps bench language codes to textstat locales
 (`en` → `en_US`). Texts with no words get a NaN score, which is excluded
