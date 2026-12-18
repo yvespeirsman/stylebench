@@ -34,6 +34,8 @@ HUMAN_COLOR = "#64748b"
 MODEL_COLORS = {
     "claude-haiku-5.5": "#d97706",
     "gpt-6-luna": "#0f766e",
+    "mistral-5-flash": "#2563eb",
+    "mistral-5-nano": "#dc2626",
 }
 FALLBACK_COLORS = ["#7c3aed", "#dc2626", "#2563eb", "#059669"]
 
