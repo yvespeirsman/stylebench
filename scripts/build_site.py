@@ -26,15 +26,15 @@ esc = html.escape
 fmt_metric = report.fmt_metric
 fmt_with_sd = report.fmt_with_sd
 
-# Site metric configs: how each value is presented in a leaderboard.
-# sort: "asc" ranks the lowest scores first (e.g. rarest words), "desc" the highest.
+# Site metric configs: how each metric card is presented in the leaderboard.
+# sort: "desc" ranks the highest scores first (all cards), "asc" the lowest.
 SITE_METRICS = {
     "zipf": {
         "key": "zipf",
         "json_metric": "mean-word-frequency", "value": "mean_zipf_frequency",
         "label": "Mean word frequency",
         "desc": "Mean Zipf frequency of the words used — lower = rarer, more sophisticated vocabulary.",
-        "fmt": "{:.2f}", "sort": "asc",
+        "fmt": "{:.2f}", "sort": "desc",
     },
     "wlen": {
         "key": "wlen",
