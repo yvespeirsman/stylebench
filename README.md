@@ -231,8 +231,10 @@ into one human reference group (unique story ids).
 
 The site is live at <https://yvespeirsman.github.io/stylebench/>. A GitHub
 Actions workflow (`.github/workflows/deploy.yml`) publishes the committed
-`site/` folder on every push to `main`. To publish updates, rebuild the
-results and site, then commit and push:
+`site/` folder on every push to `main`. The top domain
+<https://yvespeirsman.github.io/> is a one-page redirect that forwards
+here (maintained in the separate `yvespeirsman.github.io` repo). To
+publish updates, rebuild the results and site, then commit and push:
 
 ```
 .venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json
