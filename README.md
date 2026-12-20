@@ -219,10 +219,14 @@ ratio.
 
 `scripts/build_site.py` builds the full leaderboard site (`site/index.html`,
 self-contained single page): a sidebar with the genre (currently
-"stories") and tabs for **Vocabulary**, **Syntax**, **Readability**, and
-**Keywords**. Each metric gets an eqbench-style leaderboard (ranked bars,
-mean ± stdev, delta vs the human reference) plus a per-document
-distribution histogram; the Keywords tab has the interactive pair picker.
+"stories") and tabs for **Overview**, **Vocabulary**, **Syntax**,
+**Readability**, and **Keywords**. The Overview tab shows a radar
+profile of all metrics, standardized against the human reference (rings
+in units of the human per-story standard deviation; the human mean is
+the 0σ ring). Each other tab gives every metric an eqbench-style
+leaderboard (ranked bars, mean ± stdev) plus a per-document distribution
+histogram; the Keywords tab has the interactive pair picker. Group
+selection is clickable everywhere (checkboxes overlay or hide groups).
 
 ```
 .venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json

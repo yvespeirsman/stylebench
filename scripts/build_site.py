@@ -3,9 +3,11 @@
 
 Reads the per-document results files plus the all-pairs keyword contrasts
 and writes a self-contained single-page app to `site/index.html`: a sidebar
-with the genre (currently "stories") and tabs for vocabulary, syntax,
+with the genre (currently "stories") and tabs for the overview (a radar
+profile of all metrics against the human reference), vocabulary, syntax,
 readability, and keywords. Charts are inline SVG; the only JavaScript is
-tab switching and the interactive keyword pair picker.
+tab switching, the radar's group toggles, and the interactive keyword
+pair picker.
 
 Reuses the data merging and chart code from scripts/generate_report.py.
 """
@@ -109,10 +111,29 @@ SITE_METRICS = {
 }
 
 TABS = [
+    ("overview", "Overview", None),
     ("vocabulary", "Vocabulary", ["zipf", "wlen", "mattr"]),
     ("syntax", "Syntax", ["sentlen", "passive", "subord", "coord"]),
     ("readability", "Readability", ["flesch", "fog", "smog", "ari"]),
 ]
+
+# Overview radar: one axis per metric, ordered vocabulary → syntax →
+# readability. Axis values are standardized against the human reference
+# (z-scores over the human per-story distribution, clipped) so that very
+# different metrics share one scale.
+RADAR_AXES = [
+    "zipf", "wlen", "mattr",
+    "sentlen", "passive", "subord", "coord",
+    "flesch", "fog", "smog", "ari",
+]
+_RADAR_CLIP = 2.0  # standard deviations mapped to the chart's edge
+_RADAR_SHORT = {
+    "zipf": "word freq", "wlen": "word len", "mattr": "MATTR",
+    "sentlen": "sent len", "passive": "passive", "subord": "subord",
+    "coord": "coord", "flesch": "Flesch", "fog": "Fog", "smog": "SMOG",
+    "ari": "ARI",
+}
+_RADAR_FAMILIES = [("Vocabulary", 1.0), ("Syntax", 4.5), ("Readability", 8.5)]
 
 
 def bar_width(values, value: float) -> float:
@@ -193,6 +214,173 @@ def metric_card(groups, m) -> str:
         "</div>"
         "</div>"
         "</div>"
+    )
+
+
+def radar_card(groups) -> str:
+    """The Overview tab's spiderweb: one axis per metric, standardized
+    against the human reference.
+
+    A group's radius encodes its score as standard deviations from the
+    human mean (the dashed ring at the middle ring); further out = a
+    higher score on that metric. Checkboxes show or hide groups, like the
+    histograms.
+    """
+    human = next(g for g in groups if g["text_source"] == "human")
+    cx, cy, r_max = 280.0, 220.0, 158.0
+    n = len(RADAR_AXES)
+    step = 2 * math.pi / n
+
+    def radius(z: float) -> float:
+        z = max(-_RADAR_CLIP, min(_RADAR_CLIP, z))
+        return (z + _RADAR_CLIP) / (2 * _RADAR_CLIP) * r_max
+
+    def vertex(i: int, z: float) -> tuple[float, float]:
+        ang = -math.pi / 2 + i * step
+        r = radius(z)
+        return cx + r * math.cos(ang), cy + r * math.sin(ang)
+
+    # Web grid: rings at -1, 0, +1, +2 sigma (the -2 sigma ring is the
+    # centre point) plus one spoke per axis, dashed between families.
+    rings = []
+    for z in (-1, 0, 1, 2):
+        pts = " ".join(
+            f"{x:.1f},{y:.1f}" for x, y in (vertex(i, z) for i in range(n))
+        )
+        rings.append(f'<polygon points="{pts}"/>')
+    spokes = []
+    for i in range(n):
+        x2, y2 = vertex(i, _RADAR_CLIP)
+        spokes.append(
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{x2:.1f}" y2="{y2:.1f}"/>'
+        )
+    separators = []
+    for _, start in _RADAR_FAMILIES[1:]:
+        ang = -math.pi / 2 + (start - 0.5) * step
+        x2, y2 = cx + r_max * math.cos(ang), cy + r_max * math.sin(ang)
+        separators.append(
+            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" '
+            f'class="radar-sep"/>'
+        )
+
+    def axis_label(i: float, text: str, fam: bool = False) -> str:
+        ang = -math.pi / 2 + i * step
+        r = r_max + (44 if fam else 17)
+        x, y = cx + r * math.cos(ang), cy + r * math.sin(ang)
+        cos_a, sin_a = math.cos(ang), math.sin(ang)
+        anchor = "middle" if abs(cos_a) < 0.35 else ("start" if cos_a > 0 else "end")
+        dy = 0 if sin_a < -0.85 else (9 if sin_a > 0.85 else 4)
+        klass = ' class="radar-fam"' if fam else ""
+        return (
+            f'<text x="{x:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}"{klass}>'
+            f"{esc(text)}</text>"
+        )
+
+    ring_labels = []
+    for z, text in ((-1, "−1σ"), (0, "human"), (1, "+1σ"), (2, "+2σ")):
+        y = cy - radius(z) + 4
+        # Left of the vertical spoke so they don't collide with its vertices.
+        ring_labels.append(
+            f'<text x="{cx - 7:.1f}" y="{y:.1f}" text-anchor="end" '
+            f'class="radar-ring">{text}</text>'
+        )
+
+    human_agg = {
+        key: human["aggregate"][SITE_METRICS[key]["json_metric"]][
+            SITE_METRICS[key]["value"]
+        ]
+        for key in RADAR_AXES
+    }
+
+    def group_zs(group):
+        zs, stats = [], []
+        for key in RADAR_AXES:
+            m = SITE_METRICS[key]
+            agg = group["aggregate"][m["json_metric"]][m["value"]]
+            stats.append(agg)
+            sd_ref = human_agg[key]["stdev"]
+            if math.isfinite(agg["mean"]) and sd_ref:
+                zs.append((agg["mean"] - human_agg[key]["mean"]) / sd_ref)
+            else:
+                zs.append(0.0)
+        return zs, stats
+
+    def series(group, zs, stats) -> str:
+        color = group["color"]
+        dash = group is human
+        pts = " ".join(
+            f"{x:.1f},{y:.1f}" for x, y in (vertex(i, z) for i, z in enumerate(zs))
+        )
+        if dash:
+            # The human reference sits on the 0σ ring by construction; a
+            # solid, darker line over the light grid ring reads as the
+            # human's profile (a dashed line just looks like a broken ring).
+            polygon = (
+                f'<polygon points="{pts}" fill="none" stroke="#475569" '
+                f'stroke-width="2">'
+                f'<title>{esc(group["label"])}</title></polygon>'
+            )
+        else:
+            polygon = (
+                f'<polygon points="{pts}" fill="{color}" fill-opacity="0.10" '
+                f'stroke="{color}" stroke-width="1.75">'
+                f'<title>{esc(group["label"])}</title></polygon>'
+            )
+        dots = []
+        for i, (z, agg) in enumerate(zip(zs, stats)):
+            x, y = vertex(i, z)
+            m = SITE_METRICS[RADAR_AXES[i]]
+            value = fmt_metric(m, agg["mean"])
+            if agg["stdev"] is not None:
+                value += f" ± {fmt_metric(m, agg['stdev'])}"
+            tip = f'{group["label"]} — {m["label"]}: {value}'
+            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="{color}"/>')
+            dots.append(
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="transparent">'
+                f"<title>{esc(tip)}</title></circle>"
+            )
+        return (
+            f'<g data-radar-group="{esc(group["label"])}">{polygon}'
+            f'{"".join(dots)}</g>'
+        )
+
+    series_html = []
+    for group in groups:
+        zs, stats = group_zs(group)
+        series_html.append(series(group, zs, stats))
+
+    toggles = []
+    for group in groups:
+        toggles.append(
+            f'<label><input type="checkbox" checked data-radar="{esc(group["label"])}">'
+            f'<i class="dot" style="background:{group["color"]}"></i>'
+            f'{esc(group["label"])}</label>'
+        )
+
+    family_labels = "".join(
+        axis_label(mid, fam, fam=True) for fam, mid in _RADAR_FAMILIES
+    )
+    axis_labels = "".join(
+        axis_label(i, _RADAR_SHORT[key]) for i, key in enumerate(RADAR_AXES)
+    )
+    return (
+        '<div class="card radar-card">'
+        "<h3>Style profile</h3>"
+        '<p class="desc">One spoke per metric, ordered vocabulary → syntax → '
+        "readability (dashed separators). Values are standardized against the "
+        "human reference: the solid grey ring is the human mean, each ring is "
+        "one standard deviation of the human per-story values, and further "
+        "out = a higher score on that metric (clipped at ±2σ). Hover a point "
+        "for the raw value; tick groups to show or hide them.</p>"
+        f'<div class="hist-toggles">{"".join(toggles)}</div>'
+        f'<div class="radar-wrap"><svg viewBox="0 0 560 430" width="560" '
+        f'role="img" aria-label="Radar chart of all style metrics relative '
+        f'to the human reference">'
+        f'<g class="radar-grid">{"".join(rings)}{"".join(spokes)}'
+        f'{"".join(separators)}</g>'
+        f'{"".join(ring_labels)}{axis_labels}{family_labels}'
+        f'{"".join(series_html)}'
+        f"</svg></div></div>"
     )
 
 
@@ -342,6 +530,14 @@ tr.lb-ref td:first-child { font-weight:600; }
 svg { display:block; max-width:100%; height:auto; }
 svg text { font-family:system-ui, sans-serif; }
 .fig-title { font-size:12px; color:var(--muted); margin:0 0 6px; }
+.radar-wrap { margin:0 auto; max-width:620px; }
+.radar-grid polygon, .radar-grid line { fill:none; stroke:#e2e8f0; stroke-width:1; }
+.radar-grid .radar-sep { stroke:#cbd5e1; stroke-dasharray:3 4; }
+.radar-wrap text { fill:#64748b; font-size:11px; }
+.radar-wrap text.radar-fam { fill:#94a3b8; font-size:9px; font-weight:600;
+                             letter-spacing:0.08em; }
+.radar-wrap text.radar-ring { font-size:10px; fill:#94a3b8;
+                              paint-order:stroke; stroke:#fff; stroke-width:3px; }
 .kw-picker { display:flex; flex-wrap:wrap; align-items:center; gap:10px;
              margin:4px 0 6px; font-size:13.5px; }
 .kw-picker select { font:inherit; padding:4px 8px; border:1px solid var(--line);
@@ -398,6 +594,25 @@ _TAB_JS = """
 """
 
 
+_RADAR_JS = """
+(function () {
+  var card = document.querySelector(".radar-card");
+  if (!card) return;
+  var svg = card.querySelector("svg");
+  var boxes = card.querySelectorAll("input[data-radar]");
+  function apply() {
+    var active = {};
+    boxes.forEach(function (b) { active[b.dataset.radar] = b.checked; });
+    svg.querySelectorAll("[data-radar-group]").forEach(function (el) {
+      el.style.display = active[el.dataset.radarGroup] ? "" : "none";
+    });
+  }
+  boxes.forEach(function (b) { b.addEventListener("change", apply); });
+  apply();
+})();
+"""
+
+
 def sidebar() -> str:
     return (
         f'<aside class="sidebar">'
@@ -418,11 +633,14 @@ def build_page(groups, kw_results) -> str:
     tab_buttons += '<button class="tab" data-tab="keywords">Keywords</button>'
 
     panels = []
-    for tid, label, metric_keys in TABS:
-        cards = "".join(metric_card(groups, SITE_METRICS[key]) for key in metric_keys)
+    for i, (tid, label, metric_keys) in enumerate(TABS):
+        if metric_keys is None:
+            inner = radar_card(groups)
+        else:
+            inner = "".join(metric_card(groups, SITE_METRICS[key]) for key in metric_keys)
         panels.append(
-            f'<section class="tab-panel{" show" if tid == "vocabulary" else ""}" '
-            f'id="panel-{tid}">{cards}</section>'
+            f'<section class="tab-panel{" show" if i == 0 else ""}" '
+            f'id="panel-{tid}">{inner}</section>'
         )
     if kw_results:
         kw_panel = keywords_panel(kw_results, groups)
@@ -455,7 +673,7 @@ def build_page(groups, kw_results) -> str:
         f"<div class='app'>{sidebar()}"
         f"<main class='content'><div class='content-inner'>{head}"
         f"{''.join(panels)}</div></main></div>\n"
-        f"<script>{_TAB_JS}</script>\n"
+        f"<script>{_TAB_JS}</script>\n<script>{_RADAR_JS}</script>\n"
         "</body>\n</html>\n"
     )
 
