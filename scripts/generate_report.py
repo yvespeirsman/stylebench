@@ -33,9 +33,11 @@ HUMAN_LABEL = "human"
 HUMAN_COLOR = "#64748b"
 MODEL_COLORS = {
     "claude-haiku-5.5": "#d97706",
+    "claude-sonnet-5.5": "#7c3aed",
     "gpt-6-luna": "#0f766e",
     "mistral-5-flash": "#2563eb",
     "mistral-5-nano": "#dc2626",
+    "deepseek-v4.1-flash-1214": "#059669",
 }
 FALLBACK_COLORS = ["#7c3aed", "#dc2626", "#2563eb", "#059669"]
 
@@ -266,10 +268,8 @@ def load_groups():
         if text_source != "generated":
             continue
         docs = make_docs(per_story)
-        groups.append(
-            make_group(model, text_source, model,
-                       MODEL_COLORS.get(model, next(fallback)), docs)
-        )
+        color = MODEL_COLORS.get(model) or next(fallback)
+        groups.append(make_group(model, text_source, model, color, docs))
     return groups
 
 

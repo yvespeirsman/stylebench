@@ -404,18 +404,6 @@ def radar_card(groups) -> str:
     return (
         '<div class="card radar-card">'
         "<h3>Style profile</h3>"
-        '<p class="desc">One spoke per tab, relative to the human reference: '
-        "further out = more difficult vocabulary (rarer, longer, more varied "
-        "words), more complex syntax (longer, more subordinating, more "
-        "passive sentences), but more readable text. Each spoke is the mean "
-        "of that tab\u2019s metrics, each standardized against the human and "
-        "oriented to the spoke\u2019s direction — word frequency counts as "
-        "rarity, and on readability Flesch ease counts outwards while the "
-        "Fog/SMOG/ARI grade levels are inverted. The solid grey triangle is "
-        "the human mean; one ring out is one human per-story standard "
-        "deviation of that composite (clipped at ±2σ). Hover a vertex for "
-        "the score and per-metric detail; tick groups to show or hide "
-        "them.</p>"
         f'<div class="hist-toggles">{"".join(toggles)}</div>'
         f'<div class="radar-wrap"><svg viewBox="0 0 560 430" width="560" '
         f'role="img" aria-label="Radar chart of vocabulary difficulty, '
@@ -660,7 +648,7 @@ def sidebar() -> str:
     return (
         f'<aside class="sidebar">'
         f'<div><div class="brand">style<span class="accent">bench</span></div>'
-        f'<div class="brand-sub">LLM writing-style leaderboard</div></div>'
+        f'<div class="brand-sub">LLM style map</div></div>'
         f'<div><div class="side-label">Genre</div>'
         f'<button class="genre" type="button">'
         f'<i class="dot"></i><span class="label-text">Stories</span></button></div>'
