@@ -15,6 +15,7 @@ Reuses the data merging and chart code from scripts/generate_report.py.
 import html
 import json
 import math
+import statistics
 import sys
 from pathlib import Path
 
@@ -117,23 +118,23 @@ TABS = [
     ("readability", "Readability", ["flesch", "fog", "smog", "ari"]),
 ]
 
-# Overview radar: one axis per metric, ordered vocabulary → syntax →
-# readability. Axis values are standardized against the human reference
-# (z-scores over the human per-story distribution, clipped) so that very
-# different metrics share one scale.
-RADAR_AXES = [
-    "zipf", "wlen", "mattr",
-    "sentlen", "passive", "subord", "coord",
-    "flesch", "fog", "smog", "ari",
+# Overview radar: one axis per tab. A group's radius on an axis is that
+# tab's overall score — the mean of the tab's metrics, each standardized
+# against the human reference (z-scores over the human per-story values).
+# Per axis, the ring unit is the human per-story standard deviation of
+# that composite, so rings stay comparable across tabs.
+RADAR_FAMILIES = [
+    ("Vocabulary", ["zipf", "wlen", "mattr"]),
+    ("Syntax", ["sentlen", "passive", "subord", "coord"]),
+    ("Readability", ["flesch", "fog", "smog", "ari"]),
 ]
 _RADAR_CLIP = 2.0  # standard deviations mapped to the chart's edge
 _RADAR_SHORT = {
-    "zipf": "word freq", "wlen": "word len", "mattr": "MATTR",
-    "sentlen": "sent len", "passive": "passive", "subord": "subord",
+    "zipf": "freq", "wlen": "len", "mattr": "MATTR",
+    "sentlen": "sent", "passive": "pass", "subord": "sub",
     "coord": "coord", "flesch": "Flesch", "fog": "Fog", "smog": "SMOG",
     "ari": "ARI",
 }
-_RADAR_FAMILIES = [("Vocabulary", 1.0), ("Syntax", 4.5), ("Readability", 8.5)]
 
 
 def bar_width(values, value: float) -> float:
@@ -218,17 +219,17 @@ def metric_card(groups, m) -> str:
 
 
 def radar_card(groups) -> str:
-    """The Overview tab's spiderweb: one axis per metric, standardized
-    against the human reference.
+    """The Overview tab's radar: one axis per tab.
 
-    A group's radius encodes its score as standard deviations from the
-    human mean (the dashed ring at the middle ring); further out = a
-    higher score on that metric. Checkboxes show or hide groups, like the
-    histograms.
+    A group's radius on an axis is that tab's overall score — the mean of
+    the tab's metrics, each standardized against the human reference. Per
+    axis, one ring is one standard deviation of the human per-story
+    composite, so "one ring out" means one human spread further from the
+    human mean. Checkboxes show or hide groups, like the histograms.
     """
     human = next(g for g in groups if g["text_source"] == "human")
     cx, cy, r_max = 280.0, 220.0, 158.0
-    n = len(RADAR_AXES)
+    n = len(RADAR_FAMILIES)
     step = 2 * math.pi / n
 
     def radius(z: float) -> float:
@@ -240,8 +241,46 @@ def radar_card(groups) -> str:
         r = radius(z)
         return cx + r * math.cos(ang), cy + r * math.sin(ang)
 
-    # Web grid: rings at -1, 0, +1, +2 sigma (the -2 sigma ring is the
-    # centre point) plus one spoke per axis, dashed between families.
+    # Human reference mean/stdev per metric; per tab, the human per-story
+    # spread of the standardized composite (the ring unit of that axis).
+    refs = {
+        key: human["aggregate"][SITE_METRICS[key]["json_metric"]][
+            SITE_METRICS[key]["value"]
+        ]
+        for _, keys in RADAR_FAMILIES
+        for key in keys
+    }
+    sigmas = []
+    for _, keys in RADAR_FAMILIES:
+        comps = []
+        for doc in human["docs"]:
+            zs = []
+            for key in keys:
+                value = doc.get(key, math.nan)
+                sd = refs[key]["stdev"]
+                if math.isfinite(value) and sd:
+                    zs.append((value - refs[key]["mean"]) / sd)
+            if zs:
+                comps.append(statistics.fmean(zs))
+        sigmas.append(statistics.stdev(comps) if len(comps) > 1 else 1.0)
+
+    def composite(group, keys, sigma: float) -> tuple[float, str]:
+        """Overall tab score in human composite SDs + per-metric breakdown."""
+        zs = []
+        parts = []
+        for key in keys:
+            m = SITE_METRICS[key]
+            agg = group["aggregate"][m["json_metric"]][m["value"]]
+            sd = refs[key]["stdev"]
+            if math.isfinite(agg["mean"]) and sd:
+                z = (agg["mean"] - refs[key]["mean"]) / sd
+                zs.append(z)
+                parts.append(f"{_RADAR_SHORT[key]} {z:+.1f}")
+        mean_z = statistics.fmean(zs) / sigma if zs else 0.0
+        return mean_z, ", ".join(parts)
+
+    # Web grid: triangle rings at -1, 0, +1, +2 sigma (the -2 sigma ring is
+    # the centre point) plus one spoke per tab.
     rings = []
     for z in (-1, 0, 1, 2):
         pts = " ".join(
@@ -254,67 +293,37 @@ def radar_card(groups) -> str:
         spokes.append(
             f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{x2:.1f}" y2="{y2:.1f}"/>'
         )
-    separators = []
-    for _, start in _RADAR_FAMILIES[1:]:
-        ang = -math.pi / 2 + (start - 0.5) * step
-        x2, y2 = cx + r_max * math.cos(ang), cy + r_max * math.sin(ang)
-        separators.append(
-            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" '
-            f'class="radar-sep"/>'
-        )
 
-    def axis_label(i: float, text: str, fam: bool = False) -> str:
+    def axis_label(i: int, text: str) -> str:
         ang = -math.pi / 2 + i * step
-        r = r_max + (44 if fam else 17)
-        x, y = cx + r * math.cos(ang), cy + r * math.sin(ang)
+        x, y = cx + (r_max + 20) * math.cos(ang), cy + (r_max + 20) * math.sin(ang)
         cos_a, sin_a = math.cos(ang), math.sin(ang)
         anchor = "middle" if abs(cos_a) < 0.35 else ("start" if cos_a > 0 else "end")
-        dy = 0 if sin_a < -0.85 else (9 if sin_a > 0.85 else 4)
-        klass = ' class="radar-fam"' if fam else ""
+        dy = 0 if sin_a < -0.85 else 12
         return (
-            f'<text x="{x:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}"{klass}>'
-            f"{esc(text)}</text>"
+            f'<text x="{x:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}" '
+            f'class="radar-axis">{esc(text)}</text>'
         )
 
     ring_labels = []
     for z, text in ((-1, "−1σ"), (0, "human"), (1, "+1σ"), (2, "+2σ")):
         y = cy - radius(z) + 4
-        # Left of the vertical spoke so they don't collide with its vertices.
+        # Left of the vertical spoke, clear of its vertices and data lines.
         ring_labels.append(
-            f'<text x="{cx - 7:.1f}" y="{y:.1f}" text-anchor="end" '
+            f'<text x="{cx - 12:.1f}" y="{y:.1f}" text-anchor="end" '
             f'class="radar-ring">{text}</text>'
         )
 
-    human_agg = {
-        key: human["aggregate"][SITE_METRICS[key]["json_metric"]][
-            SITE_METRICS[key]["value"]
-        ]
-        for key in RADAR_AXES
-    }
-
-    def group_zs(group):
-        zs, stats = [], []
-        for key in RADAR_AXES:
-            m = SITE_METRICS[key]
-            agg = group["aggregate"][m["json_metric"]][m["value"]]
-            stats.append(agg)
-            sd_ref = human_agg[key]["stdev"]
-            if math.isfinite(agg["mean"]) and sd_ref:
-                zs.append((agg["mean"] - human_agg[key]["mean"]) / sd_ref)
-            else:
-                zs.append(0.0)
-        return zs, stats
-
-    def series(group, zs, stats) -> str:
+    def series(group, scores) -> str:
         color = group["color"]
-        dash = group is human
         pts = " ".join(
-            f"{x:.1f},{y:.1f}" for x, y in (vertex(i, z) for i, z in enumerate(zs))
+            f"{x:.1f},{y:.1f}"
+            for x, y in (vertex(i, z) for i, (z, _) in enumerate(scores))
         )
-        if dash:
-            # The human reference sits on the 0σ ring by construction; a
-            # solid, darker line over the light grid ring reads as the
-            # human's profile (a dashed line just looks like a broken ring).
+        if group is human:
+            # The human reference sits on the 0σ triangle by construction; a
+            # solid, darker triangle over the light grid reads as the
+            # human's profile.
             polygon = (
                 f'<polygon points="{pts}" fill="none" stroke="#475569" '
                 f'stroke-width="2">'
@@ -327,16 +336,12 @@ def radar_card(groups) -> str:
                 f'<title>{esc(group["label"])}</title></polygon>'
             )
         dots = []
-        for i, (z, agg) in enumerate(zip(zs, stats)):
+        for i, ((z, breakdown), (fam, _)) in enumerate(zip(scores, RADAR_FAMILIES)):
             x, y = vertex(i, z)
-            m = SITE_METRICS[RADAR_AXES[i]]
-            value = fmt_metric(m, agg["mean"])
-            if agg["stdev"] is not None:
-                value += f" ± {fmt_metric(m, agg['stdev'])}"
-            tip = f'{group["label"]} — {m["label"]}: {value}'
+            tip = f'{group["label"]} — {fam}: {z:+.2f}σ vs human ({breakdown})'
             dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="{color}"/>')
             dots.append(
-                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="transparent">'
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="transparent">'
                 f"<title>{esc(tip)}</title></circle>"
             )
         return (
@@ -344,10 +349,13 @@ def radar_card(groups) -> str:
             f'{"".join(dots)}</g>'
         )
 
-    series_html = []
+    rendered = []
     for group in groups:
-        zs, stats = group_zs(group)
-        series_html.append(series(group, zs, stats))
+        scores = [
+            composite(group, keys, sigma)
+            for (_, keys), sigma in zip(RADAR_FAMILIES, sigmas)
+        ]
+        rendered.append(series(group, scores))
 
     toggles = []
     for group in groups:
@@ -357,29 +365,26 @@ def radar_card(groups) -> str:
             f'{esc(group["label"])}</label>'
         )
 
-    family_labels = "".join(
-        axis_label(mid, fam, fam=True) for fam, mid in _RADAR_FAMILIES
-    )
     axis_labels = "".join(
-        axis_label(i, _RADAR_SHORT[key]) for i, key in enumerate(RADAR_AXES)
+        axis_label(i, fam) for i, (fam, _) in enumerate(RADAR_FAMILIES)
     )
     return (
         '<div class="card radar-card">'
         "<h3>Style profile</h3>"
-        '<p class="desc">One spoke per metric, ordered vocabulary → syntax → '
-        "readability (dashed separators). Values are standardized against the "
-        "human reference: the solid grey ring is the human mean, each ring is "
-        "one standard deviation of the human per-story values, and further "
-        "out = a higher score on that metric (clipped at ±2σ). Hover a point "
-        "for the raw value; tick groups to show or hide them.</p>"
+        '<p class="desc">One spoke per tab — the mean of that tab\u2019s metrics, '
+        "each standardized against the human reference. The solid grey "
+        "triangle is the human mean; one ring out is one human per-story "
+        "standard deviation of that composite further from it (clipped at "
+        "±2σ), so further out = higher values on those metrics, further in "
+        "= lower. Hover a vertex for the score and the per-metric detail; "
+        "tick groups to show or hide them.</p>"
         f'<div class="hist-toggles">{"".join(toggles)}</div>'
         f'<div class="radar-wrap"><svg viewBox="0 0 560 430" width="560" '
-        f'role="img" aria-label="Radar chart of all style metrics relative '
-        f'to the human reference">'
-        f'<g class="radar-grid">{"".join(rings)}{"".join(spokes)}'
-        f'{"".join(separators)}</g>'
-        f'{"".join(ring_labels)}{axis_labels}{family_labels}'
-        f'{"".join(series_html)}'
+        f'role="img" aria-label="Radar chart of overall vocabulary, syntax, '
+        f'and readability scores relative to the human reference">'
+        f'<g class="radar-grid">{"".join(rings)}{"".join(spokes)}</g>'
+        f'{"".join(ring_labels)}{axis_labels}'
+        f'{"".join(rendered)}'
         f"</svg></div></div>"
     )
 
@@ -532,12 +537,11 @@ svg text { font-family:system-ui, sans-serif; }
 .fig-title { font-size:12px; color:var(--muted); margin:0 0 6px; }
 .radar-wrap { margin:0 auto; max-width:620px; }
 .radar-grid polygon, .radar-grid line { fill:none; stroke:#e2e8f0; stroke-width:1; }
-.radar-grid .radar-sep { stroke:#cbd5e1; stroke-dasharray:3 4; }
 .radar-wrap text { fill:#64748b; font-size:11px; }
-.radar-wrap text.radar-fam { fill:#94a3b8; font-size:9px; font-weight:600;
-                             letter-spacing:0.08em; }
-.radar-wrap text.radar-ring { font-size:10px; fill:#94a3b8;
-                              paint-order:stroke; stroke:#fff; stroke-width:3px; }
+.radar-wrap text.radar-axis { fill:#475569; font-size:12.5px; font-weight:600; }
+.radar-wrap text.radar-ring { font-size:10px; fill:#64748b; font-weight:600;
+                              paint-order:stroke; stroke:#fff; stroke-width:4px;
+                              stroke-linejoin:round; }
 .kw-picker { display:flex; flex-wrap:wrap; align-items:center; gap:10px;
              margin:4px 0 6px; font-size:13.5px; }
 .kw-picker select { font:inherit; padding:4px 8px; border:1px solid var(--line);

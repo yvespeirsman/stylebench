@@ -220,10 +220,11 @@ ratio.
 `scripts/build_site.py` builds the full leaderboard site (`site/index.html`,
 self-contained single page): a sidebar with the genre (currently
 "stories") and tabs for **Overview**, **Vocabulary**, **Syntax**,
-**Readability**, and **Keywords**. The Overview tab shows a radar
-profile of all metrics, standardized against the human reference (rings
-in units of the human per-story standard deviation; the human mean is
-the 0σ ring). Each other tab gives every metric an eqbench-style
+**Readability**, and **Keywords**. The Overview tab shows a radar of one
+overall score per tab — vocabulary, syntax, readability — each the mean
+of that tab's metrics standardized against the human reference (one ring
+per human per-story standard deviation of that composite; the human mean
+is the 0σ ring). Each other tab gives every metric an eqbench-style
 leaderboard (ranked bars, mean ± stdev) plus a per-document distribution
 histogram; the Keywords tab has the interactive pair picker. Group
 selection is clickable everywhere (checkboxes overlay or hide groups).
