@@ -31,8 +31,10 @@ fmt_with_sd = report.fmt_with_sd
 
 # Site metric configs: how each metric card is presented in the leaderboard.
 # sort: "desc" ranks the highest scores first (all cards), "asc" the lowest.
-# higher_is: what higher values mean; the Overview radar flips metrics
-# marked "simpler" so that further out on a spoke always = more complex.
+# "higher_is" says what higher values mean ("simpler" marks metrics whose
+# higher values mean simpler text — everything else reads as harder/more
+# complex); the Overview radar flips a metric when that points against its
+# spoke's outward direction.
 SITE_METRICS = {
     "zipf": {
         "key": "zipf",
@@ -120,26 +122,32 @@ TABS = [
     ("readability", "Readability", ["flesch", "fog", "smog", "ari"]),
 ]
 
-# Overview radar: one axis per tab, measuring COMPLEXITY. A group's radius
-# is that tab's overall score — the mean of the tab's metrics, each
-# standardized against the human reference (z-scores over the human
-# per-story values) and flipped where higher means simpler ("higher_is":
-# "simpler"), so further out = more complex on every spoke. Per axis, the
-# ring unit is the human per-story standard deviation of that composite.
+# Overview radar: one axis per tab, standardized against the human
+# reference (z-scores over the human per-story values). Each family states
+# its outward direction: further out = more difficult vocabulary and more
+# complex syntax, but MORE readable text. A metric is flipped when its
+# "higher" direction points against the spoke's outward direction, so
+# frequency counts as rarity, Flesch ease counts outwards on readability,
+# and the Fog/SMOG/ARI grade levels are inverted there.
 RADAR_FAMILIES = [
-    ("Vocabulary", ["zipf", "wlen", "mattr"]),
-    ("Syntax", ["sentlen", "passive", "subord", "coord"]),
-    ("Readability", ["flesch", "fog", "smog", "ari"]),
+    ("Vocabulary difficulty", ["zipf", "wlen", "mattr"], "harder"),
+    ("Syntactic complexity", ["sentlen", "passive", "subord", "coord"], "harder"),
+    ("Readability", ["flesch", "fog", "smog", "ari"], "simpler"),
 ]
 _RADAR_CLIP = 2.0  # standard deviations mapped to the chart's edge
-# Tooltip labels, complexity-oriented: rarity = rarer words (lower Zipf
-# frequency), difficulty = lower Flesch ease. The rest already rise with
-# complexity.
+# Tooltip component labels; signs follow the spoke's direction, not the
+# raw metric.
 _RADAR_SHORT = {
     "zipf": "rarity", "wlen": "len", "mattr": "MATTR",
     "sentlen": "sent", "passive": "pass", "subord": "sub",
-    "coord": "coord", "flesch": "difficulty", "fog": "Fog", "smog": "SMOG",
+    "coord": "coord", "flesch": "Flesch", "fog": "Fog", "smog": "SMOG",
     "ari": "ARI",
+}
+# How to phrase each spoke's direction in tooltips (positive side first).
+_RADAR_DIRECTIONS = {
+    "Vocabulary difficulty": ("more difficult", "easier"),
+    "Syntactic complexity": ("more complex", "simpler"),
+    "Readability": ("more readable", "less readable"),
 }
 
 
@@ -225,13 +233,13 @@ def metric_card(groups, m) -> str:
 
 
 def radar_card(groups) -> str:
-    """The Overview tab's radar: one complexity axis per tab.
+    """The Overview tab's radar: one axis per tab.
 
-    A group's radius on an axis is that tab's overall complexity score —
-    the mean of the tab's metrics, each standardized against the human
-    reference and oriented so further out = more complex (metrics whose
-    higher values mean simpler text are flipped). Per axis, one ring is
-    one standard deviation of the human per-story composite, so "one ring
+    A group's radius on an axis is that tab's overall score — the mean of
+    the tab's metrics, each standardized against the human reference and
+    oriented to the spoke's direction (more difficult vocabulary, more
+    complex syntax, more readable text). Per axis, one ring is one
+    standard deviation of the human per-story composite, so "one ring
     out" means one human spread further from the human mean. Checkboxes
     show or hide groups, like the histograms.
     """
@@ -255,11 +263,18 @@ def radar_card(groups) -> str:
         key: human["aggregate"][SITE_METRICS[key]["json_metric"]][
             SITE_METRICS[key]["value"]
         ]
-        for _, keys in RADAR_FAMILIES
+        for _, keys, _ in RADAR_FAMILIES
         for key in keys
     }
+
+    def oriented(key: str, z: float, outward: str) -> float:
+        """Sign a z-score so + points along the spoke's outward direction."""
+        if (SITE_METRICS[key].get("higher_is") or "harder") != outward:
+            return -z
+        return z
+
     sigmas = []
-    for _, keys in RADAR_FAMILIES:
+    for _, keys, outward in RADAR_FAMILIES:
         comps = []
         for doc in human["docs"]:
             zs = []
@@ -268,15 +283,13 @@ def radar_card(groups) -> str:
                 sd = refs[key]["stdev"]
                 if math.isfinite(value) and sd:
                     z = (value - refs[key]["mean"]) / sd
-                    if SITE_METRICS[key].get("higher_is") == "simpler":
-                        z = -z  # orient towards complexity
-                    zs.append(z)
+                    zs.append(oriented(key, z, outward))
             if zs:
                 comps.append(statistics.fmean(zs))
         sigmas.append(statistics.stdev(comps) if len(comps) > 1 else 1.0)
 
-    def composite(group, keys, sigma: float) -> tuple[float, str]:
-        """Overall tab complexity score in human composite SDs + breakdown."""
+    def composite(group, keys, outward, sigma: float) -> tuple[float, str]:
+        """Overall spoke score in human composite SDs + breakdown."""
         zs = []
         parts = []
         for key in keys:
@@ -285,8 +298,7 @@ def radar_card(groups) -> str:
             sd = refs[key]["stdev"]
             if math.isfinite(agg["mean"]) and sd:
                 z = (agg["mean"] - refs[key]["mean"]) / sd
-                if m.get("higher_is") == "simpler":
-                    z = -z  # orient towards complexity
+                z = oriented(key, z, outward)
                 zs.append(z)
                 parts.append(f"{_RADAR_SHORT[key]} {z:+.1f}")
         mean_z = statistics.fmean(zs) / sigma if zs else 0.0
@@ -349,12 +361,15 @@ def radar_card(groups) -> str:
                 f'<title>{esc(group["label"])}</title></polygon>'
             )
         dots = []
-        for i, ((z, breakdown), (fam, _)) in enumerate(zip(scores, RADAR_FAMILIES)):
+        for i, ((z, breakdown), (fam, _, _)) in enumerate(
+            zip(scores, RADAR_FAMILIES)
+        ):
             x, y = vertex(i, z)
+            pos, neg = _RADAR_DIRECTIONS[fam]
             if abs(z) <= 0.005:
                 rel = "human mean"
             else:
-                rel = "more complex" if z > 0 else "simpler"
+                rel = pos if z > 0 else neg
             versus = "" if group is human else " vs human"
             tip = f'{group["label"]} — {fam}: {z:+.2f}σ — {rel}{versus} ({breakdown})'
             dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="{color}"/>')
@@ -370,8 +385,8 @@ def radar_card(groups) -> str:
     rendered = []
     for group in groups:
         scores = [
-            composite(group, keys, sigma)
-            for (_, keys), sigma in zip(RADAR_FAMILIES, sigmas)
+            composite(group, keys, outward, sigma)
+            for (_, keys, outward), sigma in zip(RADAR_FAMILIES, sigmas)
         ]
         rendered.append(series(group, scores))
 
@@ -384,26 +399,28 @@ def radar_card(groups) -> str:
         )
 
     axis_labels = "".join(
-        axis_label(i, fam) for i, (fam, _) in enumerate(RADAR_FAMILIES)
+        axis_label(i, fam) for i, (fam, _, _) in enumerate(RADAR_FAMILIES)
     )
     return (
         '<div class="card radar-card">'
-        "<h3>Complexity profile</h3>"
-        '<p class="desc">One spoke per tab — how complex a group writes on '
-        "that tab\u2019s metrics, relative to the human reference. Each spoke "
-        "is the mean of the tab\u2019s metrics, each standardized against the "
-        "human and oriented so further out = more complex: rarer, longer, "
-        "more varied vocabulary; longer, more subordinating, more passive "
-        "syntax; harder-to-read text (word frequency and Flesch ease are "
-        "inverted, since for them higher meant simpler). The solid grey "
-        "triangle is the human mean; one ring out is one human per-story "
-        "standard deviation of that composite (clipped at ±2σ). Hover a "
-        "vertex for the score and per-metric detail; tick groups to show "
-        "or hide them.</p>"
+        "<h3>Style profile</h3>"
+        '<p class="desc">One spoke per tab, relative to the human reference: '
+        "further out = more difficult vocabulary (rarer, longer, more varied "
+        "words), more complex syntax (longer, more subordinating, more "
+        "passive sentences), but more readable text. Each spoke is the mean "
+        "of that tab\u2019s metrics, each standardized against the human and "
+        "oriented to the spoke\u2019s direction — word frequency counts as "
+        "rarity, and on readability Flesch ease counts outwards while the "
+        "Fog/SMOG/ARI grade levels are inverted. The solid grey triangle is "
+        "the human mean; one ring out is one human per-story standard "
+        "deviation of that composite (clipped at ±2σ). Hover a vertex for "
+        "the score and per-metric detail; tick groups to show or hide "
+        "them.</p>"
         f'<div class="hist-toggles">{"".join(toggles)}</div>'
         f'<div class="radar-wrap"><svg viewBox="0 0 560 430" width="560" '
-        f'role="img" aria-label="Radar chart of overall vocabulary, syntax, '
-        f'and readability complexity relative to the human reference">'
+        f'role="img" aria-label="Radar chart of vocabulary difficulty, '
+        f'syntactic complexity, and readability relative to the human '
+        f'reference">'
         f'<g class="radar-grid">{"".join(rings)}{"".join(spokes)}</g>'
         f'{"".join(ring_labels)}{axis_labels}'
         f'{"".join(rendered)}'
