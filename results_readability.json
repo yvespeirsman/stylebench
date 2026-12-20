@@ -17025,33 +17025,33 @@
       "group": "deepseek-v4.1-flash-1214",
       "model": "deepseek-v4.1-flash-1214",
       "text_source": "generated",
-      "n_documents": 200,
+      "n_documents": 500,
       "aggregate": {
         "readability": {
           "flesch_reading_ease": {
-            "mean": 80.75969668212055,
-            "median": 80.96309918764504,
-            "stdev": 7.417801439151483
+            "mean": 80.83225074770455,
+            "median": 81.16438973063974,
+            "stdev": 7.919116009870222
           },
           "gunning_fog": {
-            "mean": 6.28817392526042,
-            "median": 6.160796491389836,
-            "stdev": 1.4683483918892528
+            "mean": 6.302810196297637,
+            "median": 6.252969771661361,
+            "stdev": 1.5408097449911218
           },
           "smog_index": {
-            "mean": 7.814569047212181,
-            "median": 7.8592587446307185,
-            "stdev": 1.1811211800509562
+            "mean": 7.79803310106592,
+            "median": 7.878047854927497,
+            "stdev": 1.208849009716603
           },
           "automated_readability_index": {
-            "mean": 5.203101967721956,
-            "median": 5.09427789894891,
-            "stdev": 1.449957804014174
+            "mean": 5.2041530020259765,
+            "median": 5.119228730080515,
+            "stdev": 1.6086679401517712
           },
           "n_tokens": {
-            "mean": 456.765,
-            "median": 405.0,
-            "stdev": 256.1622636172384
+            "mean": 469.618,
+            "median": 423.0,
+            "stdev": 261.8000431650125
           }
         }
       },
@@ -17096,6 +17096,71 @@
           }
         },
         {
+          "story_id": "01a8f3cbb84d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/01a8f3cbb84d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.84043883201882,
+              "gunning_fog": 6.286692398053365,
+              "smog_index": 8.062487944422118,
+              "automated_readability_index": 5.4524249035073,
+              "n_tokens": 606
+            }
+          }
+        },
+        {
+          "story_id": "02ddbfe921e5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/02ddbfe921e5.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.70623891497132,
+              "gunning_fog": 5.404590505998957,
+              "smog_index": 7.016131500887134,
+              "automated_readability_index": 6.210051512780389,
+              "n_tokens": 568
+            }
+          }
+        },
+        {
+          "story_id": "03433f0e9382",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/03433f0e9382.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.02239583333336,
+              "gunning_fog": 7.079166666666666,
+              "smog_index": 8.59863814320734,
+              "automated_readability_index": 6.275833333333331,
+              "n_tokens": 128
+            }
+          }
+        },
+        {
+          "story_id": "0364b9a9e858",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/0364b9a9e858.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.34178571428573,
+              "gunning_fog": 6.667532467532467,
+              "smog_index": 8.224198915089428,
+              "automated_readability_index": 5.127142857142857,
+              "n_tokens": 923
+            }
+          }
+        },
+        {
+          "story_id": "037a843a773a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/037a843a773a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 58.734443996776804,
+              "gunning_fog": 11.254149879129734,
+              "smog_index": 11.442366930564873,
+              "automated_readability_index": 9.46621474617244,
+              "n_tokens": 293
+            }
+          }
+        },
+        {
           "story_id": "03c6ff80ddf7",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/03c6ff80ddf7.json",
           "values": {
@@ -17105,6 +17170,19 @@
               "smog_index": 8.449187214003334,
               "automated_readability_index": 5.554285916966677,
               "n_tokens": 996
+            }
+          }
+        },
+        {
+          "story_id": "03ccbda5e0ee",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/03ccbda5e0ee.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.22724960254375,
+              "gunning_fog": 6.010598834128246,
+              "smog_index": 7.724431198458867,
+              "automated_readability_index": 5.049176470588236,
+              "n_tokens": 555
             }
           }
         },
@@ -17122,6 +17200,19 @@
           }
         },
         {
+          "story_id": "046105d6466d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/046105d6466d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.16357657657659,
+              "gunning_fog": 5.117837837837839,
+              "smog_index": 6.841164205622886,
+              "automated_readability_index": 5.377252252252255,
+              "n_tokens": 445
+            }
+          }
+        },
+        {
           "story_id": "047401a2cece",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/047401a2cece.json",
           "values": {
@@ -17131,6 +17222,19 @@
               "smog_index": 7.060881637134146,
               "automated_readability_index": 4.805005599104145,
               "n_tokens": 362
+            }
+          }
+        },
+        {
+          "story_id": "04f8396078d9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/04f8396078d9.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.27934210526315,
+              "gunning_fog": 5.203508771929825,
+              "smog_index": 6.723290712107525,
+              "automated_readability_index": 6.229605263157893,
+              "n_tokens": 456
             }
           }
         },
@@ -17174,6 +17278,32 @@
           }
         },
         {
+          "story_id": "05a5533b82a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/05a5533b82a3.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.84461020444765,
+              "gunning_fog": 4.345832137733143,
+              "smog_index": 6.508806274219699,
+              "automated_readability_index": 4.138143830703015,
+              "n_tokens": 697
+            }
+          }
+        },
+        {
+          "story_id": "05cf9d32a476",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/05cf9d32a476.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.60685196850396,
+              "gunning_fog": 5.00888188976378,
+              "smog_index": 5.927762680638737,
+              "automated_readability_index": 3.973464566929138,
+              "n_tokens": 261
+            }
+          }
+        },
+        {
           "story_id": "0696fa56944a",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/0696fa56944a.json",
           "values": {
@@ -17183,6 +17313,19 @@
               "smog_index": 8.337322869131606,
               "automated_readability_index": 5.706677038886511,
               "n_tokens": 697
+            }
+          }
+        },
+        {
+          "story_id": "06a07d3e4d40",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/06a07d3e4d40.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.26965551839467,
+              "gunning_fog": 5.208517279821628,
+              "smog_index": 7.074300726101368,
+              "automated_readability_index": 4.983871237458192,
+              "n_tokens": 552
             }
           }
         },
@@ -17209,6 +17352,32 @@
               "smog_index": 8.225684150193146,
               "automated_readability_index": 5.760852878464817,
               "n_tokens": 470
+            }
+          }
+        },
+        {
+          "story_id": "08add3231028",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/08add3231028.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.94728832951947,
+              "gunning_fog": 7.711670480549199,
+              "smog_index": 8.611707548084741,
+              "automated_readability_index": 5.018979405034322,
+              "n_tokens": 460
+            }
+          }
+        },
+        {
+          "story_id": "092e99c07a09",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/092e99c07a09.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.90852758842789,
+              "gunning_fog": 6.406537491277978,
+              "smog_index": 7.941651935203636,
+              "automated_readability_index": 5.595309967258871,
+              "n_tokens": 601
             }
           }
         },
@@ -17278,6 +17447,19 @@
           }
         },
         {
+          "story_id": "0a3ff2e5dd6a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/0a3ff2e5dd6a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.63668511021146,
+              "gunning_fog": 6.577345928924877,
+              "smog_index": 8.378751543991594,
+              "automated_readability_index": 5.015528565002249,
+              "n_tokens": 494
+            }
+          }
+        },
+        {
           "story_id": "0c071d6f3d40",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/0c071d6f3d40.json",
           "values": {
@@ -17317,6 +17499,32 @@
           }
         },
         {
+          "story_id": "0f09dcd78db7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/0f09dcd78db7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.99374294008975,
+              "gunning_fog": 5.499941937186593,
+              "smog_index": 7.257412932260182,
+              "automated_readability_index": 5.164381103193456,
+              "n_tokens": 847
+            }
+          }
+        },
+        {
+          "story_id": "0fe60f1828a4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/0fe60f1828a4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.39777500000001,
+              "gunning_fog": 7.056666666666667,
+              "smog_index": 8.238735603445708,
+              "automated_readability_index": 5.830425531914894,
+              "n_tokens": 375
+            }
+          }
+        },
+        {
           "story_id": "11f269b62393",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/11f269b62393.json",
           "values": {
@@ -17343,6 +17551,19 @@
           }
         },
         {
+          "story_id": "12158b554d41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/12158b554d41.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.60037722028933,
+              "gunning_fog": 8.111701153634867,
+              "smog_index": 8.428315365350997,
+              "automated_readability_index": 6.418114631019961,
+              "n_tokens": 635
+            }
+          }
+        },
+        {
           "story_id": "124c56b206b6",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/124c56b206b6.json",
           "values": {
@@ -17352,6 +17573,71 @@
               "smog_index": 8.07648339933343,
               "automated_readability_index": 5.17762429200755,
               "n_tokens": 227
+            }
+          }
+        },
+        {
+          "story_id": "1387462a13a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1387462a13a3.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.99544401544401,
+              "gunning_fog": 5.502045510556148,
+              "smog_index": 7.534196372845214,
+              "automated_readability_index": 4.454319806128318,
+              "n_tokens": 658
+            }
+          }
+        },
+        {
+          "story_id": "139f03b1690e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/139f03b1690e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 95.68394628879895,
+              "gunning_fog": 3.2824399460188936,
+              "smog_index": 5.2151,
+              "automated_readability_index": 2.54347503373819,
+              "n_tokens": 494
+            }
+          }
+        },
+        {
+          "story_id": "13ebb4ca816b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/13ebb4ca816b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.17600000000002,
+              "gunning_fog": 5.506666666666667,
+              "smog_index": 7.554174236665414,
+              "automated_readability_index": 5.1145,
+              "n_tokens": 242
+            }
+          }
+        },
+        {
+          "story_id": "149afff9b55f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/149afff9b55f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.81813829787234,
+              "gunning_fog": 4.69511426319937,
+              "smog_index": 6.761325535456951,
+              "automated_readability_index": 4.164494680851064,
+              "n_tokens": 431
+            }
+          }
+        },
+        {
+          "story_id": "14beaff7f4d9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/14beaff7f4d9.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 65.48454056695994,
+              "gunning_fog": 7.844770283479962,
+              "smog_index": 8.841846274778883,
+              "automated_readability_index": 6.884148338220921,
+              "n_tokens": 248
             }
           }
         },
@@ -17382,6 +17668,71 @@
           }
         },
         {
+          "story_id": "16e4cbdf92a6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/16e4cbdf92a6.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.03021682257064,
+              "gunning_fog": 7.205955092130772,
+              "smog_index": 8.535188607288152,
+              "automated_readability_index": 4.889991153940262,
+              "n_tokens": 793
+            }
+          }
+        },
+        {
+          "story_id": "174039f3521f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/174039f3521f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.01067720156846,
+              "gunning_fog": 5.784372573876983,
+              "smog_index": 8.037801152988006,
+              "automated_readability_index": 4.5234205017836615,
+              "n_tokens": 952
+            }
+          }
+        },
+        {
+          "story_id": "1784f3890805",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1784f3890805.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.26565674891148,
+              "gunning_fog": 5.737300435413643,
+              "smog_index": 7.468242284971854,
+              "automated_readability_index": 3.8213991291727183,
+              "n_tokens": 265
+            }
+          }
+        },
+        {
+          "story_id": "18132ad68d7b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/18132ad68d7b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 51.0939493949395,
+              "gunning_fog": 11.353575357535753,
+              "smog_index": 11.429527900616531,
+              "automated_readability_index": 10.364992690058479,
+              "n_tokens": 306
+            }
+          }
+        },
+        {
+          "story_id": "1943f7a807d4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1943f7a807d4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.44702984160323,
+              "gunning_fog": 4.643353461100901,
+              "smog_index": 7.116496586553881,
+              "automated_readability_index": 4.453765205215717,
+              "n_tokens": 586
+            }
+          }
+        },
+        {
           "story_id": "1a35e3fa56c0",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1a35e3fa56c0.json",
           "values": {
@@ -17391,6 +17742,45 @@
               "smog_index": 9.725611199111238,
               "automated_readability_index": 7.344933073330445,
               "n_tokens": 989
+            }
+          }
+        },
+        {
+          "story_id": "1a7f46d294cc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1a7f46d294cc.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.07973620418122,
+              "gunning_fog": 4.673569465460273,
+              "smog_index": 6.6644487293756285,
+              "automated_readability_index": 3.1188558811722196,
+              "n_tokens": 687
+            }
+          }
+        },
+        {
+          "story_id": "1ab78aa0f48a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1ab78aa0f48a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.39501034768213,
+              "gunning_fog": 6.953807947019868,
+              "smog_index": 8.278499904357787,
+              "automated_readability_index": 8.024048013245032,
+              "n_tokens": 151
+            }
+          }
+        },
+        {
+          "story_id": "1ae3faff1d41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1ae3faff1d41.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.96852212413718,
+              "gunning_fog": 6.318829579517642,
+              "smog_index": 7.94323683626264,
+              "automated_readability_index": 3.8743054753458175,
+              "n_tokens": 534
             }
           }
         },
@@ -17408,6 +17798,32 @@
           }
         },
         {
+          "story_id": "1bf0b98e0568",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1bf0b98e0568.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.23963680623174,
+              "gunning_fog": 5.195404089581306,
+              "smog_index": 7.010146845296333,
+              "automated_readability_index": 3.1329259980525848,
+              "n_tokens": 474
+            }
+          }
+        },
+        {
+          "story_id": "1cd4ff1decb6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1cd4ff1decb6.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.647765560166,
+              "gunning_fog": 7.11898043864849,
+              "smog_index": 8.418075326091056,
+              "automated_readability_index": 6.613289863663308,
+              "n_tokens": 723
+            }
+          }
+        },
+        {
           "story_id": "1d2cfccff9d8",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1d2cfccff9d8.json",
           "values": {
@@ -17417,6 +17833,19 @@
               "smog_index": 6.322622252153568,
               "automated_readability_index": 5.770292207792206,
               "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "1d45a8554e44",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1d45a8554e44.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 60.432215822647265,
+              "gunning_fog": 11.205737883068899,
+              "smog_index": 11.39389265767863,
+              "automated_readability_index": 9.533761138882856,
+              "n_tokens": 619
             }
           }
         },
@@ -17434,6 +17863,45 @@
           }
         },
         {
+          "story_id": "1eab4def5d15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1eab4def5d15.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.67154160084259,
+              "gunning_fog": 5.447182727751448,
+              "smog_index": 7.168621630094336,
+              "automated_readability_index": 5.525660874144286,
+              "n_tokens": 211
+            }
+          }
+        },
+        {
+          "story_id": "1f9bfd6ba3ed",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/1f9bfd6ba3ed.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.75250533049044,
+              "gunning_fog": 6.967871886766774,
+              "smog_index": 8.305035779550384,
+              "automated_readability_index": 5.842210679127163,
+              "n_tokens": 658
+            }
+          }
+        },
+        {
+          "story_id": "20d4f559eba3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/20d4f559eba3.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 86.52782309582311,
+              "gunning_fog": 6.125630045630046,
+              "smog_index": 7.33818517376401,
+              "automated_readability_index": 5.04116532116532,
+              "n_tokens": 407
+            }
+          }
+        },
+        {
           "story_id": "217b68a1dade",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/217b68a1dade.json",
           "values": {
@@ -17443,6 +17911,19 @@
               "smog_index": 7.168621630094336,
               "automated_readability_index": 4.218056640625001,
               "n_tokens": 1025
+            }
+          }
+        },
+        {
+          "story_id": "239078366f9c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/239078366f9c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.15941691104595,
+              "gunning_fog": 6.658103616813294,
+              "smog_index": 7.675431598112922,
+              "automated_readability_index": 5.952482893450636,
+              "n_tokens": 341
             }
           }
         },
@@ -17469,6 +17950,32 @@
               "smog_index": 7.957251820313856,
               "automated_readability_index": 5.076696428571431,
               "n_tokens": 497
+            }
+          }
+        },
+        {
+          "story_id": "252dadf8288a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/252dadf8288a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.19533536585368,
+              "gunning_fog": 8.631862175764615,
+              "smog_index": 9.606745405546679,
+              "automated_readability_index": 8.032781649245063,
+              "n_tokens": 369
+            }
+          }
+        },
+        {
+          "story_id": "255dccc21a0d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/255dccc21a0d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.3539500215077,
+              "gunning_fog": 5.0458006237229815,
+              "smog_index": 6.85979270889942,
+              "automated_readability_index": 5.720139262286267,
+              "n_tokens": 547
             }
           }
         },
@@ -17512,6 +18019,19 @@
           }
         },
         {
+          "story_id": "2742121c5bc1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2742121c5bc1.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.37964780816787,
+              "gunning_fog": 4.968002997377295,
+              "smog_index": 6.79490614679532,
+              "automated_readability_index": 5.567647058823532,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
           "story_id": "27b2d1fb6b7e",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/27b2d1fb6b7e.json",
           "values": {
@@ -17534,6 +18054,71 @@
               "smog_index": 8.99025400887824,
               "automated_readability_index": 6.013917004048583,
               "n_tokens": 156
+            }
+          }
+        },
+        {
+          "story_id": "283d9efc18af",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/283d9efc18af.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.12955882352942,
+              "gunning_fog": 5.139705882352942,
+              "smog_index": 7.048011613610866,
+              "automated_readability_index": 4.838851102941177,
+              "n_tokens": 320
+            }
+          }
+        },
+        {
+          "story_id": "2891fd051c84",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2891fd051c84.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.75206504702197,
+              "gunning_fog": 4.690177638453501,
+              "smog_index": 6.234304977863048,
+              "automated_readability_index": 3.706630094043888,
+              "n_tokens": 436
+            }
+          }
+        },
+        {
+          "story_id": "290d7303afab",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/290d7303afab.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.11959153092972,
+              "gunning_fog": 7.958354685212299,
+              "smog_index": 9.103633062298677,
+              "automated_readability_index": 5.400915538067348,
+              "n_tokens": 683
+            }
+          }
+        },
+        {
+          "story_id": "29603f156087",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/29603f156087.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.73088287138341,
+              "gunning_fog": 7.178434232920011,
+              "smog_index": 8.344100000000001,
+              "automated_readability_index": 5.632977145635788,
+              "n_tokens": 457
+            }
+          }
+        },
+        {
+          "story_id": "2a675aa1e7a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2a675aa1e7a3.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.09951490356517,
+              "gunning_fog": 6.361982689042889,
+              "smog_index": 7.949061565357697,
+              "automated_readability_index": 4.829342072305252,
+              "n_tokens": 1217
             }
           }
         },
@@ -17564,6 +18149,32 @@
           }
         },
         {
+          "story_id": "2b5c35ada744",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2b5c35ada744.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.66865353037768,
+              "gunning_fog": 4.654844006568144,
+              "smog_index": 6.18269132825596,
+              "automated_readability_index": 4.029885057471265,
+              "n_tokens": 203
+            }
+          }
+        },
+        {
+          "story_id": "2b96b40dc601",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2b96b40dc601.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 62.440465764331236,
+              "gunning_fog": 11.41687898089172,
+              "smog_index": 10.686352973137792,
+              "automated_readability_index": 12.052500000000002,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
           "story_id": "2b976960e6a0",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2b976960e6a0.json",
           "values": {
@@ -17573,6 +18184,19 @@
               "smog_index": 5.946609106918302,
               "automated_readability_index": 3.353421934331024,
               "n_tokens": 363
+            }
+          }
+        },
+        {
+          "story_id": "2b9ee10b8837",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2b9ee10b8837.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.98631631057843,
+              "gunning_fog": 4.639729025534133,
+              "smog_index": 6.444669396205217,
+              "automated_readability_index": 3.4463692027097466,
+              "n_tokens": 808
             }
           }
         },
@@ -17590,6 +18214,19 @@
           }
         },
         {
+          "story_id": "2bf67b100dee",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2bf67b100dee.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.14762382864795,
+              "gunning_fog": 8.341633199464525,
+              "smog_index": 7.793537801064561,
+              "automated_readability_index": 6.8592101740294495,
+              "n_tokens": 165
+            }
+          }
+        },
+        {
           "story_id": "2f11db3c757a",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2f11db3c757a.json",
           "values": {
@@ -17599,6 +18236,19 @@
               "smog_index": 7.966352962830773,
               "automated_readability_index": 6.149265247005403,
               "n_tokens": 483
+            }
+          }
+        },
+        {
+          "story_id": "2fc748256314",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/2fc748256314.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 91.54573543808125,
+              "gunning_fog": 5.396867351933431,
+              "smog_index": 5.033348758259628,
+              "automated_readability_index": 5.603705335291238,
+              "n_tokens": 227
             }
           }
         },
@@ -17629,6 +18279,110 @@
           }
         },
         {
+          "story_id": "3261f5922b2d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3261f5922b2d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 71.19377419354839,
+              "gunning_fog": 8.122396313364055,
+              "smog_index": 9.236282656511921,
+              "automated_readability_index": 7.624205069124422,
+              "n_tokens": 372
+            }
+          }
+        },
+        {
+          "story_id": "328ac9c8f7b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/328ac9c8f7b6.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.84318844506156,
+              "gunning_fog": 6.015076959547556,
+              "smog_index": 7.14085826584325,
+              "automated_readability_index": 4.7792046666779555,
+              "n_tokens": 809
+            }
+          }
+        },
+        {
+          "story_id": "32d377d57aa7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/32d377d57aa7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.95191024818146,
+              "gunning_fog": 8.22285836542576,
+              "smog_index": 9.029198982220553,
+              "automated_readability_index": 5.600652545999143,
+              "n_tokens": 780
+            }
+          }
+        },
+        {
+          "story_id": "32e529eba61c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/32e529eba61c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.59741561181434,
+              "gunning_fog": 6.4481012658227845,
+              "smog_index": 7.793537801064561,
+              "automated_readability_index": 5.285105485232066,
+              "n_tokens": 237
+            }
+          }
+        },
+        {
+          "story_id": "339e10fbe8b7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/339e10fbe8b7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 94.82403225806452,
+              "gunning_fog": 4.833179723502305,
+              "smog_index": 6.5431188927421005,
+              "automated_readability_index": 2.4083294930875567,
+              "n_tokens": 124
+            }
+          }
+        },
+        {
+          "story_id": "33f42447cdef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/33f42447cdef.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.9946516921234,
+              "gunning_fog": 5.4541120095837075,
+              "smog_index": 7.213258583274324,
+              "automated_readability_index": 4.604513327343518,
+              "n_tokens": 371
+            }
+          }
+        },
+        {
+          "story_id": "343f4d69f8e4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/343f4d69f8e4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.23804347826089,
+              "gunning_fog": 6.383392087739914,
+              "smog_index": 7.742558808086732,
+              "automated_readability_index": 4.421357226792011,
+              "n_tokens": 222
+            }
+          }
+        },
+        {
+          "story_id": "347d3065cb99",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/347d3065cb99.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 66.71523225303172,
+              "gunning_fog": 9.60299742335059,
+              "smog_index": 10.301432327559088,
+              "automated_readability_index": 7.874388341252395,
+              "n_tokens": 718
+            }
+          }
+        },
+        {
           "story_id": "35a46bb8591f",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/35a46bb8591f.json",
           "values": {
@@ -17638,6 +18392,19 @@
               "smog_index": 8.344100000000001,
               "automated_readability_index": 6.5626788432267915,
               "n_tokens": 146
+            }
+          }
+        },
+        {
+          "story_id": "3680304083bc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3680304083bc.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.6402880971913,
+              "gunning_fog": 6.13433337239736,
+              "smog_index": 7.638872335909999,
+              "automated_readability_index": 4.18965525997109,
+              "n_tokens": 745
             }
           }
         },
@@ -17668,6 +18435,71 @@
           }
         },
         {
+          "story_id": "37be0d82f37b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/37be0d82f37b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.9725880758808,
+              "gunning_fog": 7.059078590785908,
+              "smog_index": 8.378751543991594,
+              "automated_readability_index": 5.733555555555554,
+              "n_tokens": 410
+            }
+          }
+        },
+        {
+          "story_id": "37d9c3548baf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/37d9c3548baf.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 70.95955872809864,
+              "gunning_fog": 7.973264114211552,
+              "smog_index": 9.02518940039,
+              "automated_readability_index": 5.042587605451004,
+              "n_tokens": 805
+            }
+          }
+        },
+        {
+          "story_id": "382553749eb2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/382553749eb2.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 70.3185090909091,
+              "gunning_fog": 8.27878787878788,
+              "smog_index": 9.496760409515343,
+              "automated_readability_index": 7.814378181818178,
+              "n_tokens": 375
+            }
+          }
+        },
+        {
+          "story_id": "3878c12d9cce",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3878c12d9cce.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.41771693095637,
+              "gunning_fog": 8.615581601497096,
+              "smog_index": 9.56096641915104,
+              "automated_readability_index": 8.004987491381861,
+              "n_tokens": 715
+            }
+          }
+        },
+        {
+          "story_id": "3917f0ff0ce4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3917f0ff0ce4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.19501797268155,
+              "gunning_fog": 6.239272876656055,
+              "smog_index": 7.994249693325123,
+              "automated_readability_index": 5.06665334665335,
+              "n_tokens": 856
+            }
+          }
+        },
+        {
           "story_id": "3959fdd30e3f",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3959fdd30e3f.json",
           "values": {
@@ -17677,6 +18509,32 @@
               "smog_index": 8.776555601660563,
               "automated_readability_index": 7.079861045690063,
               "n_tokens": 386
+            }
+          }
+        },
+        {
+          "story_id": "3b389d0b1754",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3b389d0b1754.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.97941860465119,
+              "gunning_fog": 5.183447974669725,
+              "smog_index": 7.215322853602374,
+              "automated_readability_index": 5.415037667867672,
+              "n_tokens": 427
+            }
+          }
+        },
+        {
+          "story_id": "3c6213064ef2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3c6213064ef2.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.73241984732827,
+              "gunning_fog": 4.979018538713196,
+              "smog_index": 6.742157984588678,
+              "automated_readability_index": 4.460643402399128,
+              "n_tokens": 260
             }
           }
         },
@@ -17733,6 +18591,19 @@
           }
         },
         {
+          "story_id": "3f19f1d12308",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3f19f1d12308.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.18222610820835,
+              "gunning_fog": 5.538547109388169,
+              "smog_index": 8.027739517013583,
+              "automated_readability_index": 4.553212540030341,
+              "n_tokens": 699
+            }
+          }
+        },
+        {
           "story_id": "3f5ff696ade4",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3f5ff696ade4.json",
           "values": {
@@ -17742,6 +18613,71 @@
               "smog_index": 7.83500028581142,
               "automated_readability_index": 5.488235800344235,
               "n_tokens": 498
+            }
+          }
+        },
+        {
+          "story_id": "3f8a10be48dc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/3f8a10be48dc.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.51558236658936,
+              "gunning_fog": 8.870029830957906,
+              "smog_index": 9.678323770799102,
+              "automated_readability_index": 7.4302171030825335,
+              "n_tokens": 862
+            }
+          }
+        },
+        {
+          "story_id": "401ddda75ee2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/401ddda75ee2.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.3982083682886,
+              "gunning_fog": 7.178537472035794,
+              "smog_index": 8.327777581246021,
+              "automated_readability_index": 6.802858640939597,
+              "n_tokens": 451
+            }
+          }
+        },
+        {
+          "story_id": "405a48499755",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/405a48499755.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.37535112359551,
+              "gunning_fog": 7.559604066345639,
+              "smog_index": 8.841846274778883,
+              "automated_readability_index": 5.758868378812199,
+              "n_tokens": 534
+            }
+          }
+        },
+        {
+          "story_id": "40647a4a150c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/40647a4a150c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.81906015960713,
+              "gunning_fog": 5.427722529158993,
+              "smog_index": 7.3011,
+              "automated_readability_index": 4.242608962553714,
+              "n_tokens": 362
+            }
+          }
+        },
+        {
+          "story_id": "408d5f123b95",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/408d5f123b95.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 70.15920662768033,
+              "gunning_fog": 8.454771496642842,
+              "smog_index": 9.414487439383343,
+              "automated_readability_index": 6.5525487329434675,
+              "n_tokens": 971
             }
           }
         },
@@ -17772,6 +18708,19 @@
           }
         },
         {
+          "story_id": "411a05985651",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/411a05985651.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.77049379384782,
+              "gunning_fog": 7.331246627091204,
+              "smog_index": 8.124751697461797,
+              "automated_readability_index": 5.074883971937396,
+              "n_tokens": 218
+            }
+          }
+        },
+        {
           "story_id": "416a617df7cc",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/416a617df7cc.json",
           "values": {
@@ -17798,6 +18747,19 @@
           }
         },
         {
+          "story_id": "43ed11443789",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/43ed11443789.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.79877848101269,
+              "gunning_fog": 3.7675949367088606,
+              "smog_index": 5.683917801722854,
+              "automated_readability_index": 2.862430379746833,
+              "n_tokens": 395
+            }
+          }
+        },
+        {
           "story_id": "445f3f510f7d",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/445f3f510f7d.json",
           "values": {
@@ -17807,6 +18769,19 @@
               "smog_index": 7.497074112349322,
               "automated_readability_index": 4.046458841659174,
               "n_tokens": 1205
+            }
+          }
+        },
+        {
+          "story_id": "450288c3f122",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/450288c3f122.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 91.72596784565918,
+              "gunning_fog": 3.8115204409738177,
+              "smog_index": 5.060360728125542,
+              "automated_readability_index": 3.321892512632065,
+              "n_tokens": 311
             }
           }
         },
@@ -17824,6 +18799,32 @@
           }
         },
         {
+          "story_id": "458316068feb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/458316068feb.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.59204545454548,
+              "gunning_fog": 4.857327372081471,
+              "smog_index": 7.168621630094336,
+              "automated_readability_index": 4.966467958271238,
+              "n_tokens": 184
+            }
+          }
+        },
+        {
+          "story_id": "4944e9db6d15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4944e9db6d15.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 97.55445821089512,
+              "gunning_fog": 3.9625791139240505,
+              "smog_index": 5.148860815047168,
+              "automated_readability_index": 2.7694083408679937,
+              "n_tokens": 553
+            }
+          }
+        },
+        {
           "story_id": "49c806f98ee5",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/49c806f98ee5.json",
           "values": {
@@ -17833,6 +18834,19 @@
               "smog_index": 6.8360192770164,
               "automated_readability_index": 3.675100734030927,
               "n_tokens": 337
+            }
+          }
+        },
+        {
+          "story_id": "4a4dba97b84c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4a4dba97b84c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.48318425945054,
+              "gunning_fog": 6.613179095228259,
+              "smog_index": 7.987972078202968,
+              "automated_readability_index": 6.057129208841147,
+              "n_tokens": 412
             }
           }
         },
@@ -17889,6 +18903,58 @@
           }
         },
         {
+          "story_id": "4ce6d63391bb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4ce6d63391bb.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.77048690127873,
+              "gunning_fog": 6.06502492414391,
+              "smog_index": 7.7569534103296744,
+              "automated_readability_index": 4.649122507585606,
+              "n_tokens": 771
+            }
+          }
+        },
+        {
+          "story_id": "4d11633d24db",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4d11633d24db.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.87153964123061,
+              "gunning_fog": 4.837549958174552,
+              "smog_index": 6.892418011121329,
+              "automated_readability_index": 0.9269620782600612,
+              "n_tokens": 406
+            }
+          }
+        },
+        {
+          "story_id": "4d4453d2a6ce",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4d4453d2a6ce.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.29509072580647,
+              "gunning_fog": 4.391129032258065,
+              "smog_index": 6.6274283507984215,
+              "automated_readability_index": 3.6819435483870997,
+              "n_tokens": 155
+            }
+          }
+        },
+        {
+          "story_id": "4d5229c7b9ba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4d5229c7b9ba.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.70926433499882,
+              "gunning_fog": 5.778520104687129,
+              "smog_index": 7.635375032292933,
+              "automated_readability_index": 4.868160837497026,
+              "n_tokens": 467
+            }
+          }
+        },
+        {
           "story_id": "4d755d208d7a",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4d755d208d7a.json",
           "values": {
@@ -17898,6 +18964,32 @@
               "smog_index": 7.52496550665868,
               "automated_readability_index": 5.572770549970432,
               "n_tokens": 801
+            }
+          }
+        },
+        {
+          "story_id": "4d8006522ec9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4d8006522ec9.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 73.24408864954435,
+              "gunning_fog": 7.284838442419221,
+              "smog_index": 8.841846274778883,
+              "automated_readability_index": 6.827174813587405,
+              "n_tokens": 142
+            }
+          }
+        },
+        {
+          "story_id": "4db17e254c77",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/4db17e254c77.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.77947619047622,
+              "gunning_fog": 6.859319727891156,
+              "smog_index": 7.908726449838941,
+              "automated_readability_index": 5.685552721088435,
+              "n_tokens": 392
             }
           }
         },
@@ -17915,6 +19007,19 @@
           }
         },
         {
+          "story_id": "50a9d52c18dd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/50a9d52c18dd.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.20093750000001,
+              "gunning_fog": 8.282142857142857,
+              "smog_index": 9.236282656511921,
+              "automated_readability_index": 6.9122098214285685,
+              "n_tokens": 641
+            }
+          }
+        },
+        {
           "story_id": "50df1dae78d3",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/50df1dae78d3.json",
           "values": {
@@ -17924,6 +19029,19 @@
               "smog_index": 7.717688229018144,
               "automated_readability_index": 5.728451612903228,
               "n_tokens": 360
+            }
+          }
+        },
+        {
+          "story_id": "50df28d4343a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/50df28d4343a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.75655959572492,
+              "gunning_fog": 4.031644981412639,
+              "smog_index": 6.2417604627311984,
+              "automated_readability_index": 3.8368052973977704,
+              "n_tokens": 539
             }
           }
         },
@@ -17967,6 +19085,19 @@
           }
         },
         {
+          "story_id": "51c99bba457e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/51c99bba457e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 91.46550264550267,
+              "gunning_fog": 4.576719576719577,
+              "smog_index": 5.5874745759252304,
+              "automated_readability_index": 4.277328042328044,
+              "n_tokens": 280
+            }
+          }
+        },
+        {
           "story_id": "51ddca458381",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/51ddca458381.json",
           "values": {
@@ -17976,6 +19107,19 @@
               "smog_index": 9.00130237685291,
               "automated_readability_index": 6.4162588003379355,
               "n_tokens": 403
+            }
+          }
+        },
+        {
+          "story_id": "52cfe80b8cb4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/52cfe80b8cb4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.83164835164837,
+              "gunning_fog": 6.549400025262094,
+              "smog_index": 7.873277556716777,
+              "automated_readability_index": 5.4121712769988655,
+              "n_tokens": 274
             }
           }
         },
@@ -18006,6 +19150,58 @@
           }
         },
         {
+          "story_id": "53a583029d8a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/53a583029d8a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.8795798726672,
+              "gunning_fog": 6.821796728599043,
+              "smog_index": 8.234138539444011,
+              "automated_readability_index": 5.197319863090627,
+              "n_tokens": 1215
+            }
+          }
+        },
+        {
+          "story_id": "5434c65259f7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5434c65259f7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 67.0530287508262,
+              "gunning_fog": 7.485745758977749,
+              "smog_index": 8.671277953709914,
+              "automated_readability_index": 7.157818902842035,
+              "n_tokens": 267
+            }
+          }
+        },
+        {
+          "story_id": "54b8dbfa7f96",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/54b8dbfa7f96.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.09612380353526,
+              "gunning_fog": 5.289988122685671,
+              "smog_index": 6.788186056548925,
+              "automated_readability_index": 4.758888423111856,
+              "n_tokens": 367
+            }
+          }
+        },
+        {
+          "story_id": "54c8c7ffc36a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/54c8c7ffc36a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.04750184229921,
+              "gunning_fog": 6.587205670772363,
+              "smog_index": 8.006104516180752,
+              "automated_readability_index": 5.355083693020319,
+              "n_tokens": 483
+            }
+          }
+        },
+        {
           "story_id": "5539efe2d356",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5539efe2d356.json",
           "values": {
@@ -18015,6 +19211,19 @@
               "smog_index": 6.456674003684967,
               "automated_readability_index": 5.1392207792207785,
               "n_tokens": 506
+            }
+          }
+        },
+        {
+          "story_id": "55a4bb1e9c41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/55a4bb1e9c41.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.25358640552997,
+              "gunning_fog": 6.551981566820277,
+              "smog_index": 8.548686976883017,
+              "automated_readability_index": 4.20241935483871,
+              "n_tokens": 217
             }
           }
         },
@@ -18045,6 +19254,19 @@
           }
         },
         {
+          "story_id": "57a87aad7f4c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/57a87aad7f4c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.32555523423947,
+              "gunning_fog": 7.567842683632158,
+              "smog_index": 8.99025400887824,
+              "automated_readability_index": 5.537880277617123,
+              "n_tokens": 183
+            }
+          }
+        },
+        {
           "story_id": "57f2bb4b93bc",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/57f2bb4b93bc.json",
           "values": {
@@ -18054,6 +19276,45 @@
               "smog_index": 9.243218698107313,
               "automated_readability_index": 6.355623263199682,
               "n_tokens": 458
+            }
+          }
+        },
+        {
+          "story_id": "5826c7a9a74b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5826c7a9a74b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.36063427800272,
+              "gunning_fog": 6.648081742818585,
+              "smog_index": 8.418075326091056,
+              "automated_readability_index": 6.914029304029306,
+              "n_tokens": 247
+            }
+          }
+        },
+        {
+          "story_id": "5b80df1d5233",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5b80df1d5233.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.1182645034415,
+              "gunning_fog": 3.9317881724961374,
+              "smog_index": 5.724153628219142,
+              "automated_readability_index": 3.0709520297794626,
+              "n_tokens": 454
+            }
+          }
+        },
+        {
+          "story_id": "5c50b7b1f3ba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5c50b7b1f3ba.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.7979532163743,
+              "gunning_fog": 7.116959064327486,
+              "smog_index": 8.212053250817874,
+              "automated_readability_index": 4.9622119883040945,
+              "n_tokens": 760
             }
           }
         },
@@ -18084,6 +19345,32 @@
           }
         },
         {
+          "story_id": "5dfa21cb1f65",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5dfa21cb1f65.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.68705882352943,
+              "gunning_fog": 5.2672268907563025,
+              "smog_index": 7.168621630094336,
+              "automated_readability_index": 6.224621848739492,
+              "n_tokens": 102
+            }
+          }
+        },
+        {
+          "story_id": "5dfb5dbcdd22",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5dfb5dbcdd22.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 91.25971253384299,
+              "gunning_fog": 4.172129319955407,
+              "smog_index": 6.163053881298487,
+              "automated_readability_index": 3.2496026437330805,
+              "n_tokens": 322
+            }
+          }
+        },
+        {
           "story_id": "5dfcb57fa62e",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5dfcb57fa62e.json",
           "values": {
@@ -18110,6 +19397,32 @@
           }
         },
         {
+          "story_id": "5faf131a8732",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5faf131a8732.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.24643015521066,
+              "gunning_fog": 6.098743532889874,
+              "smog_index": 8.00094639256281,
+              "automated_readability_index": 5.221884700665189,
+              "n_tokens": 123
+            }
+          }
+        },
+        {
+          "story_id": "5fd4f575003a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5fd4f575003a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.89612573099414,
+              "gunning_fog": 3.9040935672514623,
+              "smog_index": 6.286939319323684,
+              "automated_readability_index": 2.9956432748538013,
+              "n_tokens": 305
+            }
+          }
+        },
+        {
           "story_id": "5fdbb00acf04",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/5fdbb00acf04.json",
           "values": {
@@ -18119,6 +19432,19 @@
               "smog_index": 7.124472527116186,
               "automated_readability_index": 4.075230179028132,
               "n_tokens": 782
+            }
+          }
+        },
+        {
+          "story_id": "60d1bbd4057f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/60d1bbd4057f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.66924731182796,
+              "gunning_fog": 6.140501792114696,
+              "smog_index": 7.3871296695380915,
+              "automated_readability_index": 3.9103225806451647,
+              "n_tokens": 279
             }
           }
         },
@@ -18136,6 +19462,32 @@
           }
         },
         {
+          "story_id": "617112c0d2ad",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/617112c0d2ad.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.21839461170661,
+              "gunning_fog": 6.58285519125683,
+              "smog_index": 8.110721755262034,
+              "automated_readability_index": 4.854432797393862,
+              "n_tokens": 794
+            }
+          }
+        },
+        {
+          "story_id": "61b9c9b29982",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/61b9c9b29982.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.58977204288811,
+              "gunning_fog": 4.303451579787841,
+              "smog_index": 6.659088076209581,
+              "automated_readability_index": 2.651974449640697,
+              "n_tokens": 796
+            }
+          }
+        },
+        {
           "story_id": "621b40cda612",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/621b40cda612.json",
           "values": {
@@ -18145,6 +19497,71 @@
               "smog_index": 7.404127859558344,
               "automated_readability_index": 3.4268269230769235,
               "n_tokens": 416
+            }
+          }
+        },
+        {
+          "story_id": "621b68e8c518",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/621b68e8c518.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 65.460857605178,
+              "gunning_fog": 8.195654184003699,
+              "smog_index": 9.107695989026187,
+              "automated_readability_index": 6.841849283402681,
+              "n_tokens": 206
+            }
+          }
+        },
+        {
+          "story_id": "6287dc04e849",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6287dc04e849.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.86080562659848,
+              "gunning_fog": 4.696334185848253,
+              "smog_index": 7.048011613610866,
+              "automated_readability_index": 1.8101278772378535,
+              "n_tokens": 140
+            }
+          }
+        },
+        {
+          "story_id": "63597523646a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/63597523646a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.1208817512275,
+              "gunning_fog": 7.963502454991818,
+              "smog_index": 9.079978658526876,
+              "automated_readability_index": 7.043704991816696,
+              "n_tokens": 416
+            }
+          }
+        },
+        {
+          "story_id": "6376f75fd5df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6376f75fd5df.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 101.57670270270272,
+              "gunning_fog": 3.770810810810811,
+              "smog_index": 5.341637118332708,
+              "automated_readability_index": 2.0010810810810824,
+              "n_tokens": 148
+            }
+          }
+        },
+        {
+          "story_id": "642c0dca2443",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/642c0dca2443.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.40157142857146,
+              "gunning_fog": 5.484021164021165,
+              "smog_index": 7.33818517376401,
+              "automated_readability_index": 4.442301587301586,
+              "n_tokens": 378
             }
           }
         },
@@ -18175,6 +19592,45 @@
           }
         },
         {
+          "story_id": "652d6ff08e3e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/652d6ff08e3e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.6238439834025,
+              "gunning_fog": 8.005377593360995,
+              "smog_index": 9.174902378510234,
+              "automated_readability_index": 6.295062240663899,
+              "n_tokens": 241
+            }
+          }
+        },
+        {
+          "story_id": "65b1a7646498",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/65b1a7646498.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.73972477064223,
+              "gunning_fog": 7.265114388572755,
+              "smog_index": 8.490365357966542,
+              "automated_readability_index": 5.93579171989316,
+              "n_tokens": 1267
+            }
+          }
+        },
+        {
+          "story_id": "65bb089ce23b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/65bb089ce23b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.07639008733169,
+              "gunning_fog": 5.416659128074876,
+              "smog_index": 7.217587316427112,
+              "automated_readability_index": 3.794147733203438,
+              "n_tokens": 701
+            }
+          }
+        },
+        {
           "story_id": "65c57cbbad9f",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/65c57cbbad9f.json",
           "values": {
@@ -18201,6 +19657,32 @@
           }
         },
         {
+          "story_id": "66df8d5780f6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/66df8d5780f6.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.0223181818182,
+              "gunning_fog": 6.57979797979798,
+              "smog_index": 8.150884317080207,
+              "automated_readability_index": 6.124169696969695,
+              "n_tokens": 225
+            }
+          }
+        },
+        {
+          "story_id": "674faeaafcba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/674faeaafcba.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 94.60736445033993,
+              "gunning_fog": 4.260520643342729,
+              "smog_index": 6.449566325927974,
+              "automated_readability_index": 1.605911540374727,
+              "n_tokens": 652
+            }
+          }
+        },
+        {
           "story_id": "67528b1be87f",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/67528b1be87f.json",
           "values": {
@@ -18210,6 +19692,58 @@
               "smog_index": 6.155786915458968,
               "automated_readability_index": 3.8930143540669846,
               "n_tokens": 495
+            }
+          }
+        },
+        {
+          "story_id": "67ad2806f809",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/67ad2806f809.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.65739529002687,
+              "gunning_fog": 7.422240285398181,
+              "smog_index": 8.704169506293173,
+              "automated_readability_index": 4.831825961299646,
+              "n_tokens": 702
+            }
+          }
+        },
+        {
+          "story_id": "680533ca5c15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/680533ca5c15.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.96647558174375,
+              "gunning_fog": 8.378268251273346,
+              "smog_index": 9.285337120503966,
+              "automated_readability_index": 7.358841506042147,
+              "n_tokens": 323
+            }
+          }
+        },
+        {
+          "story_id": "6864dc4a2b1f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6864dc4a2b1f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.33629642985939,
+              "gunning_fog": 6.711019525011591,
+              "smog_index": 8.399286722034276,
+              "automated_readability_index": 5.1222853021482635,
+              "n_tokens": 412
+            }
+          }
+        },
+        {
+          "story_id": "69b5a5c66c89",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/69b5a5c66c89.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.2723160259728,
+              "gunning_fog": 7.731642591634122,
+              "smog_index": 9.027459309771643,
+              "automated_readability_index": 5.437570695901751,
+              "n_tokens": 1203
             }
           }
         },
@@ -18227,6 +19761,19 @@
           }
         },
         {
+          "story_id": "6b284c50318e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6b284c50318e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.60871612903226,
+              "gunning_fog": 4.825806451612904,
+              "smog_index": 7.1029339738359605,
+              "automated_readability_index": 4.13637806451613,
+              "n_tokens": 250
+            }
+          }
+        },
+        {
           "story_id": "6c24ecc8ab80",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6c24ecc8ab80.json",
           "values": {
@@ -18236,6 +19783,32 @@
               "smog_index": 7.288514752622939,
               "automated_readability_index": 4.685126469951662,
               "n_tokens": 835
+            }
+          }
+        },
+        {
+          "story_id": "6ce7b4f27119",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6ce7b4f27119.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.95762125022455,
+              "gunning_fog": 5.678067181605892,
+              "smog_index": 7.669130373188453,
+              "automated_readability_index": 3.8212017244476364,
+              "n_tokens": 290
+            }
+          }
+        },
+        {
+          "story_id": "6d07de9735bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6d07de9735bd.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.17920856009593,
+              "gunning_fog": 4.464495895212619,
+              "smog_index": 6.643151254067906,
+              "automated_readability_index": 4.587023343616188,
+              "n_tokens": 586
             }
           }
         },
@@ -18253,6 +19826,32 @@
           }
         },
         {
+          "story_id": "6e50b593074e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6e50b593074e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.42876686656676,
+              "gunning_fog": 7.718440779610195,
+              "smog_index": 8.987727104682815,
+              "automated_readability_index": 6.281169415292357,
+              "n_tokens": 667
+            }
+          }
+        },
+        {
+          "story_id": "6e5f4b9213b7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6e5f4b9213b7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.15967213114756,
+              "gunning_fog": 3.9775175644028105,
+              "smog_index": 5.543175910156928,
+              "automated_readability_index": 3.716774004683842,
+              "n_tokens": 244
+            }
+          }
+        },
+        {
           "story_id": "6e68217ffe20",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6e68217ffe20.json",
           "values": {
@@ -18262,6 +19861,58 @@
               "smog_index": 8.032893268588372,
               "automated_readability_index": 6.184637023593464,
               "n_tokens": 174
+            }
+          }
+        },
+        {
+          "story_id": "6e7b319e78b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6e7b319e78b0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.67126064908724,
+              "gunning_fog": 9.065334685598378,
+              "smog_index": 9.773937934552698,
+              "automated_readability_index": 7.000224391480728,
+              "n_tokens": 928
+            }
+          }
+        },
+        {
+          "story_id": "6f83a0e89aa3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/6f83a0e89aa3.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 98.3383605442177,
+              "gunning_fog": 3.429659863945578,
+              "smog_index": 6.079149491110277,
+              "automated_readability_index": 1.7340136054421755,
+              "n_tokens": 98
+            }
+          }
+        },
+        {
+          "story_id": "703d409b0e06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/703d409b0e06.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.62117816091954,
+              "gunning_fog": 5.159770114942528,
+              "smog_index": 7.083569544072883,
+              "automated_readability_index": 4.2445779685264675,
+              "n_tokens": 464
+            }
+          }
+        },
+        {
+          "story_id": "71f077b949b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/71f077b949b0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.56017966101695,
+              "gunning_fog": 5.13193220338983,
+              "smog_index": 6.918507183188421,
+              "automated_readability_index": 3.507076271186442,
+              "n_tokens": 236
             }
           }
         },
@@ -18279,6 +19930,58 @@
           }
         },
         {
+          "story_id": "739a731d3dfe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/739a731d3dfe.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 60.53605241605243,
+              "gunning_fog": 8.800036400036399,
+              "smog_index": 9.464145990575183,
+              "automated_readability_index": 7.917604422604423,
+              "n_tokens": 593
+            }
+          }
+        },
+        {
+          "story_id": "73e990d0cfc1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/73e990d0cfc1.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.33190044687191,
+              "gunning_fog": 6.498952785050104,
+              "smog_index": 7.899733729831973,
+              "automated_readability_index": 5.1233993861153735,
+              "n_tokens": 584
+            }
+          }
+        },
+        {
+          "story_id": "744942070ee8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/744942070ee8.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.7241379310345,
+              "gunning_fog": 6.0729064039408875,
+              "smog_index": 7.957251820313856,
+              "automated_readability_index": 5.775615763546796,
+              "n_tokens": 232
+            }
+          }
+        },
+        {
+          "story_id": "74722d1e4005",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/74722d1e4005.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.41949275362322,
+              "gunning_fog": 4.805904455179818,
+              "smog_index": 6.354857612393257,
+              "automated_readability_index": 4.533337359098226,
+              "n_tokens": 648
+            }
+          }
+        },
+        {
           "story_id": "757e32470faa",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/757e32470faa.json",
           "values": {
@@ -18288,6 +19991,19 @@
               "smog_index": 6.709753222527979,
               "automated_readability_index": 5.216362433862436,
               "n_tokens": 324
+            }
+          }
+        },
+        {
+          "story_id": "770bcec50cba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/770bcec50cba.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 57.21222222222224,
+              "gunning_fog": 12.8274231678487,
+              "smog_index": 10.980518767755715,
+              "automated_readability_index": 13.73249172576832,
+              "n_tokens": 236
             }
           }
         },
@@ -18305,6 +20021,84 @@
           }
         },
         {
+          "story_id": "782a148dffef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/782a148dffef.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.52121645796066,
+              "gunning_fog": 5.3645796064400715,
+              "smog_index": 6.490185161304078,
+              "automated_readability_index": 3.667701252236135,
+              "n_tokens": 258
+            }
+          }
+        },
+        {
+          "story_id": "78d5b34b0ed1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/78d5b34b0ed1.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.89157002676185,
+              "gunning_fog": 5.723104371097235,
+              "smog_index": 7.270048000033694,
+              "automated_readability_index": 3.9082883586083845,
+              "n_tokens": 455
+            }
+          }
+        },
+        {
+          "story_id": "78fdfa62896a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/78fdfa62896a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.35941548183257,
+              "gunning_fog": 6.673076055066577,
+              "smog_index": 8.344100000000001,
+              "automated_readability_index": 4.688359286842697,
+              "n_tokens": 422
+            }
+          }
+        },
+        {
+          "story_id": "79fbbc4da4da",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/79fbbc4da4da.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.6356271351879,
+              "gunning_fog": 4.194402652260986,
+              "smog_index": 5.868152189453813,
+              "automated_readability_index": 5.2384498746234485,
+              "n_tokens": 683
+            }
+          }
+        },
+        {
+          "story_id": "7a04b4cd4ab4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7a04b4cd4ab4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.86066666666667,
+              "gunning_fog": 6.2666666666666675,
+              "smog_index": 7.984000788550335,
+              "automated_readability_index": 6.848123620309053,
+              "n_tokens": 150
+            }
+          }
+        },
+        {
+          "story_id": "7a694c6c0c33",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7a694c6c0c33.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.65072863610641,
+              "gunning_fog": 6.662503930076086,
+              "smog_index": 8.701921040984423,
+              "automated_readability_index": 7.469026598754951,
+              "n_tokens": 513
+            }
+          }
+        },
+        {
           "story_id": "7a952da02709",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7a952da02709.json",
           "values": {
@@ -18314,6 +20108,32 @@
               "smog_index": 8.660442795831768,
               "automated_readability_index": 4.908263888888889,
               "n_tokens": 432
+            }
+          }
+        },
+        {
+          "story_id": "7aeac43974f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7aeac43974f0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.21559297912714,
+              "gunning_fog": 6.542705997354955,
+              "smog_index": 7.996032779217251,
+              "automated_readability_index": 5.116172158012766,
+              "n_tokens": 561
+            }
+          }
+        },
+        {
+          "story_id": "7cf66a6a8a54",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7cf66a6a8a54.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.43973891126862,
+              "gunning_fog": 8.459283513926886,
+              "smog_index": 9.832878577273771,
+              "automated_readability_index": 7.744971672303485,
+              "n_tokens": 761
             }
           }
         },
@@ -18331,6 +20151,32 @@
           }
         },
         {
+          "story_id": "7df8063ce299",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7df8063ce299.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 86.16183969898044,
+              "gunning_fog": 5.854830878782975,
+              "smog_index": 6.826614815495782,
+              "automated_readability_index": 4.620011652370934,
+              "n_tokens": 835
+            }
+          }
+        },
+        {
+          "story_id": "7e3bb1fbe6c7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7e3bb1fbe6c7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.57178571428574,
+              "gunning_fog": 5.723809523809525,
+              "smog_index": 7.554174236665414,
+              "automated_readability_index": 4.364571428571427,
+              "n_tokens": 105
+            }
+          }
+        },
+        {
           "story_id": "7f493d41721b",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/7f493d41721b.json",
           "values": {
@@ -18340,6 +20186,19 @@
               "smog_index": 9.69254577184881,
               "automated_readability_index": 7.865109717868336,
               "n_tokens": 318
+            }
+          }
+        },
+        {
+          "story_id": "80564eec97c3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/80564eec97c3.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.66074939836828,
+              "gunning_fog": 6.575817338733344,
+              "smog_index": 8.10692912299908,
+              "automated_readability_index": 6.350294652814462,
+              "n_tokens": 631
             }
           }
         },
@@ -18357,6 +20216,19 @@
           }
         },
         {
+          "story_id": "80e2aea5b144",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/80e2aea5b144.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 57.72454545454548,
+              "gunning_fog": 10.512185686653773,
+              "smog_index": 10.990339182810919,
+              "automated_readability_index": 8.549245647969052,
+              "n_tokens": 517
+            }
+          }
+        },
+        {
           "story_id": "83451a72f9b2",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/83451a72f9b2.json",
           "values": {
@@ -18370,6 +20242,19 @@
           }
         },
         {
+          "story_id": "8363fe693a27",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8363fe693a27.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.37968253968253,
+              "gunning_fog": 4.461183261183261,
+              "smog_index": 6.42735559955562,
+              "automated_readability_index": 4.470959595959595,
+              "n_tokens": 154
+            }
+          }
+        },
+        {
           "story_id": "83a0bd56fe62",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/83a0bd56fe62.json",
           "values": {
@@ -18379,6 +20264,32 @@
               "smog_index": 8.663278654923907,
               "automated_readability_index": 5.6399360910992336,
               "n_tokens": 662
+            }
+          }
+        },
+        {
+          "story_id": "844cd3e38279",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/844cd3e38279.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.45281317628148,
+              "gunning_fog": 8.376936870092129,
+              "smog_index": 9.2995712137729,
+              "automated_readability_index": 6.6755450442094855,
+              "n_tokens": 598
+            }
+          }
+        },
+        {
+          "story_id": "871b1de8bff5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/871b1de8bff5.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.20346423562414,
+              "gunning_fog": 4.450286880020401,
+              "smog_index": 6.453848037991605,
+              "automated_readability_index": 3.7804870585235264,
+              "n_tokens": 506
             }
           }
         },
@@ -18405,6 +20316,19 @@
               "smog_index": 5.921564084588523,
               "automated_readability_index": 2.5811031399266824,
               "n_tokens": 956
+            }
+          }
+        },
+        {
+          "story_id": "87894ff7ef66",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/87894ff7ef66.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 73.32210695058434,
+              "gunning_fog": 8.499750514290715,
+              "smog_index": 9.285337120503966,
+              "automated_readability_index": 6.274131833501116,
+              "n_tokens": 738
             }
           }
         },
@@ -18448,6 +20372,19 @@
           }
         },
         {
+          "story_id": "88d880c22008",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/88d880c22008.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 70.28577091468466,
+              "gunning_fog": 8.641296887942255,
+              "smog_index": 9.412800313480076,
+              "automated_readability_index": 7.188980002366584,
+              "n_tokens": 939
+            }
+          }
+        },
+        {
           "story_id": "894dd579f1f5",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/894dd579f1f5.json",
           "values": {
@@ -18457,6 +20394,19 @@
               "smog_index": 7.168621630094336,
               "automated_readability_index": 3.0715306122448993,
               "n_tokens": 149
+            }
+          }
+        },
+        {
+          "story_id": "8ae07b275774",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8ae07b275774.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.36455508845683,
+              "gunning_fog": 4.887581012436504,
+              "smog_index": 6.42735559955562,
+              "automated_readability_index": 4.6807190401121055,
+              "n_tokens": 346
             }
           }
         },
@@ -18474,6 +20424,32 @@
           }
         },
         {
+          "story_id": "8bf646fdaf26",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8bf646fdaf26.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.80795454545455,
+              "gunning_fog": 6.636363636363638,
+              "smog_index": 8.150884317080207,
+              "automated_readability_index": 4.813818181818181,
+              "n_tokens": 165
+            }
+          }
+        },
+        {
+          "story_id": "8d050c7cac73",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8d050c7cac73.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 93.69542664301906,
+              "gunning_fog": 4.1265937530791215,
+              "smog_index": 6.122218185202222,
+              "automated_readability_index": 2.1699381712484005,
+              "n_tokens": 796
+            }
+          }
+        },
+        {
           "story_id": "8d715efb52cf",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8d715efb52cf.json",
           "values": {
@@ -18487,6 +20463,19 @@
           }
         },
         {
+          "story_id": "8e577ed607da",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8e577ed607da.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.1319144276931,
+              "gunning_fog": 7.866217468205171,
+              "smog_index": 9.370254747372087,
+              "automated_readability_index": 7.350500294786492,
+              "n_tokens": 384
+            }
+          }
+        },
+        {
           "story_id": "8e5a604aeb15",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8e5a604aeb15.json",
           "values": {
@@ -18496,6 +20485,58 @@
               "smog_index": 8.558390810932622,
               "automated_readability_index": 4.931613964346347,
               "n_tokens": 606
+            }
+          }
+        },
+        {
+          "story_id": "8ecb9be52bc8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/8ecb9be52bc8.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.16528891009331,
+              "gunning_fog": 5.226675148430874,
+              "smog_index": 7.1121220415324515,
+              "automated_readability_index": 4.051145462256148,
+              "n_tokens": 657
+            }
+          }
+        },
+        {
+          "story_id": "90a0dffea951",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/90a0dffea951.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.39430358784688,
+              "gunning_fog": 7.524276997659647,
+              "smog_index": 8.871523078500921,
+              "automated_readability_index": 5.2860383233032415,
+              "n_tokens": 1000
+            }
+          }
+        },
+        {
+          "story_id": "913175dabf88",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/913175dabf88.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.9482105263158,
+              "gunning_fog": 6.665263157894737,
+              "smog_index": 7.908726449838941,
+              "automated_readability_index": 6.0434210526315795,
+              "n_tokens": 114
+            }
+          }
+        },
+        {
+          "story_id": "9146b5f3dc22",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9146b5f3dc22.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.80448717948721,
+              "gunning_fog": 5.312820512820513,
+              "smog_index": 7.168621630094336,
+              "automated_readability_index": 3.899064102564104,
+              "n_tokens": 259
             }
           }
         },
@@ -18526,6 +20567,19 @@
           }
         },
         {
+          "story_id": "9298469676d8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9298469676d8.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.87994510683511,
+              "gunning_fog": 5.898618817140834,
+              "smog_index": 7.738981096181358,
+              "automated_readability_index": 3.8204055011214706,
+              "n_tokens": 394
+            }
+          }
+        },
+        {
           "story_id": "942bc2a3c955",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/942bc2a3c955.json",
           "values": {
@@ -18535,6 +20589,19 @@
               "smog_index": 7.567442854861182,
               "automated_readability_index": 4.212593213651605,
               "n_tokens": 821
+            }
+          }
+        },
+        {
+          "story_id": "951626163d2d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/951626163d2d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.41082457983194,
+              "gunning_fog": 6.958403361344537,
+              "smog_index": 7.6454224807358475,
+              "automated_readability_index": 7.974306722689079,
+              "n_tokens": 238
             }
           }
         },
@@ -18552,6 +20619,32 @@
           }
         },
         {
+          "story_id": "966f80dc8f43",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/966f80dc8f43.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.54454721634956,
+              "gunning_fog": 6.872626598207994,
+              "smog_index": 8.491030156203081,
+              "automated_readability_index": 4.733764220275852,
+              "n_tokens": 473
+            }
+          }
+        },
+        {
+          "story_id": "969a7bf566fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/969a7bf566fe.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.0819482758621,
+              "gunning_fog": 7.839408866995075,
+              "smog_index": 8.962978041234663,
+              "automated_readability_index": 5.330116256157638,
+              "n_tokens": 725
+            }
+          }
+        },
+        {
           "story_id": "974992f216f2",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/974992f216f2.json",
           "values": {
@@ -18561,6 +20654,32 @@
               "smog_index": 7.893859768569022,
               "automated_readability_index": 4.01718022731373,
               "n_tokens": 241
+            }
+          }
+        },
+        {
+          "story_id": "9889a2b072bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9889a2b072bd.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.00304644808745,
+              "gunning_fog": 4.9846994535519125,
+              "smog_index": 6.2581,
+              "automated_readability_index": 4.161136612021856,
+              "n_tokens": 305
+            }
+          }
+        },
+        {
+          "story_id": "992793a8ee2c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/992793a8ee2c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 94.26099692869126,
+              "gunning_fog": 4.1519969173579945,
+              "smog_index": 6.189751664451724,
+              "automated_readability_index": 1.9245616301736277,
+              "n_tokens": 817
             }
           }
         },
@@ -18591,6 +20710,45 @@
           }
         },
         {
+          "story_id": "9adc21929b36",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9adc21929b36.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.09948396182133,
+              "gunning_fog": 6.7727867313409496,
+              "smog_index": 8.00094639256281,
+              "automated_readability_index": 4.921164137067752,
+              "n_tokens": 580
+            }
+          }
+        },
+        {
+          "story_id": "9bf0e1ae6aae",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9bf0e1ae6aae.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.97807791648732,
+              "gunning_fog": 6.285320705983643,
+              "smog_index": 8.04050195162591,
+              "automated_readability_index": 5.415413258717177,
+              "n_tokens": 199
+            }
+          }
+        },
+        {
+          "story_id": "9c64d98ac64e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9c64d98ac64e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.28200501831843,
+              "gunning_fog": 5.3570025553400455,
+              "smog_index": 7.291431389088643,
+              "automated_readability_index": 4.615779378713711,
+              "n_tokens": 802
+            }
+          }
+        },
+        {
           "story_id": "9cceb76c27b4",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9cceb76c27b4.json",
           "values": {
@@ -18604,6 +20762,58 @@
           }
         },
         {
+          "story_id": "9d0bc89efe58",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9d0bc89efe58.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.16028846153847,
+              "gunning_fog": 7.182051282051282,
+              "smog_index": 8.982922981607832,
+              "automated_readability_index": 5.835615384615384,
+              "n_tokens": 195
+            }
+          }
+        },
+        {
+          "story_id": "9d60569abd50",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9d60569abd50.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.80427083333333,
+              "gunning_fog": 6.6342592592592595,
+              "smog_index": 8.472884824447931,
+              "automated_readability_index": 6.3736388888888875,
+              "n_tokens": 135
+            }
+          }
+        },
+        {
+          "story_id": "9dc54af2d3dd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9dc54af2d3dd.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.34301280892106,
+              "gunning_fog": 6.001314044605184,
+              "smog_index": 7.615212626762729,
+              "automated_readability_index": 4.726796262808925,
+              "n_tokens": 553
+            }
+          }
+        },
+        {
+          "story_id": "9e31bc5a5177",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9e31bc5a5177.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.92005678644574,
+              "gunning_fog": 5.646546266989388,
+              "smog_index": 7.11905507035037,
+              "automated_readability_index": 4.690110314652763,
+              "n_tokens": 524
+            }
+          }
+        },
+        {
           "story_id": "9efd47b3b31c",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9efd47b3b31c.json",
           "values": {
@@ -18613,6 +20823,19 @@
               "smog_index": 6.91430373521336,
               "automated_readability_index": 4.498559605371337,
               "n_tokens": 445
+            }
+          }
+        },
+        {
+          "story_id": "9fd013d79485",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/9fd013d79485.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.93879117937738,
+              "gunning_fog": 4.191879426783067,
+              "smog_index": 6.093298490706669,
+              "automated_readability_index": 5.4908771207379345,
+              "n_tokens": 467
             }
           }
         },
@@ -18656,6 +20879,19 @@
           }
         },
         {
+          "story_id": "a0ded433efde",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a0ded433efde.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.49573803018478,
+              "gunning_fog": 7.367395264116576,
+              "smog_index": 8.472884824447931,
+              "automated_readability_index": 5.745192557897475,
+              "n_tokens": 854
+            }
+          }
+        },
+        {
           "story_id": "a17c7a99e568",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a17c7a99e568.json",
           "values": {
@@ -18665,6 +20901,19 @@
               "smog_index": 9.188382445141503,
               "automated_readability_index": 7.0676178010471205,
               "n_tokens": 388
+            }
+          }
+        },
+        {
+          "story_id": "a208a606f5d5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a208a606f5d5.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.66765128607894,
+              "gunning_fog": 4.490382878460632,
+              "smog_index": 6.397233912912272,
+              "automated_readability_index": 1.9504981585578633,
+              "n_tokens": 461
             }
           }
         },
@@ -18682,6 +20931,19 @@
           }
         },
         {
+          "story_id": "a2788f77f3fa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a2788f77f3fa.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.53473296500921,
+              "gunning_fog": 5.657563799000264,
+              "smog_index": 7.536579438409214,
+              "automated_readability_index": 5.2845514338332045,
+              "n_tokens": 362
+            }
+          }
+        },
+        {
           "story_id": "a2ff9d8609b9",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a2ff9d8609b9.json",
           "values": {
@@ -18691,6 +20953,19 @@
               "smog_index": 7.699297019823105,
               "automated_readability_index": 4.915114503816795,
               "n_tokens": 262
+            }
+          }
+        },
+        {
+          "story_id": "a313b4f4a449",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a313b4f4a449.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.22544677720562,
+              "gunning_fog": 5.1329522947201625,
+              "smog_index": 6.697824305789354,
+              "automated_readability_index": 3.67148039160206,
+              "n_tokens": 431
             }
           }
         },
@@ -18708,6 +20983,45 @@
           }
         },
         {
+          "story_id": "a33b93988f9d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a33b93988f9d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.73624894395948,
+              "gunning_fog": 7.312306392565475,
+              "smog_index": 8.44432350381641,
+              "automated_readability_index": 4.7469490284426925,
+              "n_tokens": 795
+            }
+          }
+        },
+        {
+          "story_id": "a37a5efe7a4e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a37a5efe7a4e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.99885268346111,
+              "gunning_fog": 7.8204454180357805,
+              "smog_index": 9.339509955726097,
+              "automated_readability_index": 4.147283680175249,
+              "n_tokens": 498
+            }
+          }
+        },
+        {
+          "story_id": "a3a16087c0cb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a3a16087c0cb.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.52555807426599,
+              "gunning_fog": 3.838428324697755,
+              "smog_index": 6.528864054313182,
+              "automated_readability_index": 2.858475820379965,
+              "n_tokens": 387
+            }
+          }
+        },
+        {
           "story_id": "a3bd7739d96a",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a3bd7739d96a.json",
           "values": {
@@ -18717,6 +21031,19 @@
               "smog_index": 6.8360192770164,
               "automated_readability_index": 4.5219190665342595,
               "n_tokens": 424
+            }
+          }
+        },
+        {
+          "story_id": "a3cfa43ccf0d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a3cfa43ccf0d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 86.00358208955225,
+              "gunning_fog": 4.425586353944563,
+              "smog_index": 7.447530270364452,
+              "automated_readability_index": 4.691311300639658,
+              "n_tokens": 134
             }
           }
         },
@@ -18734,6 +21061,19 @@
           }
         },
         {
+          "story_id": "a52f38adae60",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a52f38adae60.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 73.99797572815535,
+              "gunning_fog": 6.450097087378642,
+              "smog_index": 7.554174236665414,
+              "automated_readability_index": 8.32174757281554,
+              "n_tokens": 103
+            }
+          }
+        },
+        {
           "story_id": "a55b425e166e",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a55b425e166e.json",
           "values": {
@@ -18743,6 +21083,58 @@
               "smog_index": 10.398101306919678,
               "automated_readability_index": 8.04203502028614,
               "n_tokens": 223
+            }
+          }
+        },
+        {
+          "story_id": "a5615b8976cd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a5615b8976cd.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.01835799859056,
+              "gunning_fog": 4.782992717876438,
+              "smog_index": 6.7210904114959815,
+              "automated_readability_index": 3.8131853417899926,
+              "n_tokens": 297
+            }
+          }
+        },
+        {
+          "story_id": "a57d436e0bec",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a57d436e0bec.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.98173038892553,
+              "gunning_fog": 5.231377719182597,
+              "smog_index": 6.91430373521336,
+              "automated_readability_index": 3.5134113381674332,
+              "n_tokens": 370
+            }
+          }
+        },
+        {
+          "story_id": "a716e500145a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a716e500145a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 86.30798076923078,
+              "gunning_fog": 4.5837606837606835,
+              "smog_index": 7.492282038375204,
+              "automated_readability_index": 5.062692307692306,
+              "n_tokens": 117
+            }
+          }
+        },
+        {
+          "story_id": "a7340ae3da91",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a7340ae3da91.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.85828947368422,
+              "gunning_fog": 6.6947368421052635,
+              "smog_index": 8.278499904357787,
+              "automated_readability_index": 5.754473684210527,
+              "n_tokens": 152
             }
           }
         },
@@ -18760,6 +21152,19 @@
           }
         },
         {
+          "story_id": "a88642a7f42b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a88642a7f42b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.75320121951222,
+              "gunning_fog": 6.376422764227643,
+              "smog_index": 8.07648339933343,
+              "automated_readability_index": 6.555731707317072,
+              "n_tokens": 123
+            }
+          }
+        },
+        {
           "story_id": "a91642d06e90",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a91642d06e90.json",
           "values": {
@@ -18769,6 +21174,71 @@
               "smog_index": 7.447530270364452,
               "automated_readability_index": 5.638868071818894,
               "n_tokens": 734
+            }
+          }
+        },
+        {
+          "story_id": "a92d4327c29a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a92d4327c29a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.0604225255269,
+              "gunning_fog": 6.587808986832606,
+              "smog_index": 8.062487944422118,
+              "automated_readability_index": 5.533665898855155,
+              "n_tokens": 494
+            }
+          }
+        },
+        {
+          "story_id": "a94947a9fa49",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a94947a9fa49.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.28495104895107,
+              "gunning_fog": 5.809580419580421,
+              "smog_index": 7.439217596111235,
+              "automated_readability_index": 4.096549388111889,
+              "n_tokens": 704
+            }
+          }
+        },
+        {
+          "story_id": "a9c4aa04febf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/a9c4aa04febf.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.98107305936074,
+              "gunning_fog": 6.890541422048272,
+              "smog_index": 8.418075326091056,
+              "automated_readability_index": 5.886532941943898,
+              "n_tokens": 146
+            }
+          }
+        },
+        {
+          "story_id": "aa2a711bc18f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/aa2a711bc18f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.55060980470309,
+              "gunning_fog": 7.596492626544441,
+              "smog_index": 8.384062270229773,
+              "automated_readability_index": 7.371108011159826,
+              "n_tokens": 193
+            }
+          }
+        },
+        {
+          "story_id": "aa44c175e649",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/aa44c175e649.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.17613003095975,
+              "gunning_fog": 3.7631588357627486,
+              "smog_index": 5.799388153651102,
+              "automated_readability_index": 3.329861198678799,
+              "n_tokens": 893
             }
           }
         },
@@ -18786,6 +21256,45 @@
           }
         },
         {
+          "story_id": "acb552eb0d35",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/acb552eb0d35.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 86.43593220338984,
+              "gunning_fog": 4.501372074253431,
+              "smog_index": 6.42735559955562,
+              "automated_readability_index": 5.003777239709446,
+              "n_tokens": 177
+            }
+          }
+        },
+        {
+          "story_id": "ae27d80cbdaa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ae27d80cbdaa.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.11136363636366,
+              "gunning_fog": 6.396905222437137,
+              "smog_index": 7.686295010490155,
+              "automated_readability_index": 6.342620889748552,
+              "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "ae79d276540f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ae79d276540f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.02892409314825,
+              "gunning_fog": 6.843618450515002,
+              "smog_index": 8.296473431620573,
+              "automated_readability_index": 5.341518137035379,
+              "n_tokens": 203
+            }
+          }
+        },
+        {
           "story_id": "b09e33e1b503",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b09e33e1b503.json",
           "values": {
@@ -18799,6 +21308,19 @@
           }
         },
         {
+          "story_id": "b1fc41943cb2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b1fc41943cb2.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.23043785310738,
+              "gunning_fog": 7.436158192090396,
+              "smog_index": 8.841846274778883,
+              "automated_readability_index": 4.9344632768361585,
+              "n_tokens": 354
+            }
+          }
+        },
+        {
           "story_id": "b294eb0e22a6",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b294eb0e22a6.json",
           "values": {
@@ -18808,6 +21330,71 @@
               "smog_index": 7.513576367104586,
               "automated_readability_index": 3.8936575158096574,
               "n_tokens": 744
+            }
+          }
+        },
+        {
+          "story_id": "b378dde2c361",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b378dde2c361.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.18703703703704,
+              "gunning_fog": 5.770848267622462,
+              "smog_index": 7.242747475848599,
+              "automated_readability_index": 5.155253882915172,
+              "n_tokens": 248
+            }
+          }
+        },
+        {
+          "story_id": "b4536b712521",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b4536b712521.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.17399547681872,
+              "gunning_fog": 3.621582036508535,
+              "smog_index": 6.014472592924525,
+              "automated_readability_index": 2.594655645899522,
+              "n_tokens": 759
+            }
+          }
+        },
+        {
+          "story_id": "b4cdcbab97aa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b4cdcbab97aa.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.52578256794754,
+              "gunning_fog": 6.413870665417058,
+              "smog_index": 8.150884317080207,
+              "automated_readability_index": 6.01924554826617,
+              "n_tokens": 194
+            }
+          }
+        },
+        {
+          "story_id": "b4d99e98b990",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b4d99e98b990.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.12676475850964,
+              "gunning_fog": 4.957818672319107,
+              "smog_index": 7.105664193308735,
+              "automated_readability_index": 4.320691230919575,
+              "n_tokens": 748
+            }
+          }
+        },
+        {
+          "story_id": "b4e0f41330af",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b4e0f41330af.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.22045175753986,
+              "gunning_fog": 7.541288439575315,
+              "smog_index": 8.656518465578396,
+              "automated_readability_index": 6.11331035066199,
+              "n_tokens": 503
             }
           }
         },
@@ -18838,6 +21425,45 @@
           }
         },
         {
+          "story_id": "b6c763d8fae5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b6c763d8fae5.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.72643825265644,
+              "gunning_fog": 4.721133412042503,
+              "smog_index": 6.837933513796198,
+              "automated_readability_index": 3.205759622195984,
+              "n_tokens": 873
+            }
+          }
+        },
+        {
+          "story_id": "b7ef507fb2a5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b7ef507fb2a5.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 93.57970149253732,
+              "gunning_fog": 4.350959488272921,
+              "smog_index": 5.6610041747269975,
+              "automated_readability_index": 2.301162046908317,
+              "n_tokens": 536
+            }
+          }
+        },
+        {
+          "story_id": "b8e323415649",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b8e323415649.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.69231031941032,
+              "gunning_fog": 4.238800982800983,
+              "smog_index": 7.248619923486231,
+              "automated_readability_index": 2.278501228501227,
+              "n_tokens": 407
+            }
+          }
+        },
+        {
           "story_id": "b8fada319524",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b8fada319524.json",
           "values": {
@@ -18847,6 +21473,19 @@
               "smog_index": 6.79490614679532,
               "automated_readability_index": 5.261612576064909,
               "n_tokens": 174
+            }
+          }
+        },
+        {
+          "story_id": "b9df0f3bd9e2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/b9df0f3bd9e2.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.16661575064761,
+              "gunning_fog": 7.4207568419867105,
+              "smog_index": 8.384062270229773,
+              "automated_readability_index": 5.770279873859668,
+              "n_tokens": 682
             }
           }
         },
@@ -18864,6 +21503,19 @@
           }
         },
         {
+          "story_id": "ba01f14864a5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ba01f14864a5.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.75291493616368,
+              "gunning_fog": 4.925949853868636,
+              "smog_index": 6.850034144686104,
+              "automated_readability_index": 1.5783256422088918,
+              "n_tokens": 395
+            }
+          }
+        },
+        {
           "story_id": "ba507b03ac73",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ba507b03ac73.json",
           "values": {
@@ -18873,6 +21525,45 @@
               "smog_index": 8.109356740369918,
               "automated_readability_index": 5.274541751527494,
               "n_tokens": 981
+            }
+          }
+        },
+        {
+          "story_id": "ba81549c27ef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ba81549c27ef.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.91017060428129,
+              "gunning_fog": 6.4285727495492155,
+              "smog_index": 7.9007802657071995,
+              "automated_readability_index": 6.058618521429558,
+              "n_tokens": 504
+            }
+          }
+        },
+        {
+          "story_id": "bb3d5ee2dc5d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bb3d5ee2dc5d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.34883415147266,
+              "gunning_fog": 5.961150070126227,
+              "smog_index": 7.665016162671287,
+              "automated_readability_index": 5.625070126227211,
+              "n_tokens": 713
+            }
+          }
+        },
+        {
+          "story_id": "bb6fd8191c91",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bb6fd8191c91.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.01468782287823,
+              "gunning_fog": 6.845225092250923,
+              "smog_index": 8.238735603445708,
+              "automated_readability_index": 5.941033210332101,
+              "n_tokens": 270
             }
           }
         },
@@ -18903,6 +21594,32 @@
           }
         },
         {
+          "story_id": "bc0678c694e5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bc0678c694e5.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.43165667166419,
+              "gunning_fog": 8.008995502248876,
+              "smog_index": 9.43228470229965,
+              "automated_readability_index": 5.362847826086956,
+              "n_tokens": 580
+            }
+          }
+        },
+        {
+          "story_id": "bc7f2a42b1f3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bc7f2a42b1f3.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.4438397129187,
+              "gunning_fog": 6.293169092945129,
+              "smog_index": 6.596605473755783,
+              "automated_readability_index": 5.396964267535374,
+              "n_tokens": 517
+            }
+          }
+        },
+        {
           "story_id": "bc931c973b6c",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bc931c973b6c.json",
           "values": {
@@ -18929,6 +21646,19 @@
           }
         },
         {
+          "story_id": "bd06df51c659",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bd06df51c659.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.68731247409865,
+              "gunning_fog": 7.39461251554082,
+              "smog_index": 8.20500826718156,
+              "automated_readability_index": 7.617438872772482,
+              "n_tokens": 254
+            }
+          }
+        },
+        {
           "story_id": "bd33301057c7",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bd33301057c7.json",
           "values": {
@@ -18938,6 +21668,97 @@
               "smog_index": 6.742157984588678,
               "automated_readability_index": 3.4410644257703105,
               "n_tokens": 119
+            }
+          }
+        },
+        {
+          "story_id": "bd4b02567c41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bd4b02567c41.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.93155475062694,
+              "gunning_fog": 5.553747561994985,
+              "smog_index": 7.622082156629805,
+              "automated_readability_index": 5.785022290331568,
+              "n_tokens": 890
+            }
+          }
+        },
+        {
+          "story_id": "bd5426706524",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bd5426706524.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.48350649350651,
+              "gunning_fog": 8.008658008658008,
+              "smog_index": 9.095868883498916,
+              "automated_readability_index": 5.0087272727272705,
+              "n_tokens": 105
+            }
+          }
+        },
+        {
+          "story_id": "be0b63c6898e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/be0b63c6898e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.6708216623037,
+              "gunning_fog": 3.912120418848167,
+              "smog_index": 6.0560114908039155,
+              "automated_readability_index": 3.0380039267015704,
+              "n_tokens": 573
+            }
+          }
+        },
+        {
+          "story_id": "be3e8d424e61",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/be3e8d424e61.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.6449200799201,
+              "gunning_fog": 5.777422577422578,
+              "smog_index": 7.610546881738771,
+              "automated_readability_index": 5.1987262737262725,
+              "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "be5e1b358d14",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/be5e1b358d14.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.5194404761905,
+              "gunning_fog": 5.684761904761905,
+              "smog_index": 7.7348632917899725,
+              "automated_readability_index": 4.228333333333332,
+              "n_tokens": 189
+            }
+          }
+        },
+        {
+          "story_id": "be7606bc0557",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/be7606bc0557.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.8257843137255,
+              "gunning_fog": 5.037535014005603,
+              "smog_index": 5.916634753146586,
+              "automated_readability_index": 4.3036414565826355,
+              "n_tokens": 238
+            }
+          }
+        },
+        {
+          "story_id": "be8710e2c352",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/be8710e2c352.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.9216165444173,
+              "gunning_fog": 7.018125509372453,
+              "smog_index": 8.447377352677275,
+              "automated_readability_index": 5.936776691116542,
+              "n_tokens": 818
             }
           }
         },
@@ -18968,6 +21789,19 @@
           }
         },
         {
+          "story_id": "bec951d9148a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bec951d9148a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.6112047515288,
+              "gunning_fog": 6.9012159977507554,
+              "smog_index": 8.369477278821654,
+              "automated_readability_index": 6.6163903141913245,
+              "n_tokens": 693
+            }
+          }
+        },
+        {
           "story_id": "bf61bbfd826f",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bf61bbfd826f.json",
           "values": {
@@ -18981,6 +21815,32 @@
           }
         },
         {
+          "story_id": "bfadce67375b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bfadce67375b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.87157608695654,
+              "gunning_fog": 5.945427286356822,
+              "smog_index": 6.879701675869417,
+              "automated_readability_index": 5.309895520989507,
+              "n_tokens": 736
+            }
+          }
+        },
+        {
+          "story_id": "bfafa38e0f68",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/bfafa38e0f68.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 91.80302749551704,
+              "gunning_fog": 4.320450858167535,
+              "smog_index": 5.437398074339621,
+              "automated_readability_index": 4.021776961830756,
+              "n_tokens": 478
+            }
+          }
+        },
+        {
           "story_id": "c077698d8e47",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c077698d8e47.json",
           "values": {
@@ -18990,6 +21850,19 @@
               "smog_index": 11.587645496897025,
               "automated_readability_index": 10.964610850838753,
               "n_tokens": 510
+            }
+          }
+        },
+        {
+          "story_id": "c0c7ffed9e99",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c0c7ffed9e99.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.0092307692308,
+              "gunning_fog": 7.422222222222223,
+              "smog_index": 8.344100000000001,
+              "automated_readability_index": 5.379358974358972,
+              "n_tokens": 234
             }
           }
         },
@@ -19033,6 +21906,19 @@
           }
         },
         {
+          "story_id": "c338214c190c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c338214c190c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 86.52645833333335,
+              "gunning_fog": 4.208928571428571,
+              "smog_index": 7.07126945348624,
+              "automated_readability_index": 4.25996279761905,
+              "n_tokens": 382
+            }
+          }
+        },
+        {
           "story_id": "c3b93edfe64f",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c3b93edfe64f.json",
           "values": {
@@ -19042,6 +21928,32 @@
               "smog_index": 8.594422698925456,
               "automated_readability_index": 5.099578182744999,
               "n_tokens": 665
+            }
+          }
+        },
+        {
+          "story_id": "c479e50fec61",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c479e50fec61.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.29830188679249,
+              "gunning_fog": 6.869116186693148,
+              "smog_index": 8.508773641640916,
+              "automated_readability_index": 5.183174180734856,
+              "n_tokens": 475
+            }
+          }
+        },
+        {
+          "story_id": "c6829c8afcde",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c6829c8afcde.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.4311363636364,
+              "gunning_fog": 8.7987012987013,
+              "smog_index": 9.80015041476705,
+              "automated_readability_index": 6.763831168831167,
+              "n_tokens": 880
             }
           }
         },
@@ -19072,6 +21984,110 @@
           }
         },
         {
+          "story_id": "c78406d39ecc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c78406d39ecc.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.53777278488306,
+              "gunning_fog": 3.7962438068901947,
+              "smog_index": 6.028428527278499,
+              "automated_readability_index": 3.893118446825671,
+              "n_tokens": 526
+            }
+          }
+        },
+        {
+          "story_id": "c7aa275217f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c7aa275217f0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.49981278026907,
+              "gunning_fog": 5.177488789237668,
+              "smog_index": 5.985473137389441,
+              "automated_readability_index": 5.604013452914796,
+              "n_tokens": 223
+            }
+          }
+        },
+        {
+          "story_id": "c7b59870449c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c7b59870449c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 86.14402011593539,
+              "gunning_fog": 4.870037237513917,
+              "smog_index": 6.8360192770164,
+              "automated_readability_index": 4.562207378402242,
+              "n_tokens": 457
+            }
+          }
+        },
+        {
+          "story_id": "c9391910cce7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c9391910cce7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 60.46666666666667,
+              "gunning_fog": 8.939544513457557,
+              "smog_index": 9.725611199111238,
+              "automated_readability_index": 7.62725672877847,
+              "n_tokens": 183
+            }
+          }
+        },
+        {
+          "story_id": "c94fe5edf150",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c94fe5edf150.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.47297430083147,
+              "gunning_fog": 6.169009826152684,
+              "smog_index": 8.045849151850462,
+              "automated_readability_index": 3.0822316704459567,
+              "n_tokens": 196
+            }
+          }
+        },
+        {
+          "story_id": "c9c8ba13c6df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/c9c8ba13c6df.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.8367686129132,
+              "gunning_fog": 7.244362063639172,
+              "smog_index": 8.5409612609427,
+              "automated_readability_index": 5.505440531356193,
+              "n_tokens": 830
+            }
+          }
+        },
+        {
+          "story_id": "ca20edf320f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ca20edf320f0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 70.4447798972854,
+              "gunning_fog": 8.044085758539172,
+              "smog_index": 9.166857395068316,
+              "automated_readability_index": 7.844464216634428,
+              "n_tokens": 1043
+            }
+          }
+        },
+        {
+          "story_id": "cb37efcd8d07",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/cb37efcd8d07.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.95714285714288,
+              "gunning_fog": 4.86984126984127,
+              "smog_index": 6.18269132825596,
+              "automated_readability_index": 2.545476190476194,
+              "n_tokens": 126
+            }
+          }
+        },
+        {
           "story_id": "cb86d2295377",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/cb86d2295377.json",
           "values": {
@@ -19081,6 +22097,32 @@
               "smog_index": 8.726425361277474,
               "automated_readability_index": 6.490138666666667,
               "n_tokens": 626
+            }
+          }
+        },
+        {
+          "story_id": "cbc1c0a3db06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/cbc1c0a3db06.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 91.70704545454547,
+              "gunning_fog": 4.668013468013468,
+              "smog_index": 6.234304977863048,
+              "automated_readability_index": 2.8969381313131315,
+              "n_tokens": 432
+            }
+          }
+        },
+        {
+          "story_id": "cc616bdd979e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/cc616bdd979e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 73.52855298913045,
+              "gunning_fog": 8.486413043478262,
+              "smog_index": 9.271962702966754,
+              "automated_readability_index": 5.722190217391304,
+              "n_tokens": 343
             }
           }
         },
@@ -19111,6 +22153,19 @@
           }
         },
         {
+          "story_id": "cfb1cbb871e4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/cfb1cbb871e4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 95.3153405225447,
+              "gunning_fog": 3.9999710501556054,
+              "smog_index": 5.652569156808907,
+              "automated_readability_index": 2.665809510023884,
+              "n_tokens": 338
+            }
+          }
+        },
+        {
           "story_id": "cfb7390a7f90",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/cfb7390a7f90.json",
           "values": {
@@ -19124,6 +22179,84 @@
           }
         },
         {
+          "story_id": "cfda0529ed13",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/cfda0529ed13.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.8694092384043,
+              "gunning_fog": 7.674899790036267,
+              "smog_index": 9.11188708381993,
+              "automated_readability_index": 7.36258923458675,
+              "n_tokens": 338
+            }
+          }
+        },
+        {
+          "story_id": "d00170a814db",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d00170a814db.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.67000959079286,
+              "gunning_fog": 4.941185942976225,
+              "smog_index": 6.45151896727635,
+              "automated_readability_index": 3.750959079283888,
+              "n_tokens": 621
+            }
+          }
+        },
+        {
+          "story_id": "d06151cbb1b1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d06151cbb1b1.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.5829178442647,
+              "gunning_fog": 6.446194328038203,
+              "smog_index": 7.6015025801251035,
+              "automated_readability_index": 4.655477049020565,
+              "n_tokens": 331
+            }
+          }
+        },
+        {
+          "story_id": "d07f21851911",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d07f21851911.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 96.17467475728158,
+              "gunning_fog": 4.508349514563107,
+              "smog_index": 4.935628992294339,
+              "automated_readability_index": 3.017281553398057,
+              "n_tokens": 103
+            }
+          }
+        },
+        {
+          "story_id": "d101a62f6c96",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d101a62f6c96.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.29695564516132,
+              "gunning_fog": 6.629032258064516,
+              "smog_index": 8.31034560002148,
+              "automated_readability_index": 5.456165322580642,
+              "n_tokens": 630
+            }
+          }
+        },
+        {
+          "story_id": "d1df75bd42fb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d1df75bd42fb.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 82.35585553997197,
+              "gunning_fog": 6.036465638148668,
+              "smog_index": 6.280692351149826,
+              "automated_readability_index": 7.415743338008415,
+              "n_tokens": 310
+            }
+          }
+        },
+        {
           "story_id": "d21496bf75a8",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d21496bf75a8.json",
           "values": {
@@ -19133,6 +22266,45 @@
               "smog_index": 8.78556168762146,
               "automated_readability_index": 5.080423831070888,
               "n_tokens": 520
+            }
+          }
+        },
+        {
+          "story_id": "d26b5220b5aa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d26b5220b5aa.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.57221016676715,
+              "gunning_fog": 7.127747639140046,
+              "smog_index": 8.563005593585519,
+              "automated_readability_index": 6.653680932288527,
+              "n_tokens": 555
+            }
+          }
+        },
+        {
+          "story_id": "d27d8e75fb8d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d27d8e75fb8d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.94894767882721,
+              "gunning_fog": 7.3618670486140365,
+              "smog_index": 8.77259830623968,
+              "automated_readability_index": 7.112319824753563,
+              "n_tokens": 705
+            }
+          }
+        },
+        {
+          "story_id": "d2ef69ea1adb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d2ef69ea1adb.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.73083333333335,
+              "gunning_fog": 5.264550264550265,
+              "smog_index": 6.868970318607317,
+              "automated_readability_index": 3.164706349206348,
+              "n_tokens": 540
             }
           }
         },
@@ -19163,6 +22335,32 @@
           }
         },
         {
+          "story_id": "d43251eef951",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d43251eef951.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.14746855345912,
+              "gunning_fog": 5.608805031446542,
+              "smog_index": 7.3335674157376936,
+              "automated_readability_index": 6.558883647798744,
+              "n_tokens": 212
+            }
+          }
+        },
+        {
+          "story_id": "d46fff34d45d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d46fff34d45d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.2674369497189,
+              "gunning_fog": 6.555897952689086,
+              "smog_index": 7.962735242660632,
+              "automated_readability_index": 4.917357855097066,
+              "n_tokens": 865
+            }
+          }
+        },
+        {
           "story_id": "d504debf4745",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d504debf4745.json",
           "values": {
@@ -19172,6 +22370,84 @@
               "smog_index": 10.380263240014207,
               "automated_readability_index": 9.278829838515303,
               "n_tokens": 462
+            }
+          }
+        },
+        {
+          "story_id": "d54465c8dda4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d54465c8dda4.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.22297786706042,
+              "gunning_fog": 5.54065135296289,
+              "smog_index": 7.217587316427112,
+              "automated_readability_index": 4.4298188477810285,
+              "n_tokens": 860
+            }
+          }
+        },
+        {
+          "story_id": "d5d6c85968cf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d5d6c85968cf.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 92.04925570228093,
+              "gunning_fog": 4.492837134853942,
+              "smog_index": 6.348814437465461,
+              "automated_readability_index": 2.983121248499401,
+              "n_tokens": 735
+            }
+          }
+        },
+        {
+          "story_id": "d626baaee99a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d626baaee99a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 75.36136232359699,
+              "gunning_fog": 6.2673580571053495,
+              "smog_index": 8.353573213984006,
+              "automated_readability_index": 5.600533311453887,
+              "n_tokens": 555
+            }
+          }
+        },
+        {
+          "story_id": "d65f9df325a7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d65f9df325a7.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.33184248704664,
+              "gunning_fog": 6.404062176165803,
+              "smog_index": 7.908726449838941,
+              "automated_readability_index": 5.943393782383421,
+              "n_tokens": 386
+            }
+          }
+        },
+        {
+          "story_id": "d776b2a21b51",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d776b2a21b51.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.82525070507961,
+              "gunning_fog": 7.344378468536771,
+              "smog_index": 8.439189083998496,
+              "automated_readability_index": 5.992641394996209,
+              "n_tokens": 1319
+            }
+          }
+        },
+        {
+          "story_id": "d8bf916a24d2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d8bf916a24d2.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 63.97304199436118,
+              "gunning_fog": 9.805549784834547,
+              "smog_index": 10.276239652853532,
+              "automated_readability_index": 9.092380917050004,
+              "n_tokens": 585
             }
           }
         },
@@ -19189,6 +22465,19 @@
           }
         },
         {
+          "story_id": "d8e4c508716a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d8e4c508716a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.36158562367866,
+              "gunning_fog": 6.737420718816068,
+              "smog_index": 7.877588486780915,
+              "automated_readability_index": 5.727217758985201,
+              "n_tokens": 645
+            }
+          }
+        },
+        {
           "story_id": "d8e51311cc8c",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/d8e51311cc8c.json",
           "values": {
@@ -19198,6 +22487,32 @@
               "smog_index": 6.592961221068698,
               "automated_readability_index": 4.027911215419955,
               "n_tokens": 589
+            }
+          }
+        },
+        {
+          "story_id": "da966641bc0d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/da966641bc0d.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 63.82584415584418,
+              "gunning_fog": 9.248484848484848,
+              "smog_index": 10.504223727775692,
+              "automated_readability_index": 6.682077922077923,
+              "n_tokens": 231
+            }
+          }
+        },
+        {
+          "story_id": "daa1dc9af6fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/daa1dc9af6fe.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.79391202903562,
+              "gunning_fog": 6.911095748358107,
+              "smog_index": 8.00094639256281,
+              "automated_readability_index": 6.4854856550293825,
+              "n_tokens": 263
             }
           }
         },
@@ -19228,6 +22543,19 @@
           }
         },
         {
+          "story_id": "dbf38ec59ca0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/dbf38ec59ca0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 69.978336080571,
+              "gunning_fog": 9.294621458123856,
+              "smog_index": 10.02311069734778,
+              "automated_readability_index": 6.423047620617467,
+              "n_tokens": 1178
+            }
+          }
+        },
+        {
           "story_id": "dc08cc67975b",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/dc08cc67975b.json",
           "values": {
@@ -19237,6 +22565,19 @@
               "smog_index": 6.139981653823899,
               "automated_readability_index": 5.588498817966901,
               "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "dcae3be00a28",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/dcae3be00a28.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 71.5341825095057,
+              "gunning_fog": 7.734050085223548,
+              "smog_index": 9.035553425615536,
+              "automated_readability_index": 8.176726104628298,
+              "n_tokens": 265
             }
           }
         },
@@ -19254,6 +22595,58 @@
           }
         },
         {
+          "story_id": "dddd1a01b6d2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/dddd1a01b6d2.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 73.58487433358722,
+              "gunning_fog": 7.7281543538969295,
+              "smog_index": 8.914623046629139,
+              "automated_readability_index": 4.470766700404855,
+              "n_tokens": 305
+            }
+          }
+        },
+        {
+          "story_id": "de62d297d4b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/de62d297d4b0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.24763670411986,
+              "gunning_fog": 8.342172284644196,
+              "smog_index": 9.558583805096642,
+              "automated_readability_index": 4.375299625468166,
+              "n_tokens": 179
+            }
+          }
+        },
+        {
+          "story_id": "de8b8aa8d537",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/de8b8aa8d537.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.00578512396697,
+              "gunning_fog": 6.428282828282829,
+              "smog_index": 7.945266319442148,
+              "automated_readability_index": 5.002424242424244,
+              "n_tokens": 1090
+            }
+          }
+        },
+        {
+          "story_id": "df39a39cb4a8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/df39a39cb4a8.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.5326769431177,
+              "gunning_fog": 7.762049500651324,
+              "smog_index": 8.841846274778883,
+              "automated_readability_index": 6.707970039079463,
+              "n_tokens": 490
+            }
+          }
+        },
+        {
           "story_id": "df4c872164ec",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/df4c872164ec.json",
           "values": {
@@ -19263,6 +22656,32 @@
               "smog_index": 7.010146845296333,
               "automated_readability_index": 5.301474358974357,
               "n_tokens": 340
+            }
+          }
+        },
+        {
+          "story_id": "e0b6eefdb383",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e0b6eefdb383.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.16514408793822,
+              "gunning_fog": 5.225074272133096,
+              "smog_index": 6.69162321629862,
+              "automated_readability_index": 3.9645513963161036,
+              "n_tokens": 187
+            }
+          }
+        },
+        {
+          "story_id": "e0edbea6764c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e0edbea6764c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.14174242424244,
+              "gunning_fog": 6.333333333333333,
+              "smog_index": 8.07648339933343,
+              "automated_readability_index": 4.947787878787878,
+              "n_tokens": 330
             }
           }
         },
@@ -19280,6 +22699,32 @@
           }
         },
         {
+          "story_id": "e21c3029b44a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e21c3029b44a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.6059156492786,
+              "gunning_fog": 4.747465778764336,
+              "smog_index": 6.79490614679532,
+              "automated_readability_index": 4.1896781354051065,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
+          "story_id": "e22ae0803e7f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e22ae0803e7f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.9695408071749,
+              "gunning_fog": 6.437955156950673,
+              "smog_index": 8.238735603445708,
+              "automated_readability_index": 4.024349775784753,
+              "n_tokens": 223
+            }
+          }
+        },
+        {
           "story_id": "e23eb1978a3e",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e23eb1978a3e.json",
           "values": {
@@ -19289,6 +22734,19 @@
               "smog_index": 8.841846274778883,
               "automated_readability_index": 5.531254372328021,
               "n_tokens": 332
+            }
+          }
+        },
+        {
+          "story_id": "e25b8dcad22f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e25b8dcad22f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 78.69742357805063,
+              "gunning_fog": 6.938060636431972,
+              "smog_index": 8.07648339933343,
+              "automated_readability_index": 5.177901528438987,
+              "n_tokens": 614
             }
           }
         },
@@ -19332,6 +22790,45 @@
           }
         },
         {
+          "story_id": "e3ec0a6caf5e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e3ec0a6caf5e.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.25530823148817,
+              "gunning_fog": 5.293737518971164,
+              "smog_index": 7.245571813617541,
+              "automated_readability_index": 3.8370680565540383,
+              "n_tokens": 968
+            }
+          }
+        },
+        {
+          "story_id": "e423361374dc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e423361374dc.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 64.28692966751919,
+              "gunning_fog": 9.013299232736575,
+              "smog_index": 9.707661475501808,
+              "automated_readability_index": 7.6704828644501255,
+              "n_tokens": 844
+            }
+          }
+        },
+        {
+          "story_id": "e4309cac7abd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e4309cac7abd.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 72.2464593698176,
+              "gunning_fog": 7.955413409144753,
+              "smog_index": 8.976282227363878,
+              "automated_readability_index": 5.5655354181473555,
+              "n_tokens": 537
+            }
+          }
+        },
+        {
           "story_id": "e4730ce8aa00",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e4730ce8aa00.json",
           "values": {
@@ -19341,6 +22838,19 @@
               "smog_index": 7.865858978985526,
               "automated_readability_index": 3.965811688311689,
               "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "e4faa973bd79",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e4faa973bd79.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.76455544455546,
+              "gunning_fog": 5.5068931068931075,
+              "smog_index": 8.00094639256281,
+              "automated_readability_index": 4.134275724275724,
+              "n_tokens": 183
             }
           }
         },
@@ -19358,6 +22868,32 @@
           }
         },
         {
+          "story_id": "e59f6edf09bf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e59f6edf09bf.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.52994970708524,
+              "gunning_fog": 5.1701558527688745,
+              "smog_index": 7.335515281218949,
+              "automated_readability_index": 2.6460893113739345,
+              "n_tokens": 654
+            }
+          }
+        },
+        {
+          "story_id": "e5b22b8f91bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e5b22b8f91bd.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 59.95673771088727,
+              "gunning_fog": 9.986658575069791,
+              "smog_index": 10.557667352396484,
+              "automated_readability_index": 10.193056196140308,
+              "n_tokens": 752
+            }
+          }
+        },
+        {
           "story_id": "e5cbbca935e4",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e5cbbca935e4.json",
           "values": {
@@ -19367,6 +22903,58 @@
               "smog_index": 6.322622252153568,
               "automated_readability_index": 3.262815420560745,
               "n_tokens": 321
+            }
+          }
+        },
+        {
+          "story_id": "e767c8f44b75",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e767c8f44b75.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.53950457317077,
+              "gunning_fog": 5.676626016260163,
+              "smog_index": 8.07648339933343,
+              "automated_readability_index": 5.619115853658535,
+              "n_tokens": 123
+            }
+          }
+        },
+        {
+          "story_id": "e81f2b83c920",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e81f2b83c920.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 70.9071674390078,
+              "gunning_fog": 6.6610603789014595,
+              "smog_index": 8.112205042999317,
+              "automated_readability_index": 7.3001185770750965,
+              "n_tokens": 320
+            }
+          }
+        },
+        {
+          "story_id": "e88aef748c13",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e88aef748c13.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.30236842105265,
+              "gunning_fog": 6.206772745818034,
+              "smog_index": 6.718309156404939,
+              "automated_readability_index": 5.888136474908205,
+              "n_tokens": 516
+            }
+          }
+        },
+        {
+          "story_id": "e89dbc6869f9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/e89dbc6869f9.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.4392219679634,
+              "gunning_fog": 5.3954233409610985,
+              "smog_index": 7.060881637134146,
+              "automated_readability_index": 5.579822654462241,
+              "n_tokens": 184
             }
           }
         },
@@ -19384,6 +22972,19 @@
           }
         },
         {
+          "story_id": "eb65e54766ab",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/eb65e54766ab.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 73.48299536671925,
+              "gunning_fog": 7.621805993690852,
+              "smog_index": 8.660442795831768,
+              "automated_readability_index": 5.914197555205046,
+              "n_tokens": 317
+            }
+          }
+        },
+        {
           "story_id": "eb7fdb0b9298",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/eb7fdb0b9298.json",
           "values": {
@@ -19393,6 +22994,136 @@
               "smog_index": 7.016131500887134,
               "automated_readability_index": 2.5659371565113496,
               "n_tokens": 775
+            }
+          }
+        },
+        {
+          "story_id": "eb8339563482",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/eb8339563482.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.03652027027029,
+              "gunning_fog": 4.9972972972972975,
+              "smog_index": 6.508806274219699,
+              "automated_readability_index": 5.191972972972973,
+              "n_tokens": 185
+            }
+          }
+        },
+        {
+          "story_id": "eba9cc786fd9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/eba9cc786fd9.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 70.6660867999438,
+              "gunning_fog": 8.321277492797414,
+              "smog_index": 9.345792617884783,
+              "automated_readability_index": 6.293025437425335,
+              "n_tokens": 769
+            }
+          }
+        },
+        {
+          "story_id": "ec3cceb9b67b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ec3cceb9b67b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 85.19238571428573,
+              "gunning_fog": 5.191142857142857,
+              "smog_index": 7.248619923486231,
+              "automated_readability_index": 4.034732142857145,
+              "n_tokens": 451
+            }
+          }
+        },
+        {
+          "story_id": "ecb05d884b35",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ecb05d884b35.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 81.2325215331611,
+              "gunning_fog": 6.3589876101504,
+              "smog_index": 7.662118739084242,
+              "automated_readability_index": 4.924074405353473,
+              "n_tokens": 1120
+            }
+          }
+        },
+        {
+          "story_id": "ed1a405a7a47",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ed1a405a7a47.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 68.94543291326912,
+              "gunning_fog": 7.57797874969113,
+              "smog_index": 8.811699646010803,
+              "automated_readability_index": 6.311217568569308,
+              "n_tokens": 845
+            }
+          }
+        },
+        {
+          "story_id": "ed23780bc2f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ed23780bc2f0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 76.16171245421245,
+              "gunning_fog": 9.143589743589743,
+              "smog_index": 9.2995712137729,
+              "automated_readability_index": 6.727234432234429,
+              "n_tokens": 182
+            }
+          }
+        },
+        {
+          "story_id": "ed266091a221",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ed266091a221.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.12587912087916,
+              "gunning_fog": 7.051526251526252,
+              "smog_index": 8.384062270229773,
+              "automated_readability_index": 7.3399633699633675,
+              "n_tokens": 126
+            }
+          }
+        },
+        {
+          "story_id": "ed502a5c6655",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ed502a5c6655.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 90.59666666666666,
+              "gunning_fog": 4.778494623655915,
+              "smog_index": 5.985473137389441,
+              "automated_readability_index": 3.1464247311827975,
+              "n_tokens": 124
+            }
+          }
+        },
+        {
+          "story_id": "ed6cf56e12ff",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ed6cf56e12ff.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 84.29419811320756,
+              "gunning_fog": 5.213836477987421,
+              "smog_index": 7.39114478563013,
+              "automated_readability_index": 3.9682264150943425,
+              "n_tokens": 796
+            }
+          }
+        },
+        {
+          "story_id": "ee6e2bc7ef4b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ee6e2bc7ef4b.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 72.49926590081257,
+              "gunning_fog": 7.984143884508132,
+              "smog_index": 9.336631434155134,
+              "automated_readability_index": 6.422682624184446,
+              "n_tokens": 900
             }
           }
         },
@@ -19449,6 +23180,19 @@
           }
         },
         {
+          "story_id": "f070d11457b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/f070d11457b6.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 87.21697339157,
+              "gunning_fog": 5.40795841260484,
+              "smog_index": 7.316638228829731,
+              "automated_readability_index": 3.9935925399930348,
+              "n_tokens": 557
+            }
+          }
+        },
+        {
           "story_id": "f17cd428af05",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/f17cd428af05.json",
           "values": {
@@ -19458,6 +23202,19 @@
               "smog_index": 8.401726058763845,
               "automated_readability_index": 6.1125768693221545,
               "n_tokens": 216
+            }
+          }
+        },
+        {
+          "story_id": "f1e0aecb0df1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/f1e0aecb0df1.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.2274408036355,
+              "gunning_fog": 4.25483536633979,
+              "smog_index": 6.382479282647008,
+              "automated_readability_index": 4.241877541258074,
+              "n_tokens": 339
             }
           }
         },
@@ -19510,6 +23267,45 @@
               "smog_index": 9.673873057562805,
               "automated_readability_index": 7.166205293276111,
               "n_tokens": 465
+            }
+          }
+        },
+        {
+          "story_id": "f4ecf256de90",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/f4ecf256de90.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 88.25117218960206,
+              "gunning_fog": 4.608238284852985,
+              "smog_index": 6.221006394364997,
+              "automated_readability_index": 3.6080150052867204,
+              "n_tokens": 901
+            }
+          }
+        },
+        {
+          "story_id": "f5122b6e853a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/f5122b6e853a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.60494279661019,
+              "gunning_fog": 7.494557438794728,
+              "smog_index": 8.982922981607832,
+              "automated_readability_index": 5.892471751412426,
+              "n_tokens": 530
+            }
+          }
+        },
+        {
+          "story_id": "f5da0ae6676c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/f5da0ae6676c.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 79.95076679841897,
+              "gunning_fog": 7.109881422924902,
+              "smog_index": 8.04050195162591,
+              "automated_readability_index": 5.049606324110673,
+              "n_tokens": 275
             }
           }
         },
@@ -19579,6 +23375,45 @@
           }
         },
         {
+          "story_id": "f9fa64ac50df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/f9fa64ac50df.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 77.58197299077736,
+              "gunning_fog": 7.395388669301713,
+              "smog_index": 8.666027191798058,
+              "automated_readability_index": 5.699127140974966,
+              "n_tokens": 368
+            }
+          }
+        },
+        {
+          "story_id": "fa5a818c5e69",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/fa5a818c5e69.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 83.39623037390457,
+              "gunning_fog": 6.592391658290035,
+              "smog_index": 8.106197680908142,
+              "automated_readability_index": 4.849996035847266,
+              "n_tokens": 851
+            }
+          }
+        },
+        {
+          "story_id": "fa7cebc187ac",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/fa7cebc187ac.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 80.01063953488375,
+              "gunning_fog": 6.12093023255814,
+              "smog_index": 8.057270187336151,
+              "automated_readability_index": 4.898937790697676,
+              "n_tokens": 400
+            }
+          }
+        },
+        {
           "story_id": "fb3c604bc264",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/fb3c604bc264.json",
           "values": {
@@ -19592,6 +23427,19 @@
           }
         },
         {
+          "story_id": "fb6001bee332",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/fb6001bee332.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 89.0516037274885,
+              "gunning_fog": 5.135529805947229,
+              "smog_index": 6.8360192770164,
+              "automated_readability_index": 3.4074759179114906,
+              "n_tokens": 377
+            }
+          }
+        },
+        {
           "story_id": "fbf2f2b03685",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/fbf2f2b03685.json",
           "values": {
@@ -19601,6 +23449,19 @@
               "smog_index": 7.882392219407189,
               "automated_readability_index": 6.923617895457657,
               "n_tokens": 337
+            }
+          }
+        },
+        {
+          "story_id": "fc4cbd28dd71",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/fc4cbd28dd71.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 95.64636605415863,
+              "gunning_fog": 4.359381044487428,
+              "smog_index": 6.564841395415291,
+              "automated_readability_index": 0.39198198742746726,
+              "n_tokens": 355
             }
           }
         },
@@ -19644,6 +23505,32 @@
           }
         },
         {
+          "story_id": "fe58715575d0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/fe58715575d0.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 73.73028674845031,
+              "gunning_fog": 7.910390567428151,
+              "smog_index": 8.644795401552905,
+              "automated_readability_index": 7.572630153019201,
+              "n_tokens": 782
+            }
+          }
+        },
+        {
+          "story_id": "ff653835071a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ff653835071a.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 91.44072176308542,
+              "gunning_fog": 4.2184022038567495,
+              "smog_index": 6.079149491110277,
+              "automated_readability_index": 3.1949862258953203,
+              "n_tokens": 363
+            }
+          }
+        },
+        {
           "story_id": "ff98cd03f604",
           "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ff98cd03f604.json",
           "values": {
@@ -19653,6 +23540,19 @@
               "smog_index": 7.941651935203636,
               "automated_readability_index": 5.486767180925668,
               "n_tokens": 415
+            }
+          }
+        },
+        {
+          "story_id": "ff9ff8f65c2f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/deepseek-v4.1-flash-1214/ff9ff8f65c2f.json",
+          "values": {
+            "readability": {
+              "flesch_reading_ease": 74.22638487475918,
+              "gunning_fog": 7.587255711533169,
+              "smog_index": 8.738905477910976,
+              "automated_readability_index": 6.207017616295076,
+              "n_tokens": 883
             }
           }
         }
