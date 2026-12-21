@@ -14,11 +14,13 @@ category's `METRICS`.
 
 from stylebench.metrics.base import Metric
 from stylebench.metrics.lexical_richness import METRICS as _LEXICAL_RICHNESS
+from stylebench.metrics.llm_judge import METRICS as _LLM_JUDGE
 from stylebench.metrics.readability import METRICS as _READABILITY
 from stylebench.metrics.syntactic_complexity import METRICS as _SYNTACTIC_COMPLEXITY
 
 _METRIC_CATEGORIES: dict[str, dict[str, type[Metric]]] = {
     "lexical_richness": _LEXICAL_RICHNESS,
+    "llm_judge": _LLM_JUDGE,
     "readability": _READABILITY,
     "syntactic_complexity": _SYNTACTIC_COMPLEXITY,
 }

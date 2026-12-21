@@ -1,0 +1,3038 @@
+{
+  "metrics": [
+    {
+      "name": "moralizing",
+      "description": "LLM-judged moralizing on a 1-5 scale (GLM Flash judge via OpenRouter): 1 = no lesson or judgment, 5 = an explicitly stated moral.",
+      "options": {
+        "judge_model": "~z-ai/glm-flash-latest",
+        "retries": 3,
+        "timeout": 120
+      }
+    }
+  ],
+  "data_root": "/Users/yvespeirsman/Projects/stylebench/writingprompts",
+  "groups": [
+    {
+      "group": "mistral-5-nano",
+      "model": "mistral-5-nano",
+      "text_source": "generated",
+      "n_documents": 300,
+      "aggregate": {
+        "moralizing": {
+          "moralizing": {
+            "mean": 2.42,
+            "median": 2.0,
+            "stdev": 1.0427003789524383
+          },
+          "n_tokens": {
+            "mean": 449.2866666666667,
+            "median": 402.5,
+            "stdev": 239.85975101311976
+          }
+        }
+      },
+      "documents": [
+        {
+          "story_id": "003496c63d82",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/003496c63d82.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 629
+            }
+          }
+        },
+        {
+          "story_id": "003e91b8c6bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/003e91b8c6bd.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 586
+            }
+          }
+        },
+        {
+          "story_id": "006a99616b82",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/006a99616b82.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 242
+            }
+          }
+        },
+        {
+          "story_id": "02ddbfe921e5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/02ddbfe921e5.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 573
+            }
+          }
+        },
+        {
+          "story_id": "0364b9a9e858",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0364b9a9e858.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 751
+            }
+          }
+        },
+        {
+          "story_id": "03c6ff80ddf7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/03c6ff80ddf7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 992
+            }
+          }
+        },
+        {
+          "story_id": "03ccbda5e0ee",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/03ccbda5e0ee.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 576
+            }
+          }
+        },
+        {
+          "story_id": "04382ed5618c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/04382ed5618c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 108
+            }
+          }
+        },
+        {
+          "story_id": "047401a2cece",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/047401a2cece.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 362
+            }
+          }
+        },
+        {
+          "story_id": "0501d17af6cf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0501d17af6cf.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 472
+            }
+          }
+        },
+        {
+          "story_id": "053c26d4534b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/053c26d4534b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 227
+            }
+          }
+        },
+        {
+          "story_id": "0542e9cb4bc3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0542e9cb4bc3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 272
+            }
+          }
+        },
+        {
+          "story_id": "05a5533b82a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/05a5533b82a3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 701
+            }
+          }
+        },
+        {
+          "story_id": "0696fa56944a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0696fa56944a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 696
+            }
+          }
+        },
+        {
+          "story_id": "0845dfb883e5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0845dfb883e5.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 714
+            }
+          }
+        },
+        {
+          "story_id": "0872fc8628f3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0872fc8628f3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 391
+            }
+          }
+        },
+        {
+          "story_id": "09b357d708fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/09b357d708fe.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 356
+            }
+          }
+        },
+        {
+          "story_id": "09b42c183c5f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/09b42c183c5f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 493
+            }
+          }
+        },
+        {
+          "story_id": "09ddbde7f9df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/09ddbde7f9df.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 482
+            }
+          }
+        },
+        {
+          "story_id": "0a10cbb8fd65",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0a10cbb8fd65.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 246
+            }
+          }
+        },
+        {
+          "story_id": "0a160f3c9288",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0a160f3c9288.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 222
+            }
+          }
+        },
+        {
+          "story_id": "0c071d6f3d40",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0c071d6f3d40.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 141
+            }
+          }
+        },
+        {
+          "story_id": "0d634995ad64",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0d634995ad64.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 616
+            }
+          }
+        },
+        {
+          "story_id": "0d6bdf067aac",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0d6bdf067aac.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 404
+            }
+          }
+        },
+        {
+          "story_id": "0f09dcd78db7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/0f09dcd78db7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 856
+            }
+          }
+        },
+        {
+          "story_id": "11f269b62393",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/11f269b62393.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 621
+            }
+          }
+        },
+        {
+          "story_id": "11f9eb21bd42",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/11f9eb21bd42.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 585
+            }
+          }
+        },
+        {
+          "story_id": "124c56b206b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/124c56b206b6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 235
+            }
+          }
+        },
+        {
+          "story_id": "1387462a13a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1387462a13a3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 524
+            }
+          }
+        },
+        {
+          "story_id": "15b9e06aa1d0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/15b9e06aa1d0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 271
+            }
+          }
+        },
+        {
+          "story_id": "16a4104f8a9f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/16a4104f8a9f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 408
+            }
+          }
+        },
+        {
+          "story_id": "18132ad68d7b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/18132ad68d7b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 304
+            }
+          }
+        },
+        {
+          "story_id": "1943f7a807d4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1943f7a807d4.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 572
+            }
+          }
+        },
+        {
+          "story_id": "1a35e3fa56c0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1a35e3fa56c0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 870
+            }
+          }
+        },
+        {
+          "story_id": "1a7f46d294cc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1a7f46d294cc.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 691
+            }
+          }
+        },
+        {
+          "story_id": "1ae3faff1d41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1ae3faff1d41.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 533
+            }
+          }
+        },
+        {
+          "story_id": "1bcd1a3e46e3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1bcd1a3e46e3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 203
+            }
+          }
+        },
+        {
+          "story_id": "1d2cfccff9d8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1d2cfccff9d8.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "1d45a8554e44",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1d45a8554e44.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 708
+            }
+          }
+        },
+        {
+          "story_id": "1e991348b8bc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/1e991348b8bc.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 289
+            }
+          }
+        },
+        {
+          "story_id": "20d4f559eba3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/20d4f559eba3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 407
+            }
+          }
+        },
+        {
+          "story_id": "217b68a1dade",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/217b68a1dade.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 769
+            }
+          }
+        },
+        {
+          "story_id": "239078366f9c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/239078366f9c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 340
+            }
+          }
+        },
+        {
+          "story_id": "23c946598205",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/23c946598205.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 797
+            }
+          }
+        },
+        {
+          "story_id": "2442b0d3c022",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2442b0d3c022.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 496
+            }
+          }
+        },
+        {
+          "story_id": "25ca21462788",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/25ca21462788.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 612
+            }
+          }
+        },
+        {
+          "story_id": "2675976a27b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2675976a27b6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 610
+            }
+          }
+        },
+        {
+          "story_id": "269a40fe875b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/269a40fe875b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 626
+            }
+          }
+        },
+        {
+          "story_id": "27b2d1fb6b7e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/27b2d1fb6b7e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 645
+            }
+          }
+        },
+        {
+          "story_id": "281996e1b59a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/281996e1b59a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 158
+            }
+          }
+        },
+        {
+          "story_id": "29603f156087",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/29603f156087.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 514
+            }
+          }
+        },
+        {
+          "story_id": "2a675aa1e7a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2a675aa1e7a3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 1004
+            }
+          }
+        },
+        {
+          "story_id": "2a9f8e946ba7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2a9f8e946ba7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 128
+            }
+          }
+        },
+        {
+          "story_id": "2b26583f0e32",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2b26583f0e32.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 322
+            }
+          }
+        },
+        {
+          "story_id": "2b5c35ada744",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2b5c35ada744.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 205
+            }
+          }
+        },
+        {
+          "story_id": "2b976960e6a0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2b976960e6a0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 367
+            }
+          }
+        },
+        {
+          "story_id": "2bab4d016d40",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2bab4d016d40.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 855
+            }
+          }
+        },
+        {
+          "story_id": "2f11db3c757a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2f11db3c757a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 483
+            }
+          }
+        },
+        {
+          "story_id": "2fc748256314",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/2fc748256314.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 227
+            }
+          }
+        },
+        {
+          "story_id": "320241baf6c9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/320241baf6c9.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 379
+            }
+          }
+        },
+        {
+          "story_id": "323ff38b9557",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/323ff38b9557.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 280
+            }
+          }
+        },
+        {
+          "story_id": "32d377d57aa7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/32d377d57aa7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 710
+            }
+          }
+        },
+        {
+          "story_id": "32e529eba61c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/32e529eba61c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 246
+            }
+          }
+        },
+        {
+          "story_id": "33f42447cdef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/33f42447cdef.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 370
+            }
+          }
+        },
+        {
+          "story_id": "35a46bb8591f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/35a46bb8591f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 146
+            }
+          }
+        },
+        {
+          "story_id": "371885ed79fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/371885ed79fe.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 184
+            }
+          }
+        },
+        {
+          "story_id": "376293fe9ed4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/376293fe9ed4.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 101
+            }
+          }
+        },
+        {
+          "story_id": "37d9c3548baf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/37d9c3548baf.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 807
+            }
+          }
+        },
+        {
+          "story_id": "382553749eb2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/382553749eb2.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 379
+            }
+          }
+        },
+        {
+          "story_id": "3959fdd30e3f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/3959fdd30e3f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 388
+            }
+          }
+        },
+        {
+          "story_id": "3c6213064ef2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/3c6213064ef2.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 275
+            }
+          }
+        },
+        {
+          "story_id": "3c955dd81871",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/3c955dd81871.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 730
+            }
+          }
+        },
+        {
+          "story_id": "3de6085bcc3d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/3de6085bcc3d.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 150
+            }
+          }
+        },
+        {
+          "story_id": "3debd1ca26d6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/3debd1ca26d6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 655
+            }
+          }
+        },
+        {
+          "story_id": "3e74ee880821",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/3e74ee880821.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 588
+            }
+          }
+        },
+        {
+          "story_id": "3f5ff696ade4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/3f5ff696ade4.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 515
+            }
+          }
+        },
+        {
+          "story_id": "405a48499755",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/405a48499755.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 535
+            }
+          }
+        },
+        {
+          "story_id": "408d5f123b95",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/408d5f123b95.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 1009
+            }
+          }
+        },
+        {
+          "story_id": "40e776f6fe8f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/40e776f6fe8f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 137
+            }
+          }
+        },
+        {
+          "story_id": "40f57c147e62",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/40f57c147e62.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 889
+            }
+          }
+        },
+        {
+          "story_id": "416a617df7cc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/416a617df7cc.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 359
+            }
+          }
+        },
+        {
+          "story_id": "4267948b076b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4267948b076b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 161
+            }
+          }
+        },
+        {
+          "story_id": "445f3f510f7d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/445f3f510f7d.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 856
+            }
+          }
+        },
+        {
+          "story_id": "450a4f4bd6ce",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/450a4f4bd6ce.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 301
+            }
+          }
+        },
+        {
+          "story_id": "49c806f98ee5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/49c806f98ee5.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 339
+            }
+          }
+        },
+        {
+          "story_id": "4a4dba97b84c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4a4dba97b84c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 413
+            }
+          }
+        },
+        {
+          "story_id": "4b1f6ea51ccf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4b1f6ea51ccf.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 364
+            }
+          }
+        },
+        {
+          "story_id": "4c18dadc7488",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4c18dadc7488.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 337
+            }
+          }
+        },
+        {
+          "story_id": "4c21ab2c789c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4c21ab2c789c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 590
+            }
+          }
+        },
+        {
+          "story_id": "4ca70b3aa260",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4ca70b3aa260.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 599
+            }
+          }
+        },
+        {
+          "story_id": "4ce6d63391bb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4ce6d63391bb.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 766
+            }
+          }
+        },
+        {
+          "story_id": "4d5229c7b9ba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4d5229c7b9ba.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 479
+            }
+          }
+        },
+        {
+          "story_id": "4d755d208d7a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/4d755d208d7a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 806
+            }
+          }
+        },
+        {
+          "story_id": "5067910b00de",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5067910b00de.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 117
+            }
+          }
+        },
+        {
+          "story_id": "50df1dae78d3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/50df1dae78d3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 361
+            }
+          }
+        },
+        {
+          "story_id": "5134b85e3b41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5134b85e3b41.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 119
+            }
+          }
+        },
+        {
+          "story_id": "51635d9db387",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/51635d9db387.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 101
+            }
+          }
+        },
+        {
+          "story_id": "517b1c3b0e4e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/517b1c3b0e4e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 250
+            }
+          }
+        },
+        {
+          "story_id": "51ddca458381",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/51ddca458381.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 401
+            }
+          }
+        },
+        {
+          "story_id": "52ec1ac747f7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/52ec1ac747f7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 605
+            }
+          }
+        },
+        {
+          "story_id": "5356b7604f3b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5356b7604f3b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 953
+            }
+          }
+        },
+        {
+          "story_id": "5434c65259f7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5434c65259f7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 267
+            }
+          }
+        },
+        {
+          "story_id": "54b8dbfa7f96",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/54b8dbfa7f96.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 367
+            }
+          }
+        },
+        {
+          "story_id": "54c8c7ffc36a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/54c8c7ffc36a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 445
+            }
+          }
+        },
+        {
+          "story_id": "5539efe2d356",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5539efe2d356.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 528
+            }
+          }
+        },
+        {
+          "story_id": "5657238124c3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5657238124c3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 383
+            }
+          }
+        },
+        {
+          "story_id": "56a35cc274bf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/56a35cc274bf.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 304
+            }
+          }
+        },
+        {
+          "story_id": "57f2bb4b93bc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/57f2bb4b93bc.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 456
+            }
+          }
+        },
+        {
+          "story_id": "5b80df1d5233",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5b80df1d5233.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 449
+            }
+          }
+        },
+        {
+          "story_id": "5d8e85fbc675",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5d8e85fbc675.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 122
+            }
+          }
+        },
+        {
+          "story_id": "5dbbf073db0b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5dbbf073db0b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 194
+            }
+          }
+        },
+        {
+          "story_id": "5dfcb57fa62e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5dfcb57fa62e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 245
+            }
+          }
+        },
+        {
+          "story_id": "5edbb9a3624c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5edbb9a3624c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 321
+            }
+          }
+        },
+        {
+          "story_id": "5fdbb00acf04",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/5fdbb00acf04.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 789
+            }
+          }
+        },
+        {
+          "story_id": "60fb05011f04",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/60fb05011f04.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 488
+            }
+          }
+        },
+        {
+          "story_id": "621b40cda612",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/621b40cda612.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 421
+            }
+          }
+        },
+        {
+          "story_id": "6287dc04e849",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6287dc04e849.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 145
+            }
+          }
+        },
+        {
+          "story_id": "642c0dca2443",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/642c0dca2443.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 379
+            }
+          }
+        },
+        {
+          "story_id": "643bb7f7b89e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/643bb7f7b89e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 118
+            }
+          }
+        },
+        {
+          "story_id": "645683f0b341",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/645683f0b341.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 702
+            }
+          }
+        },
+        {
+          "story_id": "65c57cbbad9f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/65c57cbbad9f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 257
+            }
+          }
+        },
+        {
+          "story_id": "65fda2e9a232",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/65fda2e9a232.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 304
+            }
+          }
+        },
+        {
+          "story_id": "66df8d5780f6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/66df8d5780f6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 226
+            }
+          }
+        },
+        {
+          "story_id": "67528b1be87f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/67528b1be87f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 492
+            }
+          }
+        },
+        {
+          "story_id": "6a9b1afe5f34",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6a9b1afe5f34.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 545
+            }
+          }
+        },
+        {
+          "story_id": "6b284c50318e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6b284c50318e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 247
+            }
+          }
+        },
+        {
+          "story_id": "6c24ecc8ab80",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6c24ecc8ab80.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 857
+            }
+          }
+        },
+        {
+          "story_id": "6ce7b4f27119",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6ce7b4f27119.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 297
+            }
+          }
+        },
+        {
+          "story_id": "6dd03a1da835",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6dd03a1da835.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 207
+            }
+          }
+        },
+        {
+          "story_id": "6e5f4b9213b7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6e5f4b9213b7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 244
+            }
+          }
+        },
+        {
+          "story_id": "6e68217ffe20",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6e68217ffe20.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 195
+            }
+          }
+        },
+        {
+          "story_id": "6f83a0e89aa3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/6f83a0e89aa3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 102
+            }
+          }
+        },
+        {
+          "story_id": "71f077b949b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/71f077b949b0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 241
+            }
+          }
+        },
+        {
+          "story_id": "72beb351337e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/72beb351337e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 247
+            }
+          }
+        },
+        {
+          "story_id": "739a731d3dfe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/739a731d3dfe.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 594
+            }
+          }
+        },
+        {
+          "story_id": "757e32470faa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/757e32470faa.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 313
+            }
+          }
+        },
+        {
+          "story_id": "77f3df6f2bec",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/77f3df6f2bec.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 244
+            }
+          }
+        },
+        {
+          "story_id": "7a694c6c0c33",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/7a694c6c0c33.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 585
+            }
+          }
+        },
+        {
+          "story_id": "7a952da02709",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/7a952da02709.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 430
+            }
+          }
+        },
+        {
+          "story_id": "7aeac43974f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/7aeac43974f0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 433
+            }
+          }
+        },
+        {
+          "story_id": "7cf66a6a8a54",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/7cf66a6a8a54.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 773
+            }
+          }
+        },
+        {
+          "story_id": "7d53d38672b9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/7d53d38672b9.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 373
+            }
+          }
+        },
+        {
+          "story_id": "7df8063ce299",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/7df8063ce299.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 773
+            }
+          }
+        },
+        {
+          "story_id": "7f493d41721b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/7f493d41721b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 316
+            }
+          }
+        },
+        {
+          "story_id": "80c963f543d1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/80c963f543d1.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 192
+            }
+          }
+        },
+        {
+          "story_id": "83451a72f9b2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/83451a72f9b2.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 848
+            }
+          }
+        },
+        {
+          "story_id": "8363fe693a27",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/8363fe693a27.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "83a0bd56fe62",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/83a0bd56fe62.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 579
+            }
+          }
+        },
+        {
+          "story_id": "874a8d71f335",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/874a8d71f335.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 118
+            }
+          }
+        },
+        {
+          "story_id": "8752003f2250",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/8752003f2250.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 939
+            }
+          }
+        },
+        {
+          "story_id": "88099cbed7aa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/88099cbed7aa.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 110
+            }
+          }
+        },
+        {
+          "story_id": "888d685ef5fd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/888d685ef5fd.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 545
+            }
+          }
+        },
+        {
+          "story_id": "88cd4d1f9305",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/88cd4d1f9305.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 283
+            }
+          }
+        },
+        {
+          "story_id": "894dd579f1f5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/894dd579f1f5.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 147
+            }
+          }
+        },
+        {
+          "story_id": "8b283b306cfc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/8b283b306cfc.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 877
+            }
+          }
+        },
+        {
+          "story_id": "8d050c7cac73",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/8d050c7cac73.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 791
+            }
+          }
+        },
+        {
+          "story_id": "8d715efb52cf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/8d715efb52cf.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 462
+            }
+          }
+        },
+        {
+          "story_id": "8e5a604aeb15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/8e5a604aeb15.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 502
+            }
+          }
+        },
+        {
+          "story_id": "928d99c4199a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/928d99c4199a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 248
+            }
+          }
+        },
+        {
+          "story_id": "9295cd4b02be",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/9295cd4b02be.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 541
+            }
+          }
+        },
+        {
+          "story_id": "9298469676d8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/9298469676d8.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 396
+            }
+          }
+        },
+        {
+          "story_id": "942bc2a3c955",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/942bc2a3c955.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 821
+            }
+          }
+        },
+        {
+          "story_id": "95879120bdfe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/95879120bdfe.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 369
+            }
+          }
+        },
+        {
+          "story_id": "974992f216f2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/974992f216f2.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 259
+            }
+          }
+        },
+        {
+          "story_id": "9889a2b072bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/9889a2b072bd.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 306
+            }
+          }
+        },
+        {
+          "story_id": "992793a8ee2c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/992793a8ee2c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 818
+            }
+          }
+        },
+        {
+          "story_id": "99418d9f6835",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/99418d9f6835.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 433
+            }
+          }
+        },
+        {
+          "story_id": "999d55f81fa1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/999d55f81fa1.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 409
+            }
+          }
+        },
+        {
+          "story_id": "9c64d98ac64e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/9c64d98ac64e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 810
+            }
+          }
+        },
+        {
+          "story_id": "9cceb76c27b4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/9cceb76c27b4.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 464
+            }
+          }
+        },
+        {
+          "story_id": "9efd47b3b31c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/9efd47b3b31c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 361
+            }
+          }
+        },
+        {
+          "story_id": "9fd013d79485",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/9fd013d79485.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 19
+            }
+          }
+        },
+        {
+          "story_id": "a08ff1489063",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a08ff1489063.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 404
+            }
+          }
+        },
+        {
+          "story_id": "a0b3d0641239",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a0b3d0641239.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 519
+            }
+          }
+        },
+        {
+          "story_id": "a0ba1160af06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a0ba1160af06.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 211
+            }
+          }
+        },
+        {
+          "story_id": "a17c7a99e568",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a17c7a99e568.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 397
+            }
+          }
+        },
+        {
+          "story_id": "a2737061a606",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a2737061a606.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 614
+            }
+          }
+        },
+        {
+          "story_id": "a2ff9d8609b9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a2ff9d8609b9.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 264
+            }
+          }
+        },
+        {
+          "story_id": "a316659c1d1f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a316659c1d1f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 235
+            }
+          }
+        },
+        {
+          "story_id": "a33b93988f9d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a33b93988f9d.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 616
+            }
+          }
+        },
+        {
+          "story_id": "a37a5efe7a4e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a37a5efe7a4e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 489
+            }
+          }
+        },
+        {
+          "story_id": "a3bd7739d96a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a3bd7739d96a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 352
+            }
+          }
+        },
+        {
+          "story_id": "a455dca3a6ad",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a455dca3a6ad.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 304
+            }
+          }
+        },
+        {
+          "story_id": "a52f38adae60",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a52f38adae60.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 104
+            }
+          }
+        },
+        {
+          "story_id": "a55b425e166e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a55b425e166e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 219
+            }
+          }
+        },
+        {
+          "story_id": "a57d436e0bec",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a57d436e0bec.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 372
+            }
+          }
+        },
+        {
+          "story_id": "a716e500145a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a716e500145a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 116
+            }
+          }
+        },
+        {
+          "story_id": "a7340ae3da91",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a7340ae3da91.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 151
+            }
+          }
+        },
+        {
+          "story_id": "a817002ae0b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a817002ae0b6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 236
+            }
+          }
+        },
+        {
+          "story_id": "a88642a7f42b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a88642a7f42b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 122
+            }
+          }
+        },
+        {
+          "story_id": "a91642d06e90",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/a91642d06e90.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 764
+            }
+          }
+        },
+        {
+          "story_id": "aa2a711bc18f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/aa2a711bc18f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 204
+            }
+          }
+        },
+        {
+          "story_id": "aa44c175e649",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/aa44c175e649.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 894
+            }
+          }
+        },
+        {
+          "story_id": "ab3232edf428",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ab3232edf428.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 842
+            }
+          }
+        },
+        {
+          "story_id": "ae27d80cbdaa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ae27d80cbdaa.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "ae79d276540f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ae79d276540f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 202
+            }
+          }
+        },
+        {
+          "story_id": "b09e33e1b503",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b09e33e1b503.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 467
+            }
+          }
+        },
+        {
+          "story_id": "b294eb0e22a6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b294eb0e22a6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 5.0,
+              "n_tokens": 665
+            }
+          }
+        },
+        {
+          "story_id": "b4d99e98b990",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b4d99e98b990.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 741
+            }
+          }
+        },
+        {
+          "story_id": "b583ee7fd3cb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b583ee7fd3cb.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 326
+            }
+          }
+        },
+        {
+          "story_id": "b63b869142ac",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b63b869142ac.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 135
+            }
+          }
+        },
+        {
+          "story_id": "b6c763d8fae5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b6c763d8fae5.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 867
+            }
+          }
+        },
+        {
+          "story_id": "b7ef507fb2a5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b7ef507fb2a5.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 533
+            }
+          }
+        },
+        {
+          "story_id": "b8fada319524",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b8fada319524.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 198
+            }
+          }
+        },
+        {
+          "story_id": "b9ecffc6ea5f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/b9ecffc6ea5f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 281
+            }
+          }
+        },
+        {
+          "story_id": "ba507b03ac73",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ba507b03ac73.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 700
+            }
+          }
+        },
+        {
+          "story_id": "ba81549c27ef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ba81549c27ef.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 507
+            }
+          }
+        },
+        {
+          "story_id": "bba756a182b3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bba756a182b3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 112
+            }
+          }
+        },
+        {
+          "story_id": "bbbb84eae4f2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bbbb84eae4f2.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 382
+            }
+          }
+        },
+        {
+          "story_id": "bc931c973b6c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bc931c973b6c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 511
+            }
+          }
+        },
+        {
+          "story_id": "bca780116441",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bca780116441.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 414
+            }
+          }
+        },
+        {
+          "story_id": "bd33301057c7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bd33301057c7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 120
+            }
+          }
+        },
+        {
+          "story_id": "be5e1b358d14",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/be5e1b358d14.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 196
+            }
+          }
+        },
+        {
+          "story_id": "be8710e2c352",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/be8710e2c352.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 873
+            }
+          }
+        },
+        {
+          "story_id": "be94b080bee3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/be94b080bee3.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 147
+            }
+          }
+        },
+        {
+          "story_id": "bec56eb716b7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bec56eb716b7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 932
+            }
+          }
+        },
+        {
+          "story_id": "bec951d9148a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bec951d9148a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 694
+            }
+          }
+        },
+        {
+          "story_id": "bf61bbfd826f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/bf61bbfd826f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 699
+            }
+          }
+        },
+        {
+          "story_id": "c077698d8e47",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c077698d8e47.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 454
+            }
+          }
+        },
+        {
+          "story_id": "c0c7ffed9e99",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c0c7ffed9e99.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 190
+            }
+          }
+        },
+        {
+          "story_id": "c1f471b83a3b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c1f471b83a3b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 631
+            }
+          }
+        },
+        {
+          "story_id": "c1f512eef44a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c1f512eef44a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 222
+            }
+          }
+        },
+        {
+          "story_id": "c23c6157d36a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c23c6157d36a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 629
+            }
+          }
+        },
+        {
+          "story_id": "c338214c190c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c338214c190c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 387
+            }
+          }
+        },
+        {
+          "story_id": "c3b93edfe64f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c3b93edfe64f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 639
+            }
+          }
+        },
+        {
+          "story_id": "c6c53427907f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c6c53427907f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 769
+            }
+          }
+        },
+        {
+          "story_id": "c711dc763b67",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c711dc763b67.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 779
+            }
+          }
+        },
+        {
+          "story_id": "c9391910cce7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/c9391910cce7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "cb86d2295377",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/cb86d2295377.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 625
+            }
+          }
+        },
+        {
+          "story_id": "ce2d8ab8f7c1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ce2d8ab8f7c1.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 632
+            }
+          }
+        },
+        {
+          "story_id": "cf32398b3e96",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/cf32398b3e96.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 362
+            }
+          }
+        },
+        {
+          "story_id": "cfb7390a7f90",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/cfb7390a7f90.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 380
+            }
+          }
+        },
+        {
+          "story_id": "d06151cbb1b1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d06151cbb1b1.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 323
+            }
+          }
+        },
+        {
+          "story_id": "d07f21851911",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d07f21851911.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 109
+            }
+          }
+        },
+        {
+          "story_id": "d21496bf75a8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d21496bf75a8.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 576
+            }
+          }
+        },
+        {
+          "story_id": "d27d8e75fb8d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d27d8e75fb8d.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 704
+            }
+          }
+        },
+        {
+          "story_id": "d2ef69ea1adb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d2ef69ea1adb.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 508
+            }
+          }
+        },
+        {
+          "story_id": "d2f9faca26fa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d2f9faca26fa.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 378
+            }
+          }
+        },
+        {
+          "story_id": "d3a69e9f2ef6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d3a69e9f2ef6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 562
+            }
+          }
+        },
+        {
+          "story_id": "d504debf4745",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d504debf4745.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 462
+            }
+          }
+        },
+        {
+          "story_id": "d626baaee99a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d626baaee99a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 552
+            }
+          }
+        },
+        {
+          "story_id": "d776b2a21b51",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d776b2a21b51.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 995
+            }
+          }
+        },
+        {
+          "story_id": "d8bf916a24d2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d8bf916a24d2.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 610
+            }
+          }
+        },
+        {
+          "story_id": "d8d34c79fde6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d8d34c79fde6.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 809
+            }
+          }
+        },
+        {
+          "story_id": "d8e51311cc8c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/d8e51311cc8c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 546
+            }
+          }
+        },
+        {
+          "story_id": "da966641bc0d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/da966641bc0d.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 225
+            }
+          }
+        },
+        {
+          "story_id": "db042a7acf47",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/db042a7acf47.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 613
+            }
+          }
+        },
+        {
+          "story_id": "db39d9cf8c66",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/db39d9cf8c66.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 186
+            }
+          }
+        },
+        {
+          "story_id": "dc08cc67975b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/dc08cc67975b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "dcae3be00a28",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/dcae3be00a28.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 264
+            }
+          }
+        },
+        {
+          "story_id": "dcd673e65eaf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/dcd673e65eaf.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 657
+            }
+          }
+        },
+        {
+          "story_id": "de62d297d4b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/de62d297d4b0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 197
+            }
+          }
+        },
+        {
+          "story_id": "de8b8aa8d537",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/de8b8aa8d537.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 933
+            }
+          }
+        },
+        {
+          "story_id": "df4c872164ec",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/df4c872164ec.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 339
+            }
+          }
+        },
+        {
+          "story_id": "e0b6eefdb383",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e0b6eefdb383.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "e110fa8c2cfe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e110fa8c2cfe.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 372
+            }
+          }
+        },
+        {
+          "story_id": "e21c3029b44a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e21c3029b44a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
+          "story_id": "e23eb1978a3e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e23eb1978a3e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 273
+            }
+          }
+        },
+        {
+          "story_id": "e25b8dcad22f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e25b8dcad22f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 432
+            }
+          }
+        },
+        {
+          "story_id": "e27202f22357",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e27202f22357.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 646
+            }
+          }
+        },
+        {
+          "story_id": "e305236d5860",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e305236d5860.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 214
+            }
+          }
+        },
+        {
+          "story_id": "e339274585d0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e339274585d0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 714
+            }
+          }
+        },
+        {
+          "story_id": "e3ec0a6caf5e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e3ec0a6caf5e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 972
+            }
+          }
+        },
+        {
+          "story_id": "e423361374dc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e423361374dc.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 627
+            }
+          }
+        },
+        {
+          "story_id": "e4309cac7abd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e4309cac7abd.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 537
+            }
+          }
+        },
+        {
+          "story_id": "e4730ce8aa00",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e4730ce8aa00.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
+          "story_id": "e52149245b06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e52149245b06.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 363
+            }
+          }
+        },
+        {
+          "story_id": "e5cbbca935e4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e5cbbca935e4.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 321
+            }
+          }
+        },
+        {
+          "story_id": "e89dbc6869f9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/e89dbc6869f9.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 185
+            }
+          }
+        },
+        {
+          "story_id": "eaf6752600c7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/eaf6752600c7.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 491
+            }
+          }
+        },
+        {
+          "story_id": "eb7fdb0b9298",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/eb7fdb0b9298.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 777
+            }
+          }
+        },
+        {
+          "story_id": "ec3cceb9b67b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ec3cceb9b67b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 453
+            }
+          }
+        },
+        {
+          "story_id": "ecb05d884b35",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ecb05d884b35.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 712
+            }
+          }
+        },
+        {
+          "story_id": "ed502a5c6655",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ed502a5c6655.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 156
+            }
+          }
+        },
+        {
+          "story_id": "ee6e2bc7ef4b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ee6e2bc7ef4b.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 752
+            }
+          }
+        },
+        {
+          "story_id": "ef2972d1be02",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ef2972d1be02.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 516
+            }
+          }
+        },
+        {
+          "story_id": "ef3d43280d9d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ef3d43280d9d.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 253
+            }
+          }
+        },
+        {
+          "story_id": "efff4abb201f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/efff4abb201f.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 348
+            }
+          }
+        },
+        {
+          "story_id": "f04fed7b25c9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f04fed7b25c9.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 174
+            }
+          }
+        },
+        {
+          "story_id": "f17cd428af05",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f17cd428af05.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 212
+            }
+          }
+        },
+        {
+          "story_id": "f1e0aecb0df1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f1e0aecb0df1.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 328
+            }
+          }
+        },
+        {
+          "story_id": "f2034c696401",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f2034c696401.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 961
+            }
+          }
+        },
+        {
+          "story_id": "f239dc475aa0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f239dc475aa0.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 734
+            }
+          }
+        },
+        {
+          "story_id": "f3a74036eb0a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f3a74036eb0a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 217
+            }
+          }
+        },
+        {
+          "story_id": "f4353c533fb9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f4353c533fb9.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 467
+            }
+          }
+        },
+        {
+          "story_id": "f4ecf256de90",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f4ecf256de90.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 897
+            }
+          }
+        },
+        {
+          "story_id": "f5da0ae6676c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f5da0ae6676c.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 262
+            }
+          }
+        },
+        {
+          "story_id": "f7188d56f3df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f7188d56f3df.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 294
+            }
+          }
+        },
+        {
+          "story_id": "f819ccbcfd80",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f819ccbcfd80.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 121
+            }
+          }
+        },
+        {
+          "story_id": "f824f5494cef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f824f5494cef.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 374
+            }
+          }
+        },
+        {
+          "story_id": "f999fab8309e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f999fab8309e.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 187
+            }
+          }
+        },
+        {
+          "story_id": "f9a3889fbd05",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/f9a3889fbd05.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 960
+            }
+          }
+        },
+        {
+          "story_id": "fa5a818c5e69",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/fa5a818c5e69.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 805
+            }
+          }
+        },
+        {
+          "story_id": "fa7cebc187ac",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/fa7cebc187ac.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 5.0,
+              "n_tokens": 397
+            }
+          }
+        },
+        {
+          "story_id": "fb3c604bc264",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/fb3c604bc264.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 600
+            }
+          }
+        },
+        {
+          "story_id": "fbf2f2b03685",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/fbf2f2b03685.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 336
+            }
+          }
+        },
+        {
+          "story_id": "fcc78db1bdbc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/fcc78db1bdbc.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 4.0,
+              "n_tokens": 807
+            }
+          }
+        },
+        {
+          "story_id": "fd2e9d6eb148",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/fd2e9d6eb148.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 3.0,
+              "n_tokens": 525
+            }
+          }
+        },
+        {
+          "story_id": "fd3ce77f452a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/fd3ce77f452a.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 2.0,
+              "n_tokens": 702
+            }
+          }
+        },
+        {
+          "story_id": "ff98cd03f604",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-nano/ff98cd03f604.json",
+          "values": {
+            "moralizing": {
+              "moralizing": 1.0,
+              "n_tokens": 254
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

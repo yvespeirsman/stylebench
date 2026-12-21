@@ -17,6 +17,12 @@ def test_every_registered_metric_is_listed():
 def test_suites_are_listed():
     assert "lexical-richness" in list_suites()
     assert "readability" in list_suites()
+    assert "llm-judge" in list_suites()
+
+
+def test_llm_judge_suite_combines_its_metrics():
+    suite_names = [cls.name for cls in SUITES["llm-judge"]]
+    assert "moralizing" in suite_names
 
 
 def test_get_metric_resolves_names():

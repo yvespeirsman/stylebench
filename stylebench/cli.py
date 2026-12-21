@@ -54,6 +54,7 @@ _COLUMN_ORDER = [
     "gunning_fog",
     "smog_index",
     "automated_readability_index",
+    "moralizing",
     "mattr",
     "mean_sentence_length",
     "passive_clause_rate",
@@ -133,6 +134,14 @@ def parse_args(argv=None) -> argparse.Namespace:
         metavar="N",
         help="Window size for moving-window metrics such as mattr "
         "(default: 100).",
+    )
+    parser.add_argument(
+        "--judge-model",
+        default=None,
+        metavar="MODEL",
+        help="OpenRouter model for the LLM-judged metrics such as "
+        "moralizing (default: STYLEBENCH_JUDGE_MODEL env var or the GLM "
+        "Flash Latest alias ~z-ai/glm-flash-latest).",
     )
     parser.add_argument(
         "--output",
@@ -219,12 +228,13 @@ def metric_options(cls: type[Metric], args: argparse.Namespace) -> dict:
 
     Metrics choose which options they support by declaring the
     corresponding keyword parameters on __init__ (e.g. `language`,
-    `unique`, `window_size`).
+    `unique`, `window_size`, `judge_model`).
     """
     candidates = {
         "language": args.language,
         "unique": args.unique,
         "window_size": args.window_size,
+        "judge_model": args.judge_model,
     }
     accepted = inspect.signature(cls.__init__).parameters
     return {k: v for k, v in candidates.items() if k in accepted}
@@ -318,6 +328,8 @@ def format_value(key: str, value: float) -> str:
         return f"{value:.3f}"
     if key == "mean_sentence_length":
         return f"{value:.1f}"
+    if key == "moralizing":
+        return f"{value:.2f}"
     if key.endswith("_ease") or key in (
         "gunning_fog",
         "smog_index",

@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import generate_report as report  # noqa: E402
+import moralizing_report  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / "site" / "index.html"
@@ -40,77 +41,77 @@ SITE_METRICS = {
         "key": "zipf",
         "json_metric": "mean-word-frequency", "value": "mean_zipf_frequency",
         "label": "Mean word frequency",
-        "desc": "Mean Zipf frequency of the words used — lower = rarer, more sophisticated vocabulary.",
+        "desc": "How common the words are. Lower means rarer, fancier vocabulary.",
         "fmt": "{:.2f}", "sort": "desc", "higher_is": "simpler",
     },
     "wlen": {
         "key": "wlen",
         "json_metric": "mean-word-length", "value": "mean_word_length",
         "label": "Mean word length",
-        "desc": "Average characters per word — higher = longer, often more formal words.",
+        "desc": "Average word length. Longer words often feel more formal.",
         "fmt": "{:.2f}", "sort": "desc",
     },
     "mattr": {
         "key": "mattr",
         "json_metric": "mattr", "value": "mattr",
         "label": "Lexical diversity (MATTR)",
-        "desc": "Moving-average type-token ratio (window 100) — higher = more varied vocabulary.",
+        "desc": "How varied the vocabulary is, from 0 to 1.",
         "fmt": "{:.3f}", "sort": "desc",
     },
     "sentlen": {
         "key": "sentlen",
         "json_metric": "mean-sentence-length", "value": "mean_sentence_length",
         "label": "Mean sentence length",
-        "desc": "Words per sentence — higher = longer, more complex sentences.",
+        "desc": "Average words per sentence.",
         "fmt": "{:.1f}", "sort": "desc",
     },
     "passive": {
         "key": "passive",
         "json_metric": "passive-voice", "value": "passive_clause_rate",
         "label": "Passive voice",
-        "desc": "Share of clauses in the passive voice.",
+        "desc": "How often the passive voice is used.",
         "fmt": "{:.1%}", "sort": "desc",
     },
     "subord": {
         "key": "subord",
         "json_metric": "clause-relations", "value": "subordination_ratio",
         "label": "Subordination ratio",
-        "desc": "Subordinate clauses as a share of all clauses.",
+        "desc": "How often sentences contain nested clauses.",
         "fmt": "{:.1%}", "sort": "desc",
     },
     "coord": {
         "key": "coord",
         "json_metric": "clause-relations", "value": "coordination_ratio",
         "label": "Coordination ratio",
-        "desc": "Clausally coordinated clauses as a share of all clauses.",
+        "desc": "How often clauses are joined with 'and'.",
         "fmt": "{:.1%}", "sort": "desc",
     },
     "flesch": {
         "key": "flesch",
         "json_metric": "readability", "value": "flesch_reading_ease",
         "label": "Flesch Reading Ease",
-        "desc": "Higher = easier to read (plain English is roughly 60–70).",
+        "desc": "How easy the text is to read. Plain English scores about 60 to 70.",
         "fmt": "{:.1f}", "sort": "desc", "higher_is": "simpler",
     },
     "fog": {
         "key": "fog",
         "json_metric": "readability", "value": "gunning_fog",
         "label": "Gunning Fog index",
-        "desc": "U.S. school grade level needed to read the text — higher = harder.",
+        "desc": "The US school grade needed to read the text.",
         "fmt": "{:.1f}", "sort": "desc",
     },
     "smog": {
         "key": "smog",
         "json_metric": "readability", "value": "smog_index",
         "label": "SMOG index",
-        "desc": "U.S. school grade level estimated from polysyllable counts — higher = harder.",
+        "desc": "The school grade needed to read the text, judged from long words.",
         "fmt": "{:.1f}", "sort": "desc",
     },
     "ari": {
         "key": "ari",
         "json_metric": "readability", "value": "automated_readability_index",
         "label": "Automated Readability Index",
-        "desc": "U.S. school grade level from characters per word and words per sentence — higher = harder.",
+        "desc": "The school grade needed to read the text, judged from word and sentence length.",
         "fmt": "{:.1f}", "sort": "desc",
     },
 }
@@ -189,7 +190,7 @@ def leaderboard_html(groups, m) -> str:
 def lb_head():
     return (
         '<div class="lb-head"><span></span><span>model</span>'
-        "<span></span><span>mean ± stdev</span></div>"
+        "<span></span><span>score</span></div>"
     )
 
 
@@ -223,7 +224,7 @@ def metric_card(groups, m) -> str:
         '<div class="metric-grid">'
         f"<div>{leaderboard_html(groups, m)}</div>"
         "<div>"
-        '<p class="fig-title">Distribution of per-document values — tick groups to overlay</p>'
+        '<p class="fig-title">Per-story distribution. Tick groups to overlay.</p>'
         f"{hist_toggles(groups, m)}"
         f'<div class="hist-wrap">{histogram}</div>'
         "</div>"
@@ -371,7 +372,7 @@ def radar_card(groups) -> str:
             else:
                 rel = pos if z > 0 else neg
             versus = "" if group is human else " vs human"
-            tip = f'{group["label"]} — {fam}: {z:+.2f}σ — {rel}{versus} ({breakdown})'
+            tip = f'{group["label"]}: {fam} {z:+.2f}σ, {rel}{versus} ({breakdown})'
             dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="{color}"/>')
             dots.append(
                 f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="transparent">'
@@ -419,8 +420,8 @@ def radar_card(groups) -> str:
 def extras_table(groups) -> str:
     """Small table for the values that do not get their own leaderboard."""
     extras = [
-        ("mean_frequency (raw)", "mean-word-frequency", "mean_frequency", lambda v: f"{v:.2e}"),
-        ("oov rate", "mean-word-frequency", "oov_rate", lambda v: f"{v * 100:.1f}%"),
+        ("average word frequency (raw)", "mean-word-frequency", "mean_frequency", lambda v: f"{v:.2e}"),
+        ("words not in the list", "mean-word-frequency", "oov_rate", lambda v: f"{v * 100:.1f}%"),
     ]
     head = "".join(
         f"<th>{esc(label)}</th>" for label, _, _, _ in extras
@@ -434,14 +435,14 @@ def extras_table(groups) -> str:
                 sd = agg["stdev"]
                 text = fmt(agg["mean"]) + (f" ± {fmt(sd)}" if sd is not None else "")
             else:
-                text = "—"
+                text = "n/a"
             cells += f"<td>{text}</td>"
         klass = ' class="lb-ref"' if group["text_source"] == "human" else ""
         rows.append(f"<tr{klass}>{cells}</tr>")
     return (
         '<div class="card"><h3>Other vocabulary measures</h3>'
-        '<p class="desc">Raw mean word frequency (probability scale) and the share of '
-        "words missing from the frequency list (counted as frequency zero).</p>"
+        '<p class="desc">How often the average word appears in English, and the share of '
+        "words missing from the list.</p>"
         f'<table><thead><tr><th>group</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table>'
         "</div>"
     )
@@ -467,10 +468,9 @@ def keywords_panel(kw_results, groups) -> str:
     return (
         '<div class="card">'
         "<h3>Keywords</h3>"
-        '<p class="note">Words most characteristic of each side of a pairwise '
-        "contrast, ranked by log-odds (add-0.1 smoothing, at least 5 combined "
-        "occurrences, prompts excluded). Pick a pair — \u201chuman\u201d is the "
-        "model's own baseline (same prompts).</p>"
+        '<p class="note">The words that stand out most on each side of a '
+        'comparison. Pick a pair. \u201cHuman\u201d is the model\u2019s own '
+        "baseline: the same prompts.</p>"
         '<div class="kw-picker">'
         '<label>A <select id="kw-a"></select></label>'
         "<span>vs</span>"
@@ -644,6 +644,24 @@ _RADAR_JS = """
 """
 
 
+def morality_card(moral_groups, site_groups) -> str:
+    """The Morality tab: the moralizing judge's 1-5 score distribution."""
+    if not moral_groups:
+        return (
+            '<div class="card"><p class="note">No moralizing results found yet.</p></div>'
+        )
+    styles = {g["model"]: (g["label"], g["color"]) for g in site_groups}
+    svg = moralizing_report.figure_svg(moral_groups, styles)
+    return (
+        '<div class="card">'
+        "<h3>Moralizing</h3>"
+        '<p class="desc">An AI judge rated every story from 1 (no moral or '
+        "lesson) to 5 (an explicit moral).</p>"
+        f"{svg}"
+        "</div>"
+    )
+
+
 def sidebar() -> str:
     return (
         f'<aside class="sidebar">'
@@ -656,11 +674,12 @@ def sidebar() -> str:
     )
 
 
-def build_page(groups, kw_results) -> str:
+def build_page(groups, kw_results, moral_groups) -> str:
     tab_buttons = "".join(
         f'<button class="tab{" active" if i == 0 else ""}" data-tab="{tid}">{esc(label)}</button>'
         for i, (tid, label, _) in enumerate(TABS)
     )
+    tab_buttons += '<button class="tab" data-tab="morality">Morality</button>'
     tab_buttons += '<button class="tab" data-tab="keywords">Keywords</button>'
 
     panels = []
@@ -673,24 +692,25 @@ def build_page(groups, kw_results) -> str:
             f'<section class="tab-panel{" show" if i == 0 else ""}" '
             f'id="panel-{tid}">{inner}</section>'
         )
+    panels.append(
+        f'<section class="tab-panel" id="panel-morality">'
+        f"{morality_card(moral_groups, groups)}</section>"
+    )
     if kw_results:
         kw_panel = keywords_panel(kw_results, groups)
     else:
         kw_panel = (
-            '<div class="card"><p class="note">No keyword contrasts found — '
-            "run <code>.venv/bin/python -m stylebench keywords --all-pairs "
-            '--output results_keywords.json</code> and rebuild.</p></div>'
+            '<div class="card"><p class="note">No keyword contrasts found yet.</p></div>'
         )
     panels.append(
         f'<section class="tab-panel" id="panel-keywords">{kw_panel}</section>'
     )
 
-    head_metrics = ", ".join(m["label"] for m in SITE_METRICS.values())
     head = (
         '<header class="page-head">'
         "<h1>Stories</h1>"
-        f'<p class="sub">How each model\u2019s writing style compares with a human '
-        f"reference on the same story prompts — {esc(head_metrics)}.</p>"
+        '<p class="sub">How LLMs write compared with humans on the same '
+        "story prompts.</p>"
         f'<nav class="tabs">{tab_buttons}</nav>'
         "</header>"
     )
@@ -699,7 +719,7 @@ def build_page(groups, kw_results) -> str:
         "<!doctype html>\n"
         "<html lang='en'>\n<head>\n<meta charset='utf-8'>\n"
         "<meta name='viewport' content='width=device-width, initial-scale=1'>\n"
-        "<title>stylebench — Stories</title>\n"
+        "<title>stylebench · Stories</title>\n"
         f"<style>{_CSS}</style>\n</head>\n<body>\n"
         f"<div class='app'>{sidebar()}"
         f"<main class='content'><div class='content-inner'>{head}"
@@ -712,8 +732,12 @@ def build_page(groups, kw_results) -> str:
 def main():
     groups = report.load_groups()
     kw_results = report.load_keywords()
+    try:
+        moral_groups = moralizing_report.load_groups()
+    except FileNotFoundError:
+        moral_groups = []
     OUTPUT.parent.mkdir(exist_ok=True)
-    page = build_page(groups, kw_results)
+    page = build_page(groups, kw_results, moral_groups)
     OUTPUT.write_text(page, encoding="utf-8")
     print(f"Wrote {OUTPUT} ({OUTPUT.stat().st_size / 1024:.0f} KB)")
 

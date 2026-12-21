@@ -672,8 +672,8 @@ _KW_JS = """
       var count = document.createElement("span");
       count.className = "kw-count";
       count.textContent = r[countKey] + "\\u00d7";
-      li.title = "log-odds " + r.lo.toFixed(2) + " \\u00b7 " +
-        (100 * r.fa).toFixed(2) + "% vs " + (100 * r.fb).toFixed(2) + "% of tokens";
+      li.title = (100 * r.fa).toFixed(1) + "% of this side's words vs " +
+        (100 * r.fb).toFixed(1) + "% on the other side";
       li.appendChild(bar);
       li.appendChild(word);
       li.appendChild(count);
@@ -697,13 +697,11 @@ _KW_JS = """
     var countA = swapped ? "cb" : "ca";
     var freqB = swapped ? "fa" : "fb";
     var countB = swapped ? "ca" : "cb";
-    titleA.textContent = "Words characteristic of " + selA.value +
-      " (" + (swapped ? c.n_b : c.n_a) + " texts)";
-    titleB.textContent = "Words characteristic of " + selB.value +
-      " (" + (swapped ? c.n_a : c.n_b) + " texts)";
+    titleA.textContent = "Words that stand out for " + selA.value;
+    titleB.textContent = "Words that stand out for " + selB.value;
     fill(listA, rowsA, freqA, countA, byName[selA.value].color);
     fill(listB, rowsB, freqB, countB, byName[selB.value].color);
-    meta.textContent = c.n_a + " texts vs " + c.n_b + " texts";
+    meta.textContent = "";
   }
 
   var prevA = selA.value;
