@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import generate_report as report  # noqa: E402
-import moralizing_report  # noqa: E402
+import judge_report  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / "site" / "index.html"
@@ -644,22 +644,35 @@ _RADAR_JS = """
 """
 
 
-def morality_card(moral_groups, site_groups) -> str:
-    """The Morality tab: the moralizing judge's 1-5 score distribution."""
-    if not moral_groups:
-        return (
-            '<div class="card"><p class="note">No moralizing results found yet.</p></div>'
-        )
+# The Storytelling tab: one card per judged metric that has results.
+_JUDGE_CARDS = [
+    ("moralizing", "Moralizing",
+     "An AI judge rated every story from 1 (no moral or lesson) to 5 "
+     "(an explicit moral)."),
+    ("show-vs-tell", "Show versus tell",
+     "An AI judge rated every story from 1 (fully shown in scene and "
+     "detail) to 5 (told in summary)."),
+]
+
+
+def storytelling_panel(judge_groups, site_groups) -> str:
+    """The Storytelling tab: how the judged scores are distributed."""
     styles = {g["model"]: (g["label"], g["color"]) for g in site_groups}
-    svg = moralizing_report.figure_svg(moral_groups, styles)
-    return (
-        '<div class="card">'
-        "<h3>Moralizing</h3>"
-        '<p class="desc">An AI judge rated every story from 1 (no moral or '
-        "lesson) to 5 (an explicit moral).</p>"
-        f"{svg}"
-        "</div>"
-    )
+    cards = []
+    for key, title, desc in _JUDGE_CARDS:
+        metric_groups = judge_groups.get(key) or []
+        if not metric_groups:
+            continue
+        cards.append(
+            '<div class="card">'
+            f"<h3>{esc(title)}</h3>"
+            f'<p class="desc">{desc}</p>'
+            f"{judge_report.figure_svg(metric_groups, judge_report.METRICS[key], styles)}"
+            "</div>"
+        )
+    if not cards:
+        return '<div class="card"><p class="note">No judged results found yet.</p></div>'
+    return "".join(cards)
 
 
 def sidebar() -> str:
@@ -674,12 +687,12 @@ def sidebar() -> str:
     )
 
 
-def build_page(groups, kw_results, moral_groups) -> str:
+def build_page(groups, kw_results, judge_groups) -> str:
     tab_buttons = "".join(
         f'<button class="tab{" active" if i == 0 else ""}" data-tab="{tid}">{esc(label)}</button>'
         for i, (tid, label, _) in enumerate(TABS)
     )
-    tab_buttons += '<button class="tab" data-tab="morality">Morality</button>'
+    tab_buttons += '<button class="tab" data-tab="storytelling">Storytelling</button>'
     tab_buttons += '<button class="tab" data-tab="keywords">Keywords</button>'
 
     panels = []
@@ -693,8 +706,8 @@ def build_page(groups, kw_results, moral_groups) -> str:
             f'id="panel-{tid}">{inner}</section>'
         )
     panels.append(
-        f'<section class="tab-panel" id="panel-morality">'
-        f"{morality_card(moral_groups, groups)}</section>"
+        f'<section class="tab-panel" id="panel-storytelling">'
+        f"{storytelling_panel(judge_groups, groups)}</section>"
     )
     if kw_results:
         kw_panel = keywords_panel(kw_results, groups)
@@ -732,12 +745,14 @@ def build_page(groups, kw_results, moral_groups) -> str:
 def main():
     groups = report.load_groups()
     kw_results = report.load_keywords()
-    try:
-        moral_groups = moralizing_report.load_groups()
-    except FileNotFoundError:
-        moral_groups = []
+    judge_groups = {}
+    for key in judge_report.METRICS:
+        try:
+            judge_groups[key] = judge_report.load_groups(key)
+        except FileNotFoundError:
+            judge_groups[key] = []
     OUTPUT.parent.mkdir(exist_ok=True)
-    page = build_page(groups, kw_results, moral_groups)
+    page = build_page(groups, kw_results, judge_groups)
     OUTPUT.write_text(page, encoding="utf-8")
     print(f"Wrote {OUTPUT} ({OUTPUT.stat().st_size / 1024:.0f} KB)")
 

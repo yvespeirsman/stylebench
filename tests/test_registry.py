@@ -23,6 +23,7 @@ def test_suites_are_listed():
 def test_llm_judge_suite_combines_its_metrics():
     suite_names = [cls.name for cls in SUITES["llm-judge"]]
     assert "moralizing" in suite_names
+    assert "show-vs-tell" in suite_names
 
 
 def test_get_metric_resolves_names():

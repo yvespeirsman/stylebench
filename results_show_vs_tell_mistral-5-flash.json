@@ -1,0 +1,5038 @@
+{
+  "metrics": [
+    {
+      "name": "show-vs-tell",
+      "description": "LLM-judged show versus tell on a 1-5 scale (GLM Flash judge via OpenRouter): 1 = fully shown in scene, dialogue, and detail, 5 = summarized and announced.",
+      "options": {
+        "judge_model": "~z-ai/glm-flash-latest",
+        "retries": 3,
+        "timeout": 120
+      }
+    }
+  ],
+  "data_root": "/Users/yvespeirsman/Projects/stylebench/writingprompts",
+  "groups": [
+    {
+      "group": "mistral-5-flash",
+      "model": "mistral-5-flash",
+      "text_source": "generated",
+      "n_documents": 500,
+      "aggregate": {
+        "show-vs-tell": {
+          "show_vs_tell": {
+            "mean": 2.152,
+            "median": 2.0,
+            "stdev": 0.6400901740081029
+          },
+          "n_tokens": {
+            "mean": 448.002,
+            "median": 411.0,
+            "stdev": 231.55559588135188
+          }
+        }
+      },
+      "documents": [
+        {
+          "story_id": "003496c63d82",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/003496c63d82.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 628
+            }
+          }
+        },
+        {
+          "story_id": "003e91b8c6bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/003e91b8c6bd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 586
+            }
+          }
+        },
+        {
+          "story_id": "006a99616b82",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/006a99616b82.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 245
+            }
+          }
+        },
+        {
+          "story_id": "01a8f3cbb84d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/01a8f3cbb84d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 676
+            }
+          }
+        },
+        {
+          "story_id": "02ddbfe921e5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/02ddbfe921e5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 556
+            }
+          }
+        },
+        {
+          "story_id": "03433f0e9382",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/03433f0e9382.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
+          "story_id": "0364b9a9e858",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0364b9a9e858.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 768
+            }
+          }
+        },
+        {
+          "story_id": "037a843a773a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/037a843a773a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 284
+            }
+          }
+        },
+        {
+          "story_id": "03c6ff80ddf7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/03c6ff80ddf7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 886
+            }
+          }
+        },
+        {
+          "story_id": "03ccbda5e0ee",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/03ccbda5e0ee.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 577
+            }
+          }
+        },
+        {
+          "story_id": "04382ed5618c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/04382ed5618c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 104
+            }
+          }
+        },
+        {
+          "story_id": "046105d6466d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/046105d6466d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 444
+            }
+          }
+        },
+        {
+          "story_id": "047401a2cece",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/047401a2cece.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 361
+            }
+          }
+        },
+        {
+          "story_id": "04f8396078d9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/04f8396078d9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 456
+            }
+          }
+        },
+        {
+          "story_id": "0501d17af6cf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0501d17af6cf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 472
+            }
+          }
+        },
+        {
+          "story_id": "053c26d4534b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/053c26d4534b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 226
+            }
+          }
+        },
+        {
+          "story_id": "0542e9cb4bc3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0542e9cb4bc3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 269
+            }
+          }
+        },
+        {
+          "story_id": "05a5533b82a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/05a5533b82a3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 699
+            }
+          }
+        },
+        {
+          "story_id": "05cf9d32a476",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/05cf9d32a476.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 259
+            }
+          }
+        },
+        {
+          "story_id": "0696fa56944a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0696fa56944a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 688
+            }
+          }
+        },
+        {
+          "story_id": "06a07d3e4d40",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/06a07d3e4d40.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 559
+            }
+          }
+        },
+        {
+          "story_id": "0845dfb883e5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0845dfb883e5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 716
+            }
+          }
+        },
+        {
+          "story_id": "0872fc8628f3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0872fc8628f3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 398
+            }
+          }
+        },
+        {
+          "story_id": "08add3231028",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/08add3231028.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 456
+            }
+          }
+        },
+        {
+          "story_id": "092e99c07a09",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/092e99c07a09.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 611
+            }
+          }
+        },
+        {
+          "story_id": "09b357d708fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/09b357d708fe.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 357
+            }
+          }
+        },
+        {
+          "story_id": "09b42c183c5f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/09b42c183c5f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 494
+            }
+          }
+        },
+        {
+          "story_id": "09ddbde7f9df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/09ddbde7f9df.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 472
+            }
+          }
+        },
+        {
+          "story_id": "0a10cbb8fd65",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0a10cbb8fd65.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 246
+            }
+          }
+        },
+        {
+          "story_id": "0a160f3c9288",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0a160f3c9288.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 222
+            }
+          }
+        },
+        {
+          "story_id": "0a3ff2e5dd6a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0a3ff2e5dd6a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 497
+            }
+          }
+        },
+        {
+          "story_id": "0c071d6f3d40",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0c071d6f3d40.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 142
+            }
+          }
+        },
+        {
+          "story_id": "0d634995ad64",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0d634995ad64.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 643
+            }
+          }
+        },
+        {
+          "story_id": "0d6bdf067aac",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0d6bdf067aac.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 405
+            }
+          }
+        },
+        {
+          "story_id": "0f09dcd78db7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0f09dcd78db7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 879
+            }
+          }
+        },
+        {
+          "story_id": "0fe60f1828a4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/0fe60f1828a4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 301
+            }
+          }
+        },
+        {
+          "story_id": "11f269b62393",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/11f269b62393.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 620
+            }
+          }
+        },
+        {
+          "story_id": "11f9eb21bd42",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/11f9eb21bd42.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 585
+            }
+          }
+        },
+        {
+          "story_id": "12158b554d41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/12158b554d41.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 649
+            }
+          }
+        },
+        {
+          "story_id": "124c56b206b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/124c56b206b6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 227
+            }
+          }
+        },
+        {
+          "story_id": "1387462a13a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1387462a13a3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 524
+            }
+          }
+        },
+        {
+          "story_id": "139f03b1690e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/139f03b1690e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 503
+            }
+          }
+        },
+        {
+          "story_id": "13ebb4ca816b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/13ebb4ca816b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 243
+            }
+          }
+        },
+        {
+          "story_id": "149afff9b55f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/149afff9b55f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 434
+            }
+          }
+        },
+        {
+          "story_id": "14beaff7f4d9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/14beaff7f4d9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 248
+            }
+          }
+        },
+        {
+          "story_id": "15b9e06aa1d0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/15b9e06aa1d0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 271
+            }
+          }
+        },
+        {
+          "story_id": "16a4104f8a9f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/16a4104f8a9f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 408
+            }
+          }
+        },
+        {
+          "story_id": "16e4cbdf92a6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/16e4cbdf92a6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 716
+            }
+          }
+        },
+        {
+          "story_id": "174039f3521f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/174039f3521f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 1002
+            }
+          }
+        },
+        {
+          "story_id": "1784f3890805",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1784f3890805.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 231
+            }
+          }
+        },
+        {
+          "story_id": "18132ad68d7b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/18132ad68d7b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 325
+            }
+          }
+        },
+        {
+          "story_id": "1943f7a807d4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1943f7a807d4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 584
+            }
+          }
+        },
+        {
+          "story_id": "1a35e3fa56c0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1a35e3fa56c0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 834
+            }
+          }
+        },
+        {
+          "story_id": "1a7f46d294cc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1a7f46d294cc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 694
+            }
+          }
+        },
+        {
+          "story_id": "1ab78aa0f48a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1ab78aa0f48a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 151
+            }
+          }
+        },
+        {
+          "story_id": "1ae3faff1d41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1ae3faff1d41.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 533
+            }
+          }
+        },
+        {
+          "story_id": "1bcd1a3e46e3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1bcd1a3e46e3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 203
+            }
+          }
+        },
+        {
+          "story_id": "1bf0b98e0568",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1bf0b98e0568.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 485
+            }
+          }
+        },
+        {
+          "story_id": "1cd4ff1decb6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1cd4ff1decb6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 526
+            }
+          }
+        },
+        {
+          "story_id": "1d2cfccff9d8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1d2cfccff9d8.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "1d45a8554e44",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1d45a8554e44.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 700
+            }
+          }
+        },
+        {
+          "story_id": "1e991348b8bc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1e991348b8bc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 287
+            }
+          }
+        },
+        {
+          "story_id": "1eab4def5d15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1eab4def5d15.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 212
+            }
+          }
+        },
+        {
+          "story_id": "1f9bfd6ba3ed",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/1f9bfd6ba3ed.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 573
+            }
+          }
+        },
+        {
+          "story_id": "20d4f559eba3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/20d4f559eba3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 407
+            }
+          }
+        },
+        {
+          "story_id": "217b68a1dade",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/217b68a1dade.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 830
+            }
+          }
+        },
+        {
+          "story_id": "239078366f9c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/239078366f9c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 335
+            }
+          }
+        },
+        {
+          "story_id": "23c946598205",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/23c946598205.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 792
+            }
+          }
+        },
+        {
+          "story_id": "2442b0d3c022",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2442b0d3c022.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 496
+            }
+          }
+        },
+        {
+          "story_id": "252dadf8288a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/252dadf8288a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 369
+            }
+          }
+        },
+        {
+          "story_id": "255dccc21a0d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/255dccc21a0d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 553
+            }
+          }
+        },
+        {
+          "story_id": "25ca21462788",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/25ca21462788.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 611
+            }
+          }
+        },
+        {
+          "story_id": "2675976a27b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2675976a27b6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 613
+            }
+          }
+        },
+        {
+          "story_id": "269a40fe875b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/269a40fe875b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 637
+            }
+          }
+        },
+        {
+          "story_id": "2742121c5bc1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2742121c5bc1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 158
+            }
+          }
+        },
+        {
+          "story_id": "27b2d1fb6b7e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/27b2d1fb6b7e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 649
+            }
+          }
+        },
+        {
+          "story_id": "281996e1b59a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/281996e1b59a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
+          "story_id": "283d9efc18af",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/283d9efc18af.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 330
+            }
+          }
+        },
+        {
+          "story_id": "2891fd051c84",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2891fd051c84.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 438
+            }
+          }
+        },
+        {
+          "story_id": "290d7303afab",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/290d7303afab.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 601
+            }
+          }
+        },
+        {
+          "story_id": "29603f156087",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/29603f156087.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 514
+            }
+          }
+        },
+        {
+          "story_id": "2a675aa1e7a3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2a675aa1e7a3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 938
+            }
+          }
+        },
+        {
+          "story_id": "2a9f8e946ba7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2a9f8e946ba7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 128
+            }
+          }
+        },
+        {
+          "story_id": "2b26583f0e32",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2b26583f0e32.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 320
+            }
+          }
+        },
+        {
+          "story_id": "2b5c35ada744",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2b5c35ada744.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 202
+            }
+          }
+        },
+        {
+          "story_id": "2b96b40dc601",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2b96b40dc601.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 157
+            }
+          }
+        },
+        {
+          "story_id": "2b976960e6a0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2b976960e6a0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 363
+            }
+          }
+        },
+        {
+          "story_id": "2b9ee10b8837",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2b9ee10b8837.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 879
+            }
+          }
+        },
+        {
+          "story_id": "2bab4d016d40",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2bab4d016d40.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 921
+            }
+          }
+        },
+        {
+          "story_id": "2bf67b100dee",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2bf67b100dee.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 213
+            }
+          }
+        },
+        {
+          "story_id": "2f11db3c757a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2f11db3c757a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 483
+            }
+          }
+        },
+        {
+          "story_id": "2fc748256314",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/2fc748256314.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 227
+            }
+          }
+        },
+        {
+          "story_id": "320241baf6c9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/320241baf6c9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 356
+            }
+          }
+        },
+        {
+          "story_id": "323ff38b9557",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/323ff38b9557.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 282
+            }
+          }
+        },
+        {
+          "story_id": "3261f5922b2d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3261f5922b2d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 373
+            }
+          }
+        },
+        {
+          "story_id": "328ac9c8f7b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/328ac9c8f7b6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 767
+            }
+          }
+        },
+        {
+          "story_id": "32d377d57aa7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/32d377d57aa7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 702
+            }
+          }
+        },
+        {
+          "story_id": "32e529eba61c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/32e529eba61c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 236
+            }
+          }
+        },
+        {
+          "story_id": "339e10fbe8b7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/339e10fbe8b7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 5.0,
+              "n_tokens": 126
+            }
+          }
+        },
+        {
+          "story_id": "33f42447cdef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/33f42447cdef.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 369
+            }
+          }
+        },
+        {
+          "story_id": "343f4d69f8e4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/343f4d69f8e4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 208
+            }
+          }
+        },
+        {
+          "story_id": "347d3065cb99",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/347d3065cb99.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 592
+            }
+          }
+        },
+        {
+          "story_id": "35a46bb8591f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/35a46bb8591f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 145
+            }
+          }
+        },
+        {
+          "story_id": "3680304083bc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3680304083bc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 694
+            }
+          }
+        },
+        {
+          "story_id": "371885ed79fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/371885ed79fe.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 183
+            }
+          }
+        },
+        {
+          "story_id": "376293fe9ed4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/376293fe9ed4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 102
+            }
+          }
+        },
+        {
+          "story_id": "37be0d82f37b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/37be0d82f37b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 420
+            }
+          }
+        },
+        {
+          "story_id": "37d9c3548baf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/37d9c3548baf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 801
+            }
+          }
+        },
+        {
+          "story_id": "382553749eb2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/382553749eb2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 5.0,
+              "n_tokens": 379
+            }
+          }
+        },
+        {
+          "story_id": "3878c12d9cce",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3878c12d9cce.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 729
+            }
+          }
+        },
+        {
+          "story_id": "3917f0ff0ce4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3917f0ff0ce4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 923
+            }
+          }
+        },
+        {
+          "story_id": "3959fdd30e3f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3959fdd30e3f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 385
+            }
+          }
+        },
+        {
+          "story_id": "3b389d0b1754",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3b389d0b1754.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 427
+            }
+          }
+        },
+        {
+          "story_id": "3c6213064ef2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3c6213064ef2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 267
+            }
+          }
+        },
+        {
+          "story_id": "3c955dd81871",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3c955dd81871.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 735
+            }
+          }
+        },
+        {
+          "story_id": "3de6085bcc3d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3de6085bcc3d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 150
+            }
+          }
+        },
+        {
+          "story_id": "3debd1ca26d6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3debd1ca26d6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 651
+            }
+          }
+        },
+        {
+          "story_id": "3e74ee880821",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3e74ee880821.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 588
+            }
+          }
+        },
+        {
+          "story_id": "3f19f1d12308",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3f19f1d12308.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 719
+            }
+          }
+        },
+        {
+          "story_id": "3f5ff696ade4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3f5ff696ade4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 515
+            }
+          }
+        },
+        {
+          "story_id": "3f8a10be48dc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/3f8a10be48dc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 946
+            }
+          }
+        },
+        {
+          "story_id": "401ddda75ee2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/401ddda75ee2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 449
+            }
+          }
+        },
+        {
+          "story_id": "405a48499755",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/405a48499755.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 546
+            }
+          }
+        },
+        {
+          "story_id": "40647a4a150c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/40647a4a150c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 363
+            }
+          }
+        },
+        {
+          "story_id": "408d5f123b95",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/408d5f123b95.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 998
+            }
+          }
+        },
+        {
+          "story_id": "40e776f6fe8f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/40e776f6fe8f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 133
+            }
+          }
+        },
+        {
+          "story_id": "40f57c147e62",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/40f57c147e62.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 889
+            }
+          }
+        },
+        {
+          "story_id": "411a05985651",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/411a05985651.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 218
+            }
+          }
+        },
+        {
+          "story_id": "416a617df7cc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/416a617df7cc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 357
+            }
+          }
+        },
+        {
+          "story_id": "4267948b076b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4267948b076b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 164
+            }
+          }
+        },
+        {
+          "story_id": "43ed11443789",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/43ed11443789.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 397
+            }
+          }
+        },
+        {
+          "story_id": "445f3f510f7d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/445f3f510f7d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 866
+            }
+          }
+        },
+        {
+          "story_id": "450288c3f122",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/450288c3f122.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 268
+            }
+          }
+        },
+        {
+          "story_id": "450a4f4bd6ce",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/450a4f4bd6ce.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 300
+            }
+          }
+        },
+        {
+          "story_id": "458316068feb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/458316068feb.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 179
+            }
+          }
+        },
+        {
+          "story_id": "4944e9db6d15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4944e9db6d15.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 558
+            }
+          }
+        },
+        {
+          "story_id": "49c806f98ee5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/49c806f98ee5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 335
+            }
+          }
+        },
+        {
+          "story_id": "4a4dba97b84c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4a4dba97b84c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 412
+            }
+          }
+        },
+        {
+          "story_id": "4b1f6ea51ccf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4b1f6ea51ccf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 364
+            }
+          }
+        },
+        {
+          "story_id": "4c18dadc7488",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4c18dadc7488.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 5.0,
+              "n_tokens": 337
+            }
+          }
+        },
+        {
+          "story_id": "4c21ab2c789c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4c21ab2c789c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 585
+            }
+          }
+        },
+        {
+          "story_id": "4ca70b3aa260",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4ca70b3aa260.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 597
+            }
+          }
+        },
+        {
+          "story_id": "4ce6d63391bb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4ce6d63391bb.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 781
+            }
+          }
+        },
+        {
+          "story_id": "4d11633d24db",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4d11633d24db.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 254
+            }
+          }
+        },
+        {
+          "story_id": "4d4453d2a6ce",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4d4453d2a6ce.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 162
+            }
+          }
+        },
+        {
+          "story_id": "4d5229c7b9ba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4d5229c7b9ba.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 486
+            }
+          }
+        },
+        {
+          "story_id": "4d755d208d7a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4d755d208d7a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 812
+            }
+          }
+        },
+        {
+          "story_id": "4d8006522ec9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4d8006522ec9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 144
+            }
+          }
+        },
+        {
+          "story_id": "4db17e254c77",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/4db17e254c77.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 394
+            }
+          }
+        },
+        {
+          "story_id": "5067910b00de",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5067910b00de.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 117
+            }
+          }
+        },
+        {
+          "story_id": "50a9d52c18dd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/50a9d52c18dd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 648
+            }
+          }
+        },
+        {
+          "story_id": "50df1dae78d3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/50df1dae78d3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 372
+            }
+          }
+        },
+        {
+          "story_id": "50df28d4343a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/50df28d4343a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 537
+            }
+          }
+        },
+        {
+          "story_id": "5134b85e3b41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5134b85e3b41.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 119
+            }
+          }
+        },
+        {
+          "story_id": "51635d9db387",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/51635d9db387.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 101
+            }
+          }
+        },
+        {
+          "story_id": "517b1c3b0e4e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/517b1c3b0e4e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 264
+            }
+          }
+        },
+        {
+          "story_id": "51c99bba457e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/51c99bba457e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 288
+            }
+          }
+        },
+        {
+          "story_id": "51ddca458381",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/51ddca458381.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 396
+            }
+          }
+        },
+        {
+          "story_id": "52cfe80b8cb4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/52cfe80b8cb4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 274
+            }
+          }
+        },
+        {
+          "story_id": "52ec1ac747f7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/52ec1ac747f7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 603
+            }
+          }
+        },
+        {
+          "story_id": "5356b7604f3b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5356b7604f3b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 870
+            }
+          }
+        },
+        {
+          "story_id": "53a583029d8a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/53a583029d8a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 995
+            }
+          }
+        },
+        {
+          "story_id": "5434c65259f7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5434c65259f7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 267
+            }
+          }
+        },
+        {
+          "story_id": "54b8dbfa7f96",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/54b8dbfa7f96.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 369
+            }
+          }
+        },
+        {
+          "story_id": "54c8c7ffc36a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/54c8c7ffc36a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 448
+            }
+          }
+        },
+        {
+          "story_id": "5539efe2d356",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5539efe2d356.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 528
+            }
+          }
+        },
+        {
+          "story_id": "55a4bb1e9c41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/55a4bb1e9c41.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 217
+            }
+          }
+        },
+        {
+          "story_id": "5657238124c3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5657238124c3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 385
+            }
+          }
+        },
+        {
+          "story_id": "56a35cc274bf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/56a35cc274bf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 304
+            }
+          }
+        },
+        {
+          "story_id": "57a87aad7f4c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/57a87aad7f4c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 183
+            }
+          }
+        },
+        {
+          "story_id": "57f2bb4b93bc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/57f2bb4b93bc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 456
+            }
+          }
+        },
+        {
+          "story_id": "5826c7a9a74b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5826c7a9a74b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 247
+            }
+          }
+        },
+        {
+          "story_id": "5b80df1d5233",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5b80df1d5233.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 449
+            }
+          }
+        },
+        {
+          "story_id": "5c50b7b1f3ba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5c50b7b1f3ba.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 721
+            }
+          }
+        },
+        {
+          "story_id": "5d8e85fbc675",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5d8e85fbc675.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 122
+            }
+          }
+        },
+        {
+          "story_id": "5dbbf073db0b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5dbbf073db0b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 194
+            }
+          }
+        },
+        {
+          "story_id": "5dfa21cb1f65",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5dfa21cb1f65.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 106
+            }
+          }
+        },
+        {
+          "story_id": "5dfb5dbcdd22",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5dfb5dbcdd22.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 323
+            }
+          }
+        },
+        {
+          "story_id": "5dfcb57fa62e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5dfcb57fa62e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 239
+            }
+          }
+        },
+        {
+          "story_id": "5edbb9a3624c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5edbb9a3624c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 322
+            }
+          }
+        },
+        {
+          "story_id": "5faf131a8732",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5faf131a8732.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 126
+            }
+          }
+        },
+        {
+          "story_id": "5fd4f575003a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5fd4f575003a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 303
+            }
+          }
+        },
+        {
+          "story_id": "5fdbb00acf04",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/5fdbb00acf04.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 782
+            }
+          }
+        },
+        {
+          "story_id": "60d1bbd4057f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/60d1bbd4057f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 277
+            }
+          }
+        },
+        {
+          "story_id": "60fb05011f04",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/60fb05011f04.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 488
+            }
+          }
+        },
+        {
+          "story_id": "617112c0d2ad",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/617112c0d2ad.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 787
+            }
+          }
+        },
+        {
+          "story_id": "61b9c9b29982",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/61b9c9b29982.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 799
+            }
+          }
+        },
+        {
+          "story_id": "621b40cda612",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/621b40cda612.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 419
+            }
+          }
+        },
+        {
+          "story_id": "621b68e8c518",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/621b68e8c518.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 207
+            }
+          }
+        },
+        {
+          "story_id": "6287dc04e849",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6287dc04e849.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 140
+            }
+          }
+        },
+        {
+          "story_id": "63597523646a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/63597523646a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 419
+            }
+          }
+        },
+        {
+          "story_id": "6376f75fd5df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6376f75fd5df.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 146
+            }
+          }
+        },
+        {
+          "story_id": "642c0dca2443",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/642c0dca2443.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 379
+            }
+          }
+        },
+        {
+          "story_id": "643bb7f7b89e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/643bb7f7b89e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 118
+            }
+          }
+        },
+        {
+          "story_id": "645683f0b341",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/645683f0b341.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 701
+            }
+          }
+        },
+        {
+          "story_id": "652d6ff08e3e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/652d6ff08e3e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 242
+            }
+          }
+        },
+        {
+          "story_id": "65b1a7646498",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/65b1a7646498.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 951
+            }
+          }
+        },
+        {
+          "story_id": "65bb089ce23b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/65bb089ce23b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 560
+            }
+          }
+        },
+        {
+          "story_id": "65c57cbbad9f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/65c57cbbad9f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 257
+            }
+          }
+        },
+        {
+          "story_id": "65fda2e9a232",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/65fda2e9a232.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 304
+            }
+          }
+        },
+        {
+          "story_id": "66df8d5780f6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/66df8d5780f6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 226
+            }
+          }
+        },
+        {
+          "story_id": "674faeaafcba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/674faeaafcba.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 696
+            }
+          }
+        },
+        {
+          "story_id": "67528b1be87f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/67528b1be87f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 495
+            }
+          }
+        },
+        {
+          "story_id": "67ad2806f809",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/67ad2806f809.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 638
+            }
+          }
+        },
+        {
+          "story_id": "680533ca5c15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/680533ca5c15.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 323
+            }
+          }
+        },
+        {
+          "story_id": "6864dc4a2b1f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6864dc4a2b1f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 414
+            }
+          }
+        },
+        {
+          "story_id": "69b5a5c66c89",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/69b5a5c66c89.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 903
+            }
+          }
+        },
+        {
+          "story_id": "6a9b1afe5f34",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6a9b1afe5f34.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 529
+            }
+          }
+        },
+        {
+          "story_id": "6b284c50318e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6b284c50318e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 249
+            }
+          }
+        },
+        {
+          "story_id": "6c24ecc8ab80",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6c24ecc8ab80.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 861
+            }
+          }
+        },
+        {
+          "story_id": "6ce7b4f27119",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6ce7b4f27119.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 297
+            }
+          }
+        },
+        {
+          "story_id": "6d07de9735bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6d07de9735bd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 586
+            }
+          }
+        },
+        {
+          "story_id": "6dd03a1da835",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6dd03a1da835.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 208
+            }
+          }
+        },
+        {
+          "story_id": "6e50b593074e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6e50b593074e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 617
+            }
+          }
+        },
+        {
+          "story_id": "6e5f4b9213b7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6e5f4b9213b7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 245
+            }
+          }
+        },
+        {
+          "story_id": "6e68217ffe20",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6e68217ffe20.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 191
+            }
+          }
+        },
+        {
+          "story_id": "6e7b319e78b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6e7b319e78b0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 619
+            }
+          }
+        },
+        {
+          "story_id": "6f83a0e89aa3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/6f83a0e89aa3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 100
+            }
+          }
+        },
+        {
+          "story_id": "703d409b0e06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/703d409b0e06.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 468
+            }
+          }
+        },
+        {
+          "story_id": "71f077b949b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/71f077b949b0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 242
+            }
+          }
+        },
+        {
+          "story_id": "72beb351337e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/72beb351337e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 249
+            }
+          }
+        },
+        {
+          "story_id": "739a731d3dfe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/739a731d3dfe.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 594
+            }
+          }
+        },
+        {
+          "story_id": "73e990d0cfc1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/73e990d0cfc1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 582
+            }
+          }
+        },
+        {
+          "story_id": "744942070ee8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/744942070ee8.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 231
+            }
+          }
+        },
+        {
+          "story_id": "74722d1e4005",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/74722d1e4005.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 715
+            }
+          }
+        },
+        {
+          "story_id": "757e32470faa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/757e32470faa.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 318
+            }
+          }
+        },
+        {
+          "story_id": "770bcec50cba",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/770bcec50cba.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 241
+            }
+          }
+        },
+        {
+          "story_id": "77f3df6f2bec",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/77f3df6f2bec.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 244
+            }
+          }
+        },
+        {
+          "story_id": "782a148dffef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/782a148dffef.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 307
+            }
+          }
+        },
+        {
+          "story_id": "78d5b34b0ed1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/78d5b34b0ed1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 456
+            }
+          }
+        },
+        {
+          "story_id": "78fdfa62896a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/78fdfa62896a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 333
+            }
+          }
+        },
+        {
+          "story_id": "79fbbc4da4da",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/79fbbc4da4da.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 683
+            }
+          }
+        },
+        {
+          "story_id": "7a04b4cd4ab4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7a04b4cd4ab4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 152
+            }
+          }
+        },
+        {
+          "story_id": "7a694c6c0c33",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7a694c6c0c33.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 649
+            }
+          }
+        },
+        {
+          "story_id": "7a952da02709",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7a952da02709.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 427
+            }
+          }
+        },
+        {
+          "story_id": "7aeac43974f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7aeac43974f0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 440
+            }
+          }
+        },
+        {
+          "story_id": "7cf66a6a8a54",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7cf66a6a8a54.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 714
+            }
+          }
+        },
+        {
+          "story_id": "7d53d38672b9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7d53d38672b9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 373
+            }
+          }
+        },
+        {
+          "story_id": "7df8063ce299",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7df8063ce299.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 773
+            }
+          }
+        },
+        {
+          "story_id": "7e3bb1fbe6c7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7e3bb1fbe6c7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 107
+            }
+          }
+        },
+        {
+          "story_id": "7f493d41721b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/7f493d41721b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 317
+            }
+          }
+        },
+        {
+          "story_id": "80564eec97c3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/80564eec97c3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 631
+            }
+          }
+        },
+        {
+          "story_id": "80c963f543d1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/80c963f543d1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 193
+            }
+          }
+        },
+        {
+          "story_id": "80e2aea5b144",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/80e2aea5b144.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 570
+            }
+          }
+        },
+        {
+          "story_id": "83451a72f9b2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/83451a72f9b2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 845
+            }
+          }
+        },
+        {
+          "story_id": "8363fe693a27",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8363fe693a27.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "83a0bd56fe62",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/83a0bd56fe62.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 584
+            }
+          }
+        },
+        {
+          "story_id": "844cd3e38279",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/844cd3e38279.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 423
+            }
+          }
+        },
+        {
+          "story_id": "871b1de8bff5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/871b1de8bff5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 506
+            }
+          }
+        },
+        {
+          "story_id": "874a8d71f335",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/874a8d71f335.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 117
+            }
+          }
+        },
+        {
+          "story_id": "8752003f2250",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8752003f2250.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 933
+            }
+          }
+        },
+        {
+          "story_id": "87894ff7ef66",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/87894ff7ef66.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 702
+            }
+          }
+        },
+        {
+          "story_id": "88099cbed7aa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/88099cbed7aa.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 113
+            }
+          }
+        },
+        {
+          "story_id": "888d685ef5fd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/888d685ef5fd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 552
+            }
+          }
+        },
+        {
+          "story_id": "88cd4d1f9305",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/88cd4d1f9305.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 282
+            }
+          }
+        },
+        {
+          "story_id": "88d880c22008",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/88d880c22008.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 681
+            }
+          }
+        },
+        {
+          "story_id": "894dd579f1f5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/894dd579f1f5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 147
+            }
+          }
+        },
+        {
+          "story_id": "8ae07b275774",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8ae07b275774.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 347
+            }
+          }
+        },
+        {
+          "story_id": "8b283b306cfc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8b283b306cfc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 876
+            }
+          }
+        },
+        {
+          "story_id": "8bf646fdaf26",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8bf646fdaf26.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 193
+            }
+          }
+        },
+        {
+          "story_id": "8d050c7cac73",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8d050c7cac73.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 802
+            }
+          }
+        },
+        {
+          "story_id": "8d715efb52cf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8d715efb52cf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 460
+            }
+          }
+        },
+        {
+          "story_id": "8e577ed607da",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8e577ed607da.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 382
+            }
+          }
+        },
+        {
+          "story_id": "8e5a604aeb15",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8e5a604aeb15.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 497
+            }
+          }
+        },
+        {
+          "story_id": "8ecb9be52bc8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/8ecb9be52bc8.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 653
+            }
+          }
+        },
+        {
+          "story_id": "90a0dffea951",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/90a0dffea951.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 722
+            }
+          }
+        },
+        {
+          "story_id": "913175dabf88",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/913175dabf88.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 114
+            }
+          }
+        },
+        {
+          "story_id": "9146b5f3dc22",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9146b5f3dc22.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 246
+            }
+          }
+        },
+        {
+          "story_id": "928d99c4199a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/928d99c4199a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 250
+            }
+          }
+        },
+        {
+          "story_id": "9295cd4b02be",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9295cd4b02be.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 543
+            }
+          }
+        },
+        {
+          "story_id": "9298469676d8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9298469676d8.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 398
+            }
+          }
+        },
+        {
+          "story_id": "942bc2a3c955",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/942bc2a3c955.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 826
+            }
+          }
+        },
+        {
+          "story_id": "951626163d2d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/951626163d2d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 243
+            }
+          }
+        },
+        {
+          "story_id": "95879120bdfe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/95879120bdfe.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 369
+            }
+          }
+        },
+        {
+          "story_id": "966f80dc8f43",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/966f80dc8f43.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 475
+            }
+          }
+        },
+        {
+          "story_id": "969a7bf566fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/969a7bf566fe.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 596
+            }
+          }
+        },
+        {
+          "story_id": "974992f216f2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/974992f216f2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 257
+            }
+          }
+        },
+        {
+          "story_id": "9889a2b072bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9889a2b072bd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 306
+            }
+          }
+        },
+        {
+          "story_id": "992793a8ee2c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/992793a8ee2c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 678
+            }
+          }
+        },
+        {
+          "story_id": "99418d9f6835",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/99418d9f6835.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 437
+            }
+          }
+        },
+        {
+          "story_id": "999d55f81fa1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/999d55f81fa1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 409
+            }
+          }
+        },
+        {
+          "story_id": "9adc21929b36",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9adc21929b36.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 518
+            }
+          }
+        },
+        {
+          "story_id": "9bf0e1ae6aae",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9bf0e1ae6aae.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 215
+            }
+          }
+        },
+        {
+          "story_id": "9c64d98ac64e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9c64d98ac64e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 800
+            }
+          }
+        },
+        {
+          "story_id": "9cceb76c27b4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9cceb76c27b4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 463
+            }
+          }
+        },
+        {
+          "story_id": "9d0bc89efe58",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9d0bc89efe58.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 199
+            }
+          }
+        },
+        {
+          "story_id": "9d60569abd50",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9d60569abd50.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 131
+            }
+          }
+        },
+        {
+          "story_id": "9dc54af2d3dd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9dc54af2d3dd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 512
+            }
+          }
+        },
+        {
+          "story_id": "9e31bc5a5177",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9e31bc5a5177.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 544
+            }
+          }
+        },
+        {
+          "story_id": "9efd47b3b31c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9efd47b3b31c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 361
+            }
+          }
+        },
+        {
+          "story_id": "9fd013d79485",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/9fd013d79485.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 467
+            }
+          }
+        },
+        {
+          "story_id": "a08ff1489063",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a08ff1489063.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 405
+            }
+          }
+        },
+        {
+          "story_id": "a0b3d0641239",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a0b3d0641239.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 517
+            }
+          }
+        },
+        {
+          "story_id": "a0ba1160af06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a0ba1160af06.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 220
+            }
+          }
+        },
+        {
+          "story_id": "a0ded433efde",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a0ded433efde.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 732
+            }
+          }
+        },
+        {
+          "story_id": "a17c7a99e568",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a17c7a99e568.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 388
+            }
+          }
+        },
+        {
+          "story_id": "a208a606f5d5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a208a606f5d5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 517
+            }
+          }
+        },
+        {
+          "story_id": "a2737061a606",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a2737061a606.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 722
+            }
+          }
+        },
+        {
+          "story_id": "a2788f77f3fa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a2788f77f3fa.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 364
+            }
+          }
+        },
+        {
+          "story_id": "a2ff9d8609b9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a2ff9d8609b9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 263
+            }
+          }
+        },
+        {
+          "story_id": "a313b4f4a449",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a313b4f4a449.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 426
+            }
+          }
+        },
+        {
+          "story_id": "a316659c1d1f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a316659c1d1f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 236
+            }
+          }
+        },
+        {
+          "story_id": "a33b93988f9d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a33b93988f9d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 546
+            }
+          }
+        },
+        {
+          "story_id": "a37a5efe7a4e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a37a5efe7a4e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 489
+            }
+          }
+        },
+        {
+          "story_id": "a3a16087c0cb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a3a16087c0cb.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 389
+            }
+          }
+        },
+        {
+          "story_id": "a3bd7739d96a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a3bd7739d96a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 349
+            }
+          }
+        },
+        {
+          "story_id": "a3cfa43ccf0d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a3cfa43ccf0d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 133
+            }
+          }
+        },
+        {
+          "story_id": "a455dca3a6ad",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a455dca3a6ad.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 303
+            }
+          }
+        },
+        {
+          "story_id": "a52f38adae60",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a52f38adae60.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 104
+            }
+          }
+        },
+        {
+          "story_id": "a55b425e166e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a55b425e166e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 234
+            }
+          }
+        },
+        {
+          "story_id": "a5615b8976cd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a5615b8976cd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 297
+            }
+          }
+        },
+        {
+          "story_id": "a57d436e0bec",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a57d436e0bec.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 372
+            }
+          }
+        },
+        {
+          "story_id": "a716e500145a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a716e500145a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 113
+            }
+          }
+        },
+        {
+          "story_id": "a7340ae3da91",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a7340ae3da91.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 152
+            }
+          }
+        },
+        {
+          "story_id": "a817002ae0b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a817002ae0b6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 236
+            }
+          }
+        },
+        {
+          "story_id": "a88642a7f42b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a88642a7f42b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 122
+            }
+          }
+        },
+        {
+          "story_id": "a91642d06e90",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a91642d06e90.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 742
+            }
+          }
+        },
+        {
+          "story_id": "a92d4327c29a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a92d4327c29a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 493
+            }
+          }
+        },
+        {
+          "story_id": "a94947a9fa49",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a94947a9fa49.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 564
+            }
+          }
+        },
+        {
+          "story_id": "a9c4aa04febf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/a9c4aa04febf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 147
+            }
+          }
+        },
+        {
+          "story_id": "aa2a711bc18f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/aa2a711bc18f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 204
+            }
+          }
+        },
+        {
+          "story_id": "aa44c175e649",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/aa44c175e649.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 925
+            }
+          }
+        },
+        {
+          "story_id": "ab3232edf428",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ab3232edf428.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 775
+            }
+          }
+        },
+        {
+          "story_id": "acb552eb0d35",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/acb552eb0d35.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 179
+            }
+          }
+        },
+        {
+          "story_id": "ae27d80cbdaa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ae27d80cbdaa.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "ae79d276540f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ae79d276540f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 202
+            }
+          }
+        },
+        {
+          "story_id": "b09e33e1b503",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b09e33e1b503.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 474
+            }
+          }
+        },
+        {
+          "story_id": "b1fc41943cb2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b1fc41943cb2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 336
+            }
+          }
+        },
+        {
+          "story_id": "b294eb0e22a6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b294eb0e22a6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 677
+            }
+          }
+        },
+        {
+          "story_id": "b378dde2c361",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b378dde2c361.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 245
+            }
+          }
+        },
+        {
+          "story_id": "b4536b712521",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b4536b712521.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 755
+            }
+          }
+        },
+        {
+          "story_id": "b4cdcbab97aa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b4cdcbab97aa.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 195
+            }
+          }
+        },
+        {
+          "story_id": "b4d99e98b990",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b4d99e98b990.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 749
+            }
+          }
+        },
+        {
+          "story_id": "b4e0f41330af",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b4e0f41330af.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 518
+            }
+          }
+        },
+        {
+          "story_id": "b583ee7fd3cb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b583ee7fd3cb.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 325
+            }
+          }
+        },
+        {
+          "story_id": "b63b869142ac",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b63b869142ac.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 136
+            }
+          }
+        },
+        {
+          "story_id": "b6c763d8fae5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b6c763d8fae5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 882
+            }
+          }
+        },
+        {
+          "story_id": "b7ef507fb2a5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b7ef507fb2a5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 551
+            }
+          }
+        },
+        {
+          "story_id": "b8e323415649",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b8e323415649.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 407
+            }
+          }
+        },
+        {
+          "story_id": "b8fada319524",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b8fada319524.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 198
+            }
+          }
+        },
+        {
+          "story_id": "b9df0f3bd9e2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b9df0f3bd9e2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 677
+            }
+          }
+        },
+        {
+          "story_id": "b9ecffc6ea5f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/b9ecffc6ea5f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 281
+            }
+          }
+        },
+        {
+          "story_id": "ba01f14864a5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ba01f14864a5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 397
+            }
+          }
+        },
+        {
+          "story_id": "ba507b03ac73",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ba507b03ac73.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 658
+            }
+          }
+        },
+        {
+          "story_id": "ba81549c27ef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ba81549c27ef.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 507
+            }
+          }
+        },
+        {
+          "story_id": "bb3d5ee2dc5d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bb3d5ee2dc5d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 697
+            }
+          }
+        },
+        {
+          "story_id": "bb6fd8191c91",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bb6fd8191c91.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 280
+            }
+          }
+        },
+        {
+          "story_id": "bba756a182b3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bba756a182b3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 112
+            }
+          }
+        },
+        {
+          "story_id": "bbbb84eae4f2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bbbb84eae4f2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 376
+            }
+          }
+        },
+        {
+          "story_id": "bc0678c694e5",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bc0678c694e5.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 566
+            }
+          }
+        },
+        {
+          "story_id": "bc7f2a42b1f3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bc7f2a42b1f3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 513
+            }
+          }
+        },
+        {
+          "story_id": "bc931c973b6c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bc931c973b6c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 506
+            }
+          }
+        },
+        {
+          "story_id": "bca780116441",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bca780116441.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 411
+            }
+          }
+        },
+        {
+          "story_id": "bd06df51c659",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bd06df51c659.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 258
+            }
+          }
+        },
+        {
+          "story_id": "bd33301057c7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bd33301057c7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 119
+            }
+          }
+        },
+        {
+          "story_id": "bd4b02567c41",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bd4b02567c41.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 788
+            }
+          }
+        },
+        {
+          "story_id": "bd5426706524",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bd5426706524.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 132
+            }
+          }
+        },
+        {
+          "story_id": "be0b63c6898e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/be0b63c6898e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 411
+            }
+          }
+        },
+        {
+          "story_id": "be3e8d424e61",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/be3e8d424e61.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 153
+            }
+          }
+        },
+        {
+          "story_id": "be5e1b358d14",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/be5e1b358d14.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 192
+            }
+          }
+        },
+        {
+          "story_id": "be7606bc0557",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/be7606bc0557.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 211
+            }
+          }
+        },
+        {
+          "story_id": "be8710e2c352",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/be8710e2c352.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 890
+            }
+          }
+        },
+        {
+          "story_id": "be94b080bee3",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/be94b080bee3.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 148
+            }
+          }
+        },
+        {
+          "story_id": "bec56eb716b7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bec56eb716b7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 807
+            }
+          }
+        },
+        {
+          "story_id": "bec951d9148a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bec951d9148a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 688
+            }
+          }
+        },
+        {
+          "story_id": "bf61bbfd826f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bf61bbfd826f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 701
+            }
+          }
+        },
+        {
+          "story_id": "bfadce67375b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bfadce67375b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 732
+            }
+          }
+        },
+        {
+          "story_id": "bfafa38e0f68",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/bfafa38e0f68.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 481
+            }
+          }
+        },
+        {
+          "story_id": "c077698d8e47",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c077698d8e47.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 447
+            }
+          }
+        },
+        {
+          "story_id": "c0c7ffed9e99",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c0c7ffed9e99.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 205
+            }
+          }
+        },
+        {
+          "story_id": "c1f471b83a3b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c1f471b83a3b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 630
+            }
+          }
+        },
+        {
+          "story_id": "c1f512eef44a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c1f512eef44a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 220
+            }
+          }
+        },
+        {
+          "story_id": "c23c6157d36a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c23c6157d36a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 635
+            }
+          }
+        },
+        {
+          "story_id": "c338214c190c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c338214c190c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 387
+            }
+          }
+        },
+        {
+          "story_id": "c3b93edfe64f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c3b93edfe64f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 639
+            }
+          }
+        },
+        {
+          "story_id": "c479e50fec61",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c479e50fec61.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 475
+            }
+          }
+        },
+        {
+          "story_id": "c6829c8afcde",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c6829c8afcde.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 818
+            }
+          }
+        },
+        {
+          "story_id": "c6c53427907f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c6c53427907f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 759
+            }
+          }
+        },
+        {
+          "story_id": "c711dc763b67",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c711dc763b67.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 819
+            }
+          }
+        },
+        {
+          "story_id": "c78406d39ecc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c78406d39ecc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 536
+            }
+          }
+        },
+        {
+          "story_id": "c7aa275217f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c7aa275217f0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 220
+            }
+          }
+        },
+        {
+          "story_id": "c7b59870449c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c7b59870449c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 458
+            }
+          }
+        },
+        {
+          "story_id": "c9391910cce7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c9391910cce7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 5.0,
+              "n_tokens": 187
+            }
+          }
+        },
+        {
+          "story_id": "c94fe5edf150",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c94fe5edf150.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 196
+            }
+          }
+        },
+        {
+          "story_id": "c9c8ba13c6df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/c9c8ba13c6df.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 824
+            }
+          }
+        },
+        {
+          "story_id": "ca20edf320f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ca20edf320f0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 889
+            }
+          }
+        },
+        {
+          "story_id": "cb37efcd8d07",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cb37efcd8d07.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 133
+            }
+          }
+        },
+        {
+          "story_id": "cb86d2295377",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cb86d2295377.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 621
+            }
+          }
+        },
+        {
+          "story_id": "cbc1c0a3db06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cbc1c0a3db06.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 319
+            }
+          }
+        },
+        {
+          "story_id": "cc616bdd979e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cc616bdd979e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 337
+            }
+          }
+        },
+        {
+          "story_id": "ce2d8ab8f7c1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ce2d8ab8f7c1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 631
+            }
+          }
+        },
+        {
+          "story_id": "cf32398b3e96",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cf32398b3e96.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 321
+            }
+          }
+        },
+        {
+          "story_id": "cfb1cbb871e4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cfb1cbb871e4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 337
+            }
+          }
+        },
+        {
+          "story_id": "cfb7390a7f90",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cfb7390a7f90.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 387
+            }
+          }
+        },
+        {
+          "story_id": "cfda0529ed13",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/cfda0529ed13.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 336
+            }
+          }
+        },
+        {
+          "story_id": "d00170a814db",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d00170a814db.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 562
+            }
+          }
+        },
+        {
+          "story_id": "d06151cbb1b1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d06151cbb1b1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 323
+            }
+          }
+        },
+        {
+          "story_id": "d07f21851911",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d07f21851911.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 115
+            }
+          }
+        },
+        {
+          "story_id": "d101a62f6c96",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d101a62f6c96.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 585
+            }
+          }
+        },
+        {
+          "story_id": "d1df75bd42fb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d1df75bd42fb.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 311
+            }
+          }
+        },
+        {
+          "story_id": "d21496bf75a8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d21496bf75a8.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 578
+            }
+          }
+        },
+        {
+          "story_id": "d26b5220b5aa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d26b5220b5aa.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 551
+            }
+          }
+        },
+        {
+          "story_id": "d27d8e75fb8d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d27d8e75fb8d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 708
+            }
+          }
+        },
+        {
+          "story_id": "d2ef69ea1adb",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d2ef69ea1adb.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 506
+            }
+          }
+        },
+        {
+          "story_id": "d2f9faca26fa",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d2f9faca26fa.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 510
+            }
+          }
+        },
+        {
+          "story_id": "d3a69e9f2ef6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d3a69e9f2ef6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 547
+            }
+          }
+        },
+        {
+          "story_id": "d43251eef951",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d43251eef951.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 212
+            }
+          }
+        },
+        {
+          "story_id": "d46fff34d45d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d46fff34d45d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 855
+            }
+          }
+        },
+        {
+          "story_id": "d504debf4745",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d504debf4745.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 467
+            }
+          }
+        },
+        {
+          "story_id": "d54465c8dda4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d54465c8dda4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 859
+            }
+          }
+        },
+        {
+          "story_id": "d5d6c85968cf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d5d6c85968cf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 736
+            }
+          }
+        },
+        {
+          "story_id": "d626baaee99a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d626baaee99a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 555
+            }
+          }
+        },
+        {
+          "story_id": "d65f9df325a7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d65f9df325a7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 387
+            }
+          }
+        },
+        {
+          "story_id": "d776b2a21b51",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d776b2a21b51.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 995
+            }
+          }
+        },
+        {
+          "story_id": "d8bf916a24d2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d8bf916a24d2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 612
+            }
+          }
+        },
+        {
+          "story_id": "d8d34c79fde6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d8d34c79fde6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 815
+            }
+          }
+        },
+        {
+          "story_id": "d8e4c508716a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d8e4c508716a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 587
+            }
+          }
+        },
+        {
+          "story_id": "d8e51311cc8c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/d8e51311cc8c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 593
+            }
+          }
+        },
+        {
+          "story_id": "da966641bc0d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/da966641bc0d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 232
+            }
+          }
+        },
+        {
+          "story_id": "daa1dc9af6fe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/daa1dc9af6fe.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 227
+            }
+          }
+        },
+        {
+          "story_id": "db042a7acf47",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/db042a7acf47.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 600
+            }
+          }
+        },
+        {
+          "story_id": "db39d9cf8c66",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/db39d9cf8c66.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 199
+            }
+          }
+        },
+        {
+          "story_id": "dbf38ec59ca0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/dbf38ec59ca0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 987
+            }
+          }
+        },
+        {
+          "story_id": "dc08cc67975b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/dc08cc67975b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 188
+            }
+          }
+        },
+        {
+          "story_id": "dcae3be00a28",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/dcae3be00a28.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 263
+            }
+          }
+        },
+        {
+          "story_id": "dcd673e65eaf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/dcd673e65eaf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 657
+            }
+          }
+        },
+        {
+          "story_id": "dddd1a01b6d2",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/dddd1a01b6d2.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 304
+            }
+          }
+        },
+        {
+          "story_id": "de62d297d4b0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/de62d297d4b0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 197
+            }
+          }
+        },
+        {
+          "story_id": "de8b8aa8d537",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/de8b8aa8d537.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 777
+            }
+          }
+        },
+        {
+          "story_id": "df39a39cb4a8",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/df39a39cb4a8.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 452
+            }
+          }
+        },
+        {
+          "story_id": "df4c872164ec",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/df4c872164ec.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 339
+            }
+          }
+        },
+        {
+          "story_id": "e0b6eefdb383",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e0b6eefdb383.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 185
+            }
+          }
+        },
+        {
+          "story_id": "e0edbea6764c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e0edbea6764c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 330
+            }
+          }
+        },
+        {
+          "story_id": "e110fa8c2cfe",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e110fa8c2cfe.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 374
+            }
+          }
+        },
+        {
+          "story_id": "e21c3029b44a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e21c3029b44a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 159
+            }
+          }
+        },
+        {
+          "story_id": "e22ae0803e7f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e22ae0803e7f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 227
+            }
+          }
+        },
+        {
+          "story_id": "e23eb1978a3e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e23eb1978a3e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 273
+            }
+          }
+        },
+        {
+          "story_id": "e25b8dcad22f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e25b8dcad22f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 431
+            }
+          }
+        },
+        {
+          "story_id": "e27202f22357",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e27202f22357.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 651
+            }
+          }
+        },
+        {
+          "story_id": "e305236d5860",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e305236d5860.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 214
+            }
+          }
+        },
+        {
+          "story_id": "e339274585d0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e339274585d0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 717
+            }
+          }
+        },
+        {
+          "story_id": "e3ec0a6caf5e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e3ec0a6caf5e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 990
+            }
+          }
+        },
+        {
+          "story_id": "e423361374dc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e423361374dc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 628
+            }
+          }
+        },
+        {
+          "story_id": "e4309cac7abd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e4309cac7abd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 541
+            }
+          }
+        },
+        {
+          "story_id": "e4730ce8aa00",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e4730ce8aa00.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 155
+            }
+          }
+        },
+        {
+          "story_id": "e4faa973bd79",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e4faa973bd79.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 180
+            }
+          }
+        },
+        {
+          "story_id": "e52149245b06",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e52149245b06.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 376
+            }
+          }
+        },
+        {
+          "story_id": "e59f6edf09bf",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e59f6edf09bf.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 656
+            }
+          }
+        },
+        {
+          "story_id": "e5b22b8f91bd",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e5b22b8f91bd.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 680
+            }
+          }
+        },
+        {
+          "story_id": "e5cbbca935e4",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e5cbbca935e4.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 321
+            }
+          }
+        },
+        {
+          "story_id": "e767c8f44b75",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e767c8f44b75.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 130
+            }
+          }
+        },
+        {
+          "story_id": "e81f2b83c920",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e81f2b83c920.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 319
+            }
+          }
+        },
+        {
+          "story_id": "e88aef748c13",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e88aef748c13.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 509
+            }
+          }
+        },
+        {
+          "story_id": "e89dbc6869f9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/e89dbc6869f9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 184
+            }
+          }
+        },
+        {
+          "story_id": "eaf6752600c7",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/eaf6752600c7.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 425
+            }
+          }
+        },
+        {
+          "story_id": "eb65e54766ab",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/eb65e54766ab.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 312
+            }
+          }
+        },
+        {
+          "story_id": "eb7fdb0b9298",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/eb7fdb0b9298.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 778
+            }
+          }
+        },
+        {
+          "story_id": "eb8339563482",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/eb8339563482.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 186
+            }
+          }
+        },
+        {
+          "story_id": "eba9cc786fd9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/eba9cc786fd9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 760
+            }
+          }
+        },
+        {
+          "story_id": "ec3cceb9b67b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ec3cceb9b67b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 449
+            }
+          }
+        },
+        {
+          "story_id": "ecb05d884b35",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ecb05d884b35.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 703
+            }
+          }
+        },
+        {
+          "story_id": "ed1a405a7a47",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ed1a405a7a47.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 661
+            }
+          }
+        },
+        {
+          "story_id": "ed23780bc2f0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ed23780bc2f0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 282
+            }
+          }
+        },
+        {
+          "story_id": "ed266091a221",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ed266091a221.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 131
+            }
+          }
+        },
+        {
+          "story_id": "ed502a5c6655",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ed502a5c6655.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 154
+            }
+          }
+        },
+        {
+          "story_id": "ed6cf56e12ff",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ed6cf56e12ff.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 981
+            }
+          }
+        },
+        {
+          "story_id": "ee6e2bc7ef4b",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ee6e2bc7ef4b.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 729
+            }
+          }
+        },
+        {
+          "story_id": "ef2972d1be02",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ef2972d1be02.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 516
+            }
+          }
+        },
+        {
+          "story_id": "ef3d43280d9d",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ef3d43280d9d.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 249
+            }
+          }
+        },
+        {
+          "story_id": "efff4abb201f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/efff4abb201f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 354
+            }
+          }
+        },
+        {
+          "story_id": "f04fed7b25c9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f04fed7b25c9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 172
+            }
+          }
+        },
+        {
+          "story_id": "f070d11457b6",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f070d11457b6.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 597
+            }
+          }
+        },
+        {
+          "story_id": "f17cd428af05",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f17cd428af05.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 213
+            }
+          }
+        },
+        {
+          "story_id": "f1e0aecb0df1",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f1e0aecb0df1.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 323
+            }
+          }
+        },
+        {
+          "story_id": "f2034c696401",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f2034c696401.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 957
+            }
+          }
+        },
+        {
+          "story_id": "f239dc475aa0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f239dc475aa0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 637
+            }
+          }
+        },
+        {
+          "story_id": "f3a74036eb0a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f3a74036eb0a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 217
+            }
+          }
+        },
+        {
+          "story_id": "f4353c533fb9",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f4353c533fb9.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 472
+            }
+          }
+        },
+        {
+          "story_id": "f4ecf256de90",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f4ecf256de90.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 836
+            }
+          }
+        },
+        {
+          "story_id": "f5122b6e853a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f5122b6e853a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 3.0,
+              "n_tokens": 442
+            }
+          }
+        },
+        {
+          "story_id": "f5da0ae6676c",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f5da0ae6676c.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 259
+            }
+          }
+        },
+        {
+          "story_id": "f7188d56f3df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f7188d56f3df.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 294
+            }
+          }
+        },
+        {
+          "story_id": "f819ccbcfd80",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f819ccbcfd80.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 121
+            }
+          }
+        },
+        {
+          "story_id": "f824f5494cef",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f824f5494cef.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 379
+            }
+          }
+        },
+        {
+          "story_id": "f999fab8309e",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f999fab8309e.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 187
+            }
+          }
+        },
+        {
+          "story_id": "f9a3889fbd05",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f9a3889fbd05.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 964
+            }
+          }
+        },
+        {
+          "story_id": "f9fa64ac50df",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/f9fa64ac50df.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 401
+            }
+          }
+        },
+        {
+          "story_id": "fa5a818c5e69",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fa5a818c5e69.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 805
+            }
+          }
+        },
+        {
+          "story_id": "fa7cebc187ac",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fa7cebc187ac.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 397
+            }
+          }
+        },
+        {
+          "story_id": "fb3c604bc264",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fb3c604bc264.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 604
+            }
+          }
+        },
+        {
+          "story_id": "fb6001bee332",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fb6001bee332.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 320
+            }
+          }
+        },
+        {
+          "story_id": "fbf2f2b03685",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fbf2f2b03685.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 4.0,
+              "n_tokens": 338
+            }
+          }
+        },
+        {
+          "story_id": "fc4cbd28dd71",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fc4cbd28dd71.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 1.0,
+              "n_tokens": 342
+            }
+          }
+        },
+        {
+          "story_id": "fcc78db1bdbc",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fcc78db1bdbc.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 846
+            }
+          }
+        },
+        {
+          "story_id": "fd2e9d6eb148",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fd2e9d6eb148.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 529
+            }
+          }
+        },
+        {
+          "story_id": "fd3ce77f452a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fd3ce77f452a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 700
+            }
+          }
+        },
+        {
+          "story_id": "fe58715575d0",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/fe58715575d0.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 465
+            }
+          }
+        },
+        {
+          "story_id": "ff653835071a",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ff653835071a.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 371
+            }
+          }
+        },
+        {
+          "story_id": "ff98cd03f604",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ff98cd03f604.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 263
+            }
+          }
+        },
+        {
+          "story_id": "ff9ff8f65c2f",
+          "path": "/Users/yvespeirsman/Projects/stylebench/writingprompts/generations/mistral-5-flash/ff9ff8f65c2f.json",
+          "values": {
+            "show-vs-tell": {
+              "show_vs_tell": 2.0,
+              "n_tokens": 798
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

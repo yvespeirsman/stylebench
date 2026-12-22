@@ -39,6 +39,7 @@ python stylebench                                  # same, with the venv activat
 .venv/bin/python -m stylebench --metric mean-word-frequency --texts both
 .venv/bin/python -m stylebench --metric lexical-richness   # run a suite of metrics
 .venv/bin/python -m stylebench --metric moralizing         # LLM-judged; needs OPENROUTER_API_KEY
+.venv/bin/python -m stylebench --metric show-vs-tell       # LLM-judged; needs OPENROUTER_API_KEY
 .venv/bin/python -m stylebench --models gpt-6-luna --texts generated
 .venv/bin/python -m stylebench --unique            # average over word types, not tokens
 .venv/bin/python -m stylebench --output results.json   # full per-document values
@@ -69,7 +70,7 @@ excluded unless asked for.
 metric category directories; running one combines all of its metrics into a
 single report and JSON file (per-document values nested per metric).
 Currently: `lexical-richness` (mean-word-frequency, mean-word-length, mattr),
-`llm-judge` (moralizing), `readability` (readability), and
+`llm-judge` (moralizing, show-vs-tell), `readability` (readability), and
 `syntactic-complexity` (mean-sentence-length, passive-voice, clause-relations).
 
 The report has one row for the pooled human baseline and one row per
@@ -201,8 +202,8 @@ ratio.
 ### moralizing
 
 How moralizing a story is, judged by an LLM on a scale from 1 to 5. An
-LLM judge — **GLM Flash Latest** via OpenRouter, the newest GLM Flash
-model — reads the story with a fixed rubric and returns one score.
+LLM judge (GLM Flash Latest via OpenRouter, the newest GLM Flash model)
+reads the story with a fixed rubric and returns one score.
 
 | value        | meaning |
 |--------------|---------|
@@ -217,13 +218,37 @@ clearly moralizing (recurrent preaching; characters as examples of right
 and wrong) · **5** = openly moralizing (a fable or sermon with an
 explicitly stated moral).
 
-Unlike the other metrics, this one makes an API call per document, so it
-needs `OPENROUTER_API_KEY` (checked when the metric is constructed) and
-only scores texts with at least one word. The judge sees only the story
-text, never the prompt it was written from; a verdict that is not a
-whole number from 1 to 5 is retried (3 attempts, exponential backoff).
-`--judge-model` overrides the judge (default: the `STYLEBENCH_JUDGE_MODEL`
-environment variable or the `~z-ai/glm-flash-latest` alias).
+### show-vs-tell
+
+Where a story sits on the show-versus-tell spectrum, judged by the same
+LLM on a scale from 1 to 5. Showing means dramatizing events and
+feelings through scenes, action, dialogue, and sensory detail; telling
+means summarizing events and announcing feelings or meanings outright.
+
+| value          | meaning |
+|----------------|---------|
+| `show_vs_tell` | The judge's score, 1-5. |
+| `n_tokens`     | Number of word tokens. |
+
+The rubric runs from fully shown to fully told: **1** = pure showing
+(vivid scenes and sensory detail; the reader infers everything) ·
+**2** = mostly showing (the story unfolds in scenes; feelings emerge
+through action and dialogue) · **3** = balanced (dramatized scenes
+alternate with narrated summary) · **4** = mostly telling (a few brief
+scenes, but events mostly reported and emotions named) · **5** = pure
+telling (the narrator reports and summarizes; feelings and meanings
+stated outright).
+
+### LLM judge mechanics
+
+Both judged metrics share the same mechanics. Each makes an API call
+per document, so they need `OPENROUTER_API_KEY` (checked when the
+metric is constructed) and only score texts with at least one word. The
+judge sees only the story text, never the prompt it was written from; a
+verdict that is not a whole number from 1 to 5 is retried (3 attempts,
+exponential backoff). `--judge-model` overrides the judge (default: the
+`STYLEBENCH_JUDGE_MODEL` environment variable or the
+`~z-ai/glm-flash-latest` alias).
 
 ## Adding a metric
 
@@ -248,13 +273,14 @@ environment variable or the `~z-ai/glm-flash-latest` alias).
 `scripts/build_site.py` builds the full leaderboard site (`site/index.html`,
 self-contained single page): a sidebar with the genre (currently
 "stories") and tabs for **Overview**, **Vocabulary**, **Syntax**,
-**Readability**, **Morality**, and **Keywords**. The Morality tab shows
-each group's distribution over the moralizing judge's 1-5 scores, read
-from the `results_moralizing*.json` files (one pooled human file plus
-one per model, written by `--metric moralizing`); rebuild the site after
-adding new ones. The Overview tab shows a radar of one
-overall score per tab — vocabulary difficulty, syntactic complexity,
-readability — each the mean of that tab's metrics standardized against
+**Readability**, **Storytelling**, and **Keywords**. The Storytelling
+tab shows each group's distribution over the LLM judge's 1-5 scores for
+every judged metric, read from the `results_moralizing*.json` and
+`results_show_vs_tell*.json` files (one human file plus one per model,
+written by `--metric moralizing` / `--metric show-vs-tell`); rebuild the
+site after adding new ones. The Overview tab shows a radar of one
+overall score per tab (vocabulary difficulty, syntactic complexity,
+readability), each the mean of that tab's metrics standardized against
 the human reference. Further out means more difficult vocabulary and
 more complex syntax but more readable text (word frequency counts as
 rarity; on readability Flesch ease counts outwards while Fog/SMOG/ARI

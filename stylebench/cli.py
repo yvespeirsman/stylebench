@@ -55,6 +55,7 @@ _COLUMN_ORDER = [
     "smog_index",
     "automated_readability_index",
     "moralizing",
+    "show_vs_tell",
     "mattr",
     "mean_sentence_length",
     "passive_clause_rate",
@@ -140,8 +141,8 @@ def parse_args(argv=None) -> argparse.Namespace:
         default=None,
         metavar="MODEL",
         help="OpenRouter model for the LLM-judged metrics such as "
-        "moralizing (default: STYLEBENCH_JUDGE_MODEL env var or the GLM "
-        "Flash Latest alias ~z-ai/glm-flash-latest).",
+        "moralizing and show-vs-tell (default: STYLEBENCH_JUDGE_MODEL "
+        "env var or the GLM Flash Latest alias ~z-ai/glm-flash-latest).",
     )
     parser.add_argument(
         "--output",
@@ -328,7 +329,7 @@ def format_value(key: str, value: float) -> str:
         return f"{value:.3f}"
     if key == "mean_sentence_length":
         return f"{value:.1f}"
-    if key == "moralizing":
+    if key in ("moralizing", "show_vs_tell"):
         return f"{value:.2f}"
     if key.endswith("_ease") or key in (
         "gunning_fog",
