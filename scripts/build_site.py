@@ -650,8 +650,8 @@ _JUDGE_CARDS = [
      "An AI judge rated every story from 1 (no moral or lesson) to 5 "
      "(an explicit moral)."),
     ("show-vs-tell", "Show versus tell",
-     "An AI judge rated every story from 1 (fully shown in scene and "
-     "detail) to 5 (told in summary)."),
+     "An AI judge rated every story from 1 (pure "
+     "showing) to 5 (pure telling)."),
 ]
 
 

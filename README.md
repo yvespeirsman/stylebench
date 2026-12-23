@@ -42,7 +42,7 @@ python stylebench                                  # same, with the venv activat
 .venv/bin/python -m stylebench --metric show-vs-tell       # LLM-judged; needs OPENROUTER_API_KEY
 .venv/bin/python -m stylebench --models gpt-6-luna --texts generated
 .venv/bin/python -m stylebench --unique            # average over word types, not tokens
-.venv/bin/python -m stylebench --output results.json   # full per-document values
+.venv/bin/python -m stylebench --output results/results.jsonl   # per-document results, appended per call
 ```
 
 ### Keyword contrasts
@@ -55,7 +55,7 @@ log-odds with add-k smoothing (the analysis from
 .venv/bin/python -m stylebench keywords --models mistral-5-flash
     # each selected model vs. its own human baseline
 .venv/bin/python -m stylebench keywords --models gpt-6-luna,mistral-5-flash \
-    --against gpt-6-luna --output results_keywords.json
+    --against gpt-6-luna --output results/results_keywords.json
     # other models vs. gpt-6-luna, restricted to the prompts both generated
 .venv/bin/python -m stylebench keywords --pooled
     # one contrast: all generated stories vs. all unique human stories
@@ -275,10 +275,11 @@ self-contained single page): a sidebar with the genre (currently
 "stories") and tabs for **Overview**, **Vocabulary**, **Syntax**,
 **Readability**, **Storytelling**, and **Keywords**. The Storytelling
 tab shows each group's distribution over the LLM judge's 1-5 scores for
-every judged metric, read from the `results_moralizing*.json` and
-`results_show_vs_tell*.json` files (one human file plus one per model,
-written by `--metric moralizing` / `--metric show-vs-tell`); rebuild the
-site after adding new ones. The Overview tab shows a radar of one
+every judged metric, read from the `results_moralizing*.jsonl` and
+`results_show_vs_tell*.jsonl` files in `results/` (one human file plus
+one per model, written by `--metric moralizing` / `--metric
+show-vs-tell`); rebuild the site after adding new ones. The Overview tab
+shows a radar of one
 overall score per tab (vocabulary difficulty, syntactic complexity,
 readability), each the mean of that tab's metrics standardized against
 the human reference. Further out means more difficult vocabulary and
@@ -291,10 +292,10 @@ histogram; the Keywords tab has the interactive pair picker. Group
 selection is clickable everywhere (checkboxes overlay or hide groups).
 
 ```
-.venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json
-.venv/bin/python -m stylebench --metric readability --output results_readability.json
-.venv/bin/python -m stylebench --metric syntactic-complexity --output results_syntactic_complexity.json
-.venv/bin/python -m stylebench keywords --all-pairs --output results_keywords.json
+.venv/bin/python -m stylebench --metric lexical-richness --output results/results_lexical_richness.jsonl
+.venv/bin/python -m stylebench --metric readability --output results/results_readability.jsonl
+.venv/bin/python -m stylebench --metric syntactic-complexity --output results/results_syntactic_complexity.jsonl
+.venv/bin/python -m stylebench keywords --all-pairs --output results/results_keywords.json
 .venv/bin/python scripts/build_site.py    # writes site/index.html
 ```
 
@@ -312,13 +313,29 @@ here (maintained in the separate `yvespeirsman.github.io` repo). To
 publish updates, rebuild the results and site, then commit and push:
 
 ```
-.venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json
-.venv/bin/python -m stylebench --metric readability --output results_readability.json
-.venv/bin/python -m stylebench --metric syntactic-complexity --output results_syntactic_complexity.json
-.venv/bin/python -m stylebench keywords --all-pairs --output results_keywords.json
+.venv/bin/python -m stylebench --metric lexical-richness --output results/results_lexical_richness.jsonl
+.venv/bin/python -m stylebench --metric readability --output results/results_readability.jsonl
+.venv/bin/python -m stylebench --metric syntactic-complexity --output results/results_syntactic_complexity.jsonl
+.venv/bin/python -m stylebench keywords --all-pairs --output results/results_keywords.json
 .venv/bin/python scripts/build_site.py
 git add -A && git commit -m "Update results" && git push
 ```
+
+## Results files
+
+All results live in `results/`. `--output` writes per-document results
+as JSON Lines (`.jsonl`, one JSON object per line): a `meta` record per
+run, one `document` record per scored document, and an `aggregate`
+record per group at the end of a run. Documents are appended and
+flushed right after each is scored, so an interrupted run keeps
+everything scored so far. Rerunning with the same `--output` skips
+documents already in the file (matched by model, text source, and story
+id) and scores only the rest, so runs resume and extend cleanly; delete
+the file to rescore from scratch. Recompute aggregates from the
+document lines: the stored `aggregate` records snapshot only the state
+at the end of the run that wrote them. The keyword contrasts file
+(`results/results_keywords.json`) stays a single JSON document, since
+keywords are computed in one pass after all texts are loaded.
 
 The push redeploys automatically; the site is live about a minute later.
 

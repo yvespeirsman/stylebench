@@ -132,8 +132,8 @@ baselines (deduplicated by story id).</p>
       var count = document.createElement("span");
       count.className = "kw-count";
       count.textContent = r[countKey] + "\u00d7";
-      li.title = "log-odds " + r.lo.toFixed(2) + " \u00b7 " +
-        (100 * r.fa).toFixed(2) + "% vs " + (100 * r.fb).toFixed(2) + "% of tokens";
+      li.title = (100 * r.fa).toFixed(1) + "% of this side's words vs " +
+        (100 * r.fb).toFixed(1) + "% on the other side";
       li.appendChild(bar);
       li.appendChild(word);
       li.appendChild(count);
@@ -157,13 +157,11 @@ baselines (deduplicated by story id).</p>
     var countA = swapped ? "cb" : "ca";
     var freqB = swapped ? "fa" : "fb";
     var countB = swapped ? "ca" : "cb";
-    titleA.textContent = "Words characteristic of " + selA.value +
-      " (" + (swapped ? c.n_b : c.n_a) + " texts)";
-    titleB.textContent = "Words characteristic of " + selB.value +
-      " (" + (swapped ? c.n_a : c.n_b) + " texts)";
+    titleA.textContent = "Words that stand out for " + selA.value;
+    titleB.textContent = "Words that stand out for " + selB.value;
     fill(listA, rowsA, freqA, countA, byName[selA.value].color);
     fill(listB, rowsB, freqB, countB, byName[selB.value].color);
-    meta.textContent = c.n_a + " texts vs " + c.n_b + " texts";
+    meta.textContent = "";
   }
 
   var prevA = selA.value;
@@ -185,14 +183,14 @@ baselines (deduplicated by story id).</p>
 </script>
 </section>
 <footer>
-<p>Generated 2026-12-20 14:03. Data: per-document results from
-<code>results_lexical_richness.json</code>, <code>results_readability.json</code>,
-and <code>results_syntactic_complexity.json</code>, keyword contrasts from <code>results_keywords.json</code>.</p>
+<p>Generated 2026-12-23 09:08. Data: per-document results from
+<code>results/results_lexical_richness.jsonl</code>, <code>results/results_readability.jsonl</code>,
+and <code>results/results_syntactic_complexity.jsonl</code>, keyword contrasts from <code>results/results_keywords.json</code>.</p>
 <p>Regenerate with:</p>
-<p><code>.venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json</code><br>
-<code>.venv/bin/python -m stylebench --metric readability --output results_readability.json</code><br>
-<code>.venv/bin/python -m stylebench --metric syntactic-complexity --output results_syntactic_complexity.json</code><br>
-<code>.venv/bin/python -m stylebench keywords --all-pairs --output results_keywords.json</code><br>
+<p><code>.venv/bin/python -m stylebench --metric lexical-richness --output results/results_lexical_richness.jsonl</code><br>
+<code>.venv/bin/python -m stylebench --metric readability --output results/results_readability.jsonl</code><br>
+<code>.venv/bin/python -m stylebench --metric syntactic-complexity --output results/results_syntactic_complexity.jsonl</code><br>
+<code>.venv/bin/python -m stylebench keywords --all-pairs --output results/results_keywords.json</code><br>
 <code>.venv/bin/python scripts/generate_report.py</code></p>
 </footer>
 </div>

@@ -2,9 +2,11 @@
 
 Runs one metric -- or a whole metric suite (e.g. `--metric lexical-richness`)
 -- over every model's generated stories and the human originals, aggregates
-the metrics' values per group, prints a table, and can dump the full
-per-document results as JSON. All models draw on the same human-written
-stories, so the human originals are pooled into ONE baseline group.
+the metrics' values per group, prints a table, and can append the full
+per-document results to a JSONL file (one line per document, written and
+flushed as soon as each document is scored). All models draw on the same
+human-written stories, so the human originals are pooled into ONE baseline
+group.
 """
 
 import argparse
@@ -18,6 +20,7 @@ from stylebench import __version__, keywords
 from stylebench.corpus import Story, load_corpora
 from stylebench.metrics import METRICS, SUITES, get_metric, list_metrics, list_suites
 from stylebench.metrics.base import Metric
+from stylebench.results import ResultsWriter
 
 # Column labels for values the table shows more compactly than their
 # full JSON names.
@@ -257,17 +260,32 @@ def _aggregate(values: list[float]) -> dict:
     }
 
 
-def score_group(metrics: list[Metric], model: str, stories, text_attr: str) -> dict:
+def score_group(
+    metrics: list[Metric],
+    model: str,
+    stories,
+    text_attr: str,
+    writer: ResultsWriter | None = None,
+) -> dict:
     """Score every document of a group with every metric and aggregate.
 
     Per-document values are nested per metric; each metric's values are
-    aggregated across documents.
+    aggregated across documents. With a writer, documents already in the
+    results file are reused instead of rescored, and every newly scored
+    document is appended to the file (and flushed) immediately.
     """
+    text_source = "generated" if text_attr == "model_text" else "human"
     documents = []
     for story in stories:
+        if writer is not None and writer.has(model, text_source, story.story_id):
+            documents.append(writer.stored_document(model, text_source, story.story_id))
+            continue
         text = getattr(story, text_attr)
         values = {metric.name: metric.score(text) for metric in metrics}
-        documents.append({"story_id": story.story_id, "path": str(story.path), "values": values})
+        record = {"story_id": story.story_id, "path": str(story.path), "values": values}
+        documents.append(record)
+        if writer is not None:
+            writer.append_document(model, text_source, record)
 
     aggregate: dict[str, dict] = {}
     if documents:
@@ -281,7 +299,7 @@ def score_group(metrics: list[Metric], model: str, stories, text_attr: str) -> d
     return {
         "group": model,
         "model": model,
-        "text_source": "generated" if text_attr == "model_text" else "human",
+        "text_source": text_source,
         "n_documents": len(documents),
         "aggregate": aggregate,
         "documents": documents,
@@ -295,19 +313,38 @@ def run(args: argparse.Namespace) -> dict:
     if not corpora:
         raise SystemExit(f"No model directories with stories found under {args.data_root}")
 
-    groups = []
-    if args.texts in ("both", "human"):
-        # One pooled human baseline: all models draw on the same shared
-        # stories/ files, so their human texts are deduplicated by story_id
-        # and scored once, instead of once per model.
-        pooled: dict[str, Story] = {}
-        for corpus in corpora:
-            for story in corpus.stories:
-                pooled.setdefault(story.story_id, story)
-        groups.append(score_group(metrics, "human", list(pooled.values()), "human_text"))
-    if args.texts in ("both", "generated"):
-        for corpus in corpora:
-            groups.append(score_group(metrics, corpus.model, corpus.stories, "model_text"))
+    writer = None
+    if args.output:
+        writer = ResultsWriter(args.output, metrics, str(args.data_root))
+        if writer.existing:
+            print(
+                f"Resuming: {len(writer.existing)} document(s) already in "
+                f"{args.output}; scoring only the rest."
+            )
+
+    def scored(model: str, stories, text_attr: str) -> dict:
+        group = score_group(metrics, model, stories, text_attr, writer)
+        if writer is not None:
+            writer.append_group(group)
+        return group
+
+    try:
+        groups = []
+        if args.texts in ("both", "human"):
+            # One pooled human baseline: all models draw on the same shared
+            # stories/ files, so their human texts are deduplicated by story_id
+            # and scored once, instead of once per model.
+            pooled: dict[str, Story] = {}
+            for corpus in corpora:
+                for story in corpus.stories:
+                    pooled.setdefault(story.story_id, story)
+            groups.append(scored("human", list(pooled.values()), "human_text"))
+        if args.texts in ("both", "generated"):
+            for corpus in corpora:
+                groups.append(scored(corpus.model, corpus.stories, "model_text"))
+    finally:
+        if writer is not None:
+            writer.close()
 
     return {
         "metrics": [
@@ -429,7 +466,4 @@ def main(argv=None) -> None:
     print_report(results)
 
     if args.output:
-        args.output.write_text(
-            json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8"
-        )
-        print(f"\nWrote per-document results to: {args.output}")
+        print(f"\nResults appended to: {args.output}")

@@ -14,17 +14,23 @@ import html
 import json
 import math
 import statistics
+import sys
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from stylebench.results import read_documents  # noqa: E402
+
+RESULTS_DIR = ROOT / "results"
 
 RESULT_FILES = [
-    ROOT / "results_lexical_richness.json",
-    ROOT / "results_readability.json",
-    ROOT / "results_syntactic_complexity.json",
+    RESULTS_DIR / "results_lexical_richness.jsonl",
+    RESULTS_DIR / "results_readability.jsonl",
+    RESULTS_DIR / "results_syntactic_complexity.jsonl",
 ]
-KEYWORDS_RESULTS = ROOT / "results_keywords.json"
+KEYWORDS_RESULTS = RESULTS_DIR / "results_keywords.json"
 OUTPUT = ROOT / "stylebench_report.html"
 
 # One human reference group pools every model's human baseline (deduplicated
@@ -42,7 +48,7 @@ MODEL_COLORS = {
 FALLBACK_COLORS = ["#7c3aed", "#dc2626", "#2563eb", "#059669"]
 
 # Where each merged per-document value lives in the results files:
-# short key -> (metric name in the results JSON, value name).
+# short key -> (metric name in the results files, value name).
 VALUE_SOURCES = {
     "meanfreq": ("mean-word-frequency", "mean_frequency"),
     "oov": ("mean-word-frequency", "oov_rate"),
@@ -213,15 +219,13 @@ def load_groups():
     # (model, text_source) -> story_id -> {short_key: value}
     merged: dict[tuple, dict[str, dict]] = {}
     for path in RESULT_FILES:
-        results = json.loads(path.read_text(encoding="utf-8"))
-        for group in results["groups"]:
-            per_story = merged.setdefault((group["model"], group["text_source"]), {})
-            for doc in group["documents"]:
-                entry = per_story.setdefault(doc["story_id"], {})
-                for short, (json_metric, value_name) in VALUE_SOURCES.items():
-                    block = doc["values"].get(json_metric)
-                    if block is not None and value_name in block:
-                        entry.setdefault(short, block[value_name])
+        for doc in read_documents(path):
+            per_story = merged.setdefault((doc["model"], doc["text_source"]), {})
+            entry = per_story.setdefault(doc["story_id"], {})
+            for short, (json_metric, value_name) in VALUE_SOURCES.items():
+                block = doc["values"].get(json_metric)
+                if block is not None and value_name in block:
+                    entry.setdefault(short, block[value_name])
 
     def make_docs(per_story):
         return [
@@ -591,13 +595,13 @@ _HTML_AFTER_TABLE = """</section>
 _HTML_FOOT = """
 <footer>
 <p>Generated {generated}. Data: per-document results from
-<code>results_lexical_richness.json</code>, <code>results_readability.json</code>,
-and <code>results_syntactic_complexity.json</code>{kw_extra}.</p>
+<code>results/results_lexical_richness.jsonl</code>, <code>results/results_readability.jsonl</code>,
+and <code>results/results_syntactic_complexity.jsonl</code>{kw_extra}.</p>
 <p>Regenerate with:</p>
-<p><code>.venv/bin/python -m stylebench --metric lexical-richness --output results_lexical_richness.json</code><br>
-<code>.venv/bin/python -m stylebench --metric readability --output results_readability.json</code><br>
-<code>.venv/bin/python -m stylebench --metric syntactic-complexity --output results_syntactic_complexity.json</code><br>
-<code>.venv/bin/python -m stylebench keywords --all-pairs --output results_keywords.json</code><br>
+<p><code>.venv/bin/python -m stylebench --metric lexical-richness --output results/results_lexical_richness.jsonl</code><br>
+<code>.venv/bin/python -m stylebench --metric readability --output results/results_readability.jsonl</code><br>
+<code>.venv/bin/python -m stylebench --metric syntactic-complexity --output results/results_syntactic_complexity.jsonl</code><br>
+<code>.venv/bin/python -m stylebench keywords --all-pairs --output results/results_keywords.json</code><br>
 <code>.venv/bin/python scripts/generate_report.py</code></p>
 </footer>
 </div>
@@ -776,7 +780,7 @@ def main():
     )
 
     kw_results = load_keywords()
-    kw_extra = ", keyword contrasts from <code>results_keywords.json</code>" if kw_results else ""
+    kw_extra = ", keyword contrasts from <code>results/results_keywords.json</code>" if kw_results else ""
     body = metric_sections(groups)
     if kw_results:
         body += keywords_card(kw_results, groups)

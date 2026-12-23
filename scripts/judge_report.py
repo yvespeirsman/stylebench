@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Figures for the LLM-judged metrics: score distributions per group.
 
-Reads the per-document results files written by the judged metrics:
+Reads the per-document results files written by the judged metrics,
+from the results/ directory at the repo root:
 
-    results_moralizing*.json          moralizing scores (human + models)
-    results_show_vs_tell*.json        show-versus-tell scores (human + models)
+    results/results_moralizing*.jsonl     moralizing scores (human + models)
+    results/results_show_vs_tell*.jsonl   show-versus-tell scores (human + models)
 
 and renders each metric as one stacked-bar SVG (human baseline first,
 then the models by mean, each bar's mean ticked). `scripts/build_site.py`
@@ -13,11 +14,16 @@ writes a standalone preview page with the same figures and nothing else.
 """
 
 import glob
-import json
+import sys
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from stylebench.results import read_documents  # noqa: E402
+
+RESULTS_DIR = ROOT / "results"
 OUTPUT = ROOT / "judge_report.html"
 
 LABEL_W, BAR_WIDTH, BAR_HEIGHT, ROW_H = 180, 680, 34, 48
@@ -25,7 +31,7 @@ INK, MUTED, HUMAN_ROW = "#0f172a", "#64748b", "#e7ecf3"
 
 METRICS = {
     "moralizing": {
-        "patterns": ["results_moralizing.json", "results_moralizing_*.json"],
+        "patterns": ["results_moralizing*.jsonl"],  # inside RESULTS_DIR
         "value": "moralizing",
         "title": "Moralizing",
         "aria": "Share of stories at each moralizing judge score, per group",
@@ -40,8 +46,8 @@ METRICS = {
     },
     "show-vs-tell": {
         # The human baseline file uses the same _<model> suffix pattern
-        # (results_show_vs_tell_human.json), so one glob covers everything.
-        "patterns": ["results_show_vs_tell*.json"],
+        # (results_show_vs_tell_human.jsonl), so one glob covers everything.
+        "patterns": ["results_show_vs_tell*.jsonl"],  # inside RESULTS_DIR
         "value": "show_vs_tell",
         "title": "Show versus tell",
         "aria": "Share of stories at each show-versus-tell judge score, per group",
@@ -57,33 +63,29 @@ METRICS = {
 }
 
 
-def load_scores(path, value_name: str):
-    """Return (group_name, {story_id: score}) from one results file."""
-    data = json.loads(Path(path).read_text())
-    metric = data["metrics"][0]["name"]
-    group = data["groups"][0]
-    scores = {}
-    for doc in group["documents"]:
-        value = doc["values"][metric][value_name]
-        if value == value:  # NaN (unscored text) excluded
-            scores[doc["story_id"]] = int(value)
-    return group["group"], scores
-
-
 def load_groups(metric_key: str) -> list[dict]:
     """The judged groups for one metric: the human baseline plus every model.
 
     The group named "human" becomes the baseline; every other group is a
-    model. A group seen in several files is kept once.
+    model. A story present in several files (or scored twice) is kept
+    once, first score wins.
     """
     spec = METRICS[metric_key]
     groups: dict[str, dict] = {}
     for pattern in spec["patterns"]:
-        for path in sorted(glob.glob(str(ROOT / pattern))):
-            name, scores = load_scores(path, spec["value"])
-            if name in groups:
-                continue
-            groups[name] = {"group": name, "scores": scores, "human": name == "human"}
+        for path in sorted(glob.glob(str(RESULTS_DIR / pattern))):
+            for doc in read_documents(path):
+                block = doc["values"].get(metric_key)
+                if block is None or spec["value"] not in block:
+                    continue  # a line from another metric appended to this file
+                score = block[spec["value"]]
+                if score != score:  # NaN (unscored text) excluded
+                    continue
+                name = doc["model"]
+                group = groups.setdefault(
+                    name, {"group": name, "scores": {}, "human": name == "human"}
+                )
+                group["scores"].setdefault(doc["story_id"], int(score))
     if not groups:
         raise FileNotFoundError(f"No results files match {spec['patterns']} yet")
     return list(groups.values())
